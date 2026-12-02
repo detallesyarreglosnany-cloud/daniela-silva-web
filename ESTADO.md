@@ -1,6 +1,6 @@
 # ESTADO · Dónde quedamos
 
-**Última actualización:** 2026-11-18
+**Última actualización:** 2026-12-02
 **Fecha clave:** Cumbre de Transformación Empresarial Amazonas 2026 · viernes 4 dic 2026, 2:00 p. m. · Club Parapata, Puerto Ayacucho.
 **Contacto oficial:** kubiasoluciones@gmail.com
 
@@ -52,3 +52,8 @@ Hoja de tracción: negocios activos, pedidos, pagos registrados, personas capaci
 - [ ] Fotos del equipo con autorización: roxett-ceballos.jpg, mariana-cumana.jpg, ana-alicia-nieves.jpg, alis-silva.jpg (subir a assets/equipo/).
 - [ ] Respuesta de Banesco sobre verificación de pagos.
 - [ ] Logos de patrocinantes de la Cumbre autorizados.
+
+## LANZAMIENTO APP KUBIA (desde 2026-12-02)
+- El plan completo, con precios y competencia, está en el repo **privado** `app-kubia`, en `docs/lanzamiento/PLAN_LANZAMIENTO.md`, rama `claude/peaceful-cerf-krjxuv`. No copiarlo aquí: este repo es público.
+- QR del folleto hacia `kubiav.com/tienda`, un enlace fijo. Hoy abre WhatsApp. Falta publicar la redirección en main.
+- Propuesta: Cumbre el 4 dic con demo y lista de espera por WhatsApp; Tiendas Gratis reales el 11 dic. Pendiente que Daniela lo apruebe.
