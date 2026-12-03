@@ -99,7 +99,7 @@
     },
     {
       "source": "/tienda",
-      "destination": "https://wa.me/584221754245?text=Hola%20Daniela%2C%20quiero%20mi%20tienda%20gratis%20de%20KubIA",
+      "destination": "https://app.kubiav.com",
       "permanent": false
     },
     {
