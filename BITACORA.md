@@ -33,3 +33,8 @@
 - **2026-11-19** · Corregido logo comprimido en computadora (flex:none) y menú visible desde 1100 px; probado de 760 a 1920 px en 9 páginas.
 - **2026-12-02** · Revisada la app `app-kubia`: compila y pasan 91/91 pruebas, pero "Crear mi tienda" falla por autenticación y no está publicada. QR y enlace `/tienda` listos. Plan de lanzamiento en el repo privado. En construcción: modo Navidad e importación Excel/CSV.
 - **2026-12-03** · app-kubia: base de datos real creada con aislamiento entre comercios probado, reglas del plan gratis en el servidor, inicio nuevo, acceso con código por correo y crear tienda real. Todo en la rama de trabajo del repo privado, sin publicar todavía. Enlace /tienda del QR publicado en kubiav.com.
+
+## 2026-12-03 (tarde)
+- App: hero "Bienvenido a la era digital", logo real en la barra, pasos compactos, cursos dice "Sube tu material". Demos abren por subdominio (dulcitosema.kubiav.com).
+- Folleto "Pasaporte a la era digital": díptico carta, 2 caras, guardado en el repo privado de la app.
+- Pendiente: claves de Supabase en Vercel; KubIA Cursos sigue en captación por WhatsApp, la carga de material está por construir.
