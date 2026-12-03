@@ -49,3 +49,8 @@
 - 2026-12-03: Presentación v3 (22 diapositivas): portada ruta de vuelo, despedida en bus, oficina de 8 asistentes, WhatsApp lleno, pantallas claras con letra grande, pista de aterrizaje. Pendiente: fotos reales con IA si Daniela aprueba. Commit cf1b9ac.
 - 2026-12-03: Web kubiav.com: frase cambiada a "El futuro también se desarrolla en Amazonas", botón Crear mi tienda a app.kubiav.com, /tienda ahora abre la app. Presentación: 21 diapositivas. Propuesta app con emojis en docs/propuestas (sin aplicar).
 - 2026-12-03: App con tema claro y emojis (inicio, espacio KubIA, panel). 19 archivos, tienda pública sin cambios. 157 pruebas OK, build OK, revisado en celular y computadora. Commit 8015b20. Si algo falla, revertir ese commit.
+
+## 2026-12-03 · App: prueba libre
+- Crear tienda ya no pide correo al inicio. La persona arma los 5 pasos sin registrarse.
+- El correo se pide solo al pulsar «Registrarme y publicar». El borrador se guarda; si cierra la pantalla del correo vuelve a su tienda armada.
+- Commit 49c48f3 en app-kubia (main).
