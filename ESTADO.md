@@ -1,6 +1,6 @@
 # ESTADO · Dónde quedamos
 
-**Última actualización:** 2026-12-02
+**Última actualización:** 2026-12-03 noche
 **Fecha clave:** Cumbre de Transformación Empresarial Amazonas 2026 · viernes 4 dic 2026, 2:00 p. m. · Club Parapata, Puerto Ayacucho.
 **Contacto oficial:** kubiasoluciones@gmail.com
 
@@ -54,7 +54,22 @@ Hoja de tracción: negocios activos, pedidos, pagos registrados, personas capaci
 - [ ] Logos de patrocinantes de la Cumbre autorizados.
 
 ## LANZAMIENTO APP KUBIA (desde 2026-12-02)
-- El plan completo, con precios y competencia, está en el repo **privado** `app-kubia`, en `docs/lanzamiento/PLAN_LANZAMIENTO.md`, rama `claude/peaceful-cerf-krjxuv`. No copiarlo aquí: este repo es público.
-- 2026-12-03: falta para publicar la app: permisos DNS en el token de Cloudflare, cuenta de Resend, claves del servidor en Vercel y dominio app.kubiav.com.
-- QR del folleto hacia `kubiav.com/tienda`, un enlace fijo. Hoy abre WhatsApp. Falta publicar la redirección en main.
-- Propuesta: Cumbre el 4 dic con demo y lista de espera por WhatsApp; Tiendas Gratis reales el 11 dic. Pendiente que Daniela lo apruebe.
+- El plan completo, con precios y competencia, está en el repo **privado** `app-kubia`, en `docs/lanzamiento/PLAN_LANZAMIENTO.md`. No copiarlo aquí: este repo es público.
+- Lista viva de pendientes: `app-kubia/docs/PENDIENTES.md`. Guion de la charla: `app-kubia/docs/cumbre/GUION.md`.
+
+### Publicado (verificado 2026-12-03)
+- app.kubiav.com: inicio "Bienvenido a la era digital", demos por subdominio y sección "Aprende con KubIA" con bloque Súmate. Postulaciones al programa gratuito hasta febrero 2027, primer programa en febrero.
+- taller.kubiav.com: Taller KubIA con calendario de gastos. Proyecto Vercel aparte, en la misma cuenta.
+- kubiav.com/tienda sigue abriendo WhatsApp.
+- Cada repo tiene `main` igual a `claude/peaceful-cerf-krjxuv`, y Vercel publica desde `main`.
+
+### Cumbre 4 dic
+- Ensayo 9 am con micrófonos y luces. Charla ~6 pm, 40 min.
+- Folleto pasaporte impreso: listo.
+- Presentación aprobada: página web con control desde el celular, pistas cortas y reloj. Respaldo sin internet en la laptop y en PDF. En construcción.
+- Daniela graba la voz de cabina y el video de su historia.
+
+### Falta de Daniela
+- Claves del servidor en Vercel, cuenta Resend, nombres o logos de patrocinadores.
+- Permisos para nombrar a la empresa local y a Galaxia Nails. Confirmar si Damasco acepta cuotas.
+- Fotos para la presentación.

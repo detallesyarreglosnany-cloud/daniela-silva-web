@@ -43,3 +43,4 @@
 - App: sección Aprende con KubIA con bloque Súmate. Postulaciones hasta febrero 2027, primer programa en febrero.
 - Taller publicado en taller.kubiav.com (Vercel, SPA).
 - Guion final de la cumbre guardado en app-kubia/docs/cumbre/GUION.md.
+- 2026-12-03 noche: repos y despliegues verificados en sincronía. Presentación aprobada como página web con control desde el celular.
