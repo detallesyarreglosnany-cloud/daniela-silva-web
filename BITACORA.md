@@ -47,3 +47,4 @@
 
 - 2026-12-03: Presentación rediseñada para lona y video beam: todo claro, verde oscuro #047857, celulares grandes, cierre sin Gracias. Commit 6b2fd6a en app-kubia main.
 - 2026-12-03: Presentación v3 (22 diapositivas): portada ruta de vuelo, despedida en bus, oficina de 8 asistentes, WhatsApp lleno, pantallas claras con letra grande, pista de aterrizaje. Pendiente: fotos reales con IA si Daniela aprueba. Commit cf1b9ac.
+- 2026-12-03: Web kubiav.com: frase cambiada a "El futuro también se desarrolla en Amazonas", botón Crear mi tienda a app.kubiav.com, /tienda ahora abre la app. Presentación: 21 diapositivas. Propuesta app con emojis en docs/propuestas (sin aplicar).
