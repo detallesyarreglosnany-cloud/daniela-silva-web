@@ -32,3 +32,4 @@
 - **2026-11-19** · Logo nuevo aplicado en todo el sitio, favicon, og-image, app y PDF de Banesco.
 - **2026-11-19** · Corregido logo comprimido en computadora (flex:none) y menú visible desde 1100 px; probado de 760 a 1920 px en 9 páginas.
 - **2026-12-02** · Revisada la app `app-kubia`: compila y pasan 91/91 pruebas, pero "Crear mi tienda" falla por autenticación y no está publicada. QR y enlace `/tienda` listos. Plan de lanzamiento en el repo privado. En construcción: modo Navidad e importación Excel/CSV.
+- **2026-12-03** · app-kubia: base de datos real creada con aislamiento entre comercios probado, reglas del plan gratis en el servidor, inicio nuevo, acceso con código por correo y crear tienda real. Todo en la rama de trabajo del repo privado, sin publicar todavía. Enlace /tienda del QR publicado en kubiav.com.

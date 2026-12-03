@@ -55,5 +55,6 @@ Hoja de tracción: negocios activos, pedidos, pagos registrados, personas capaci
 
 ## LANZAMIENTO APP KUBIA (desde 2026-12-02)
 - El plan completo, con precios y competencia, está en el repo **privado** `app-kubia`, en `docs/lanzamiento/PLAN_LANZAMIENTO.md`, rama `claude/peaceful-cerf-krjxuv`. No copiarlo aquí: este repo es público.
+- 2026-12-03: falta para publicar la app: permisos DNS en el token de Cloudflare, cuenta de Resend, claves del servidor en Vercel y dominio app.kubiav.com.
 - QR del folleto hacia `kubiav.com/tienda`, un enlace fijo. Hoy abre WhatsApp. Falta publicar la redirección en main.
 - Propuesta: Cumbre el 4 dic con demo y lista de espera por WhatsApp; Tiendas Gratis reales el 11 dic. Pendiente que Daniela lo apruebe.
