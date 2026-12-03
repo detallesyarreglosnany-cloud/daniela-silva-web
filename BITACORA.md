@@ -44,3 +44,5 @@
 - Taller publicado en taller.kubiav.com (Vercel, SPA).
 - Guion final de la cumbre guardado en app-kubia/docs/cumbre/GUION.md.
 - 2026-12-03 noche: repos y despliegues verificados en sincronía. Presentación aprobada como página web con control desde el celular.
+
+- 2026-12-03: Presentación rediseñada para lona y video beam: todo claro, verde oscuro #047857, celulares grandes, cierre sin Gracias. Commit 6b2fd6a en app-kubia main.
