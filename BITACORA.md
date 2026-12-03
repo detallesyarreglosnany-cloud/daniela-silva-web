@@ -38,3 +38,8 @@
 - App: hero "Bienvenido a la era digital", logo real en la barra, pasos compactos, cursos dice "Sube tu material". Demos abren por subdominio (dulcitosema.kubiav.com).
 - Folleto "Pasaporte a la era digital": díptico carta, 2 caras, guardado en el repo privado de la app.
 - Pendiente: claves de Supabase en Vercel; KubIA Cursos sigue en captación por WhatsApp, la carga de material está por construir.
+
+## 2026-12-03 (tarde)
+- App: sección Aprende con KubIA con bloque Súmate. Postulaciones hasta febrero 2027, primer programa en febrero.
+- Taller publicado en taller.kubiav.com (Vercel, SPA).
+- Guion final de la cumbre guardado en app-kubia/docs/cumbre/GUION.md.
