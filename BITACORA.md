@@ -54,3 +54,10 @@
 - Crear tienda ya no pide correo al inicio. La persona arma los 5 pasos sin registrarse.
 - El correo se pide solo al pulsar «Registrarme y publicar». El borrador se guarda; si cierra la pantalla del correo vuelve a su tienda armada.
 - Commit 49c48f3 en app-kubia (main).
+
+## 2026-12-04 · Logo, Soluciones, inicio sin repeticiones y KIA
+- Logo: la app y la presentación usaban una versión aclarada (#00FCDC). Vuelven al archivo original (#00C4AC).
+- Soluciones KubIA arriba en el inicio: 8 soluciones plegables con qué es, para quién, qué resuelve, beneficios, qué recibes, paso a paso y cómo crece. Fuente única: src/content/soluciones.ts.
+- Inicio sin repeticiones: fuera Mi crecimiento, el bloque viejo de Soluciones y Cómo funciona. Planes solo con Tienda Gratis y Puesta en marcha. Administrativo con inventario figura En desarrollo.
+- KIA: asistente local sin registro ni costo (src/utils/kia.ts), calculadora de ahorro con los números de la persona y paso a WhatsApp si no sabe.
+- Pendiente: el asistente y el Estudio de Contenido IA viejos piden cuenta y clave de IA, así que un visitante no los puede usar. Contenido IA queda Por solicitud.
