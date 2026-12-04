@@ -71,3 +71,11 @@
 - Prueba libre: el botón final es "Solicitar activación" y abre WhatsApp de Daniela con los datos de la tienda. Ya no pide correo. Commit 61f1630.
 - Ejemplos con gestión: Uñas Bella (Tienda + Gestión y despacho), Mini Market El Sol (Administrativo, en desarrollo) y Farmacia Salud (software con lotes y vencimiento). Datos inventados que no se guardan. Commit 9a83d7d.
 - Pendiente: imagen con borde rojo de Daniela no llegó; mapa "Cómo llegar" espera su visto bueno; colores y tipografía; límite de productos de Administrativo sin responder.
+
+## 2026-12-04 · Ajustes del día de la cumbre
+- Inicio limpio: fuera los botones del recuadro rojo y su espacio. La app y el QR abren siempre en Inicio. Fuera los ejemplos viejos de Dulcitos Ema y la abogada. Productos de ejemplo con emoji y "Tu foto aquí". Commit 42cf7c4.
+- Revisión: varias personas practicando a la vez no mezclan datos. Todo lo de práctica vive en el navegador de cada quien y las tiendas reales están aisladas por servidor.
+- Error corregido: en modo real el dueño no podía cambiar el estado de un pedido desde el 3 dic. Commit 8acf542.
+- Presentación en PDF descargable (21 diapositivas): docs/cumbre/Presentacion-Pasaporte-Era-Digital.pdf. El QR de la diapositiva 18 abre https://app.kubiav.com.
+- Video de la cumbre: 4K horizontal, sin música, fotos de Drive en orden y sin repetir, con lugar, año y descripción. Salida de Venezuela en 2018, confirmado por Daniela. Cierre con el video del logo. Entregado también en 1080p.
+- Imágenes de patrocinadores: plantilla lista y ejemplo de Condimentos del Sur. Faltan los datos de los 32 comercios.
