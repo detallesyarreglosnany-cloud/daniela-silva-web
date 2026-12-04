@@ -61,3 +61,13 @@
 - Inicio sin repeticiones: fuera Mi crecimiento, el bloque viejo de Soluciones y Cómo funciona. Planes solo con Tienda Gratis y Puesta en marcha. Administrativo con inventario figura En desarrollo.
 - KIA: asistente local sin registro ni costo (src/utils/kia.ts), calculadora de ahorro con los números de la persona y paso a WhatsApp si no sabe.
 - Pendiente: el asistente y el Estudio de Contenido IA viejos piden cuenta y clave de IA, así que un visitante no los puede usar. Contenido IA queda Por solicitud.
+
+## 2026-12-04 · Footer, documento, escalera, rubros, activación y ejemplos con gestión
+- Footer con derechos, Términos, Privacidad, Nosotros y enlace a kubiav.com. Espacio entre secciones parejo.
+- Documento maestro de la app: docs/MAPA-APP.md en app-kubia, por módulos, secciones y pantallas.
+- Tienda Gratis separada de Tienda + Gestión. Sin precios: "Mantenimiento mensual · Precio a consultar". Puesta en marcha opcional. FAQ de mantenimiento y puesta en marcha.
+- Practicar sin selector de columnas; tiendas de ejemplo por rubro pasan a Ejemplos.
+- Rubros: menú plegable con 11 categorías y "escribe tu rubro", en el inicio y en Crear tienda. Commit cd737b7.
+- Prueba libre: el botón final es "Solicitar activación" y abre WhatsApp de Daniela con los datos de la tienda. Ya no pide correo. Commit 61f1630.
+- Ejemplos con gestión: Uñas Bella (Tienda + Gestión y despacho), Mini Market El Sol (Administrativo, en desarrollo) y Farmacia Salud (software con lotes y vencimiento). Datos inventados que no se guardan. Commit 9a83d7d.
+- Pendiente: imagen con borde rojo de Daniela no llegó; mapa "Cómo llegar" espera su visto bueno; colores y tipografía; límite de productos de Administrativo sin responder.
