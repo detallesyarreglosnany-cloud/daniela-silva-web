@@ -100,3 +100,8 @@
 - 2026-12-07 (tarde): App KubIA. Botón verde «Mi tienda» lleva directo al panel de pedidos, enlace de dueña y app instalable en el teléfono. Publicado. Siguiente: avisos de pedido nuevo. Detalle en app-kubia docs/PENDIENTES.md.
 
 - 2026-12-07 (noche): App KubIA. Editor de tienda arreglado, aviso de pedido nuevo, barra y pie en negro con el logo oficial, plan gratis con avisos claros, mejoras de seguridad. Publicado. Siguiente: pruebas con base real y directorio de tiendas. Detalle en app-kubia docs/PENDIENTES.md.
+
+## 2026-12-07 · KubIA Marketplace publicado
+- app.kubiav.com/marketplace en línea: 19 categorías con Internacional, banners, Aliados desde el exterior, sección en el editor y enlace en cada tienda.
+- Base de datos preparada. Destacadas y ocultas las decide Daniela.
+- Vercel: encuesta-deploy respaldada en app-kubia/respaldos. kubia-presentacion duplica construcciones; Daniela la desconecta desde el panel.
