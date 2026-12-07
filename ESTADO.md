@@ -12,7 +12,7 @@ Orden acordado con Daniela:
   - `docs/PENDIENTES.md`, sección «AHORA»: pasos exactos para activar la tienda.
   - `docs/aprende/PLAN_APRENDE.md`: plan, decisiones, textos y etapas de Aprende.
   - `docs/estrategia/MVP_ACADEMIAS.md`: estrategia para concursos. Es privada, no se copia aquí.
-- **Tienda Gratis.** La base de datos ya está lista: tablas, planes y plan gratis con 15 productos. Para que la persona publique sola, falta que Daniela cargue en Vercel las claves secretas del servidor y cree su cuenta Resend. Mientras tanto, «Solicitar activación» sigue por WhatsApp. kubiav.com/tienda ya lleva a app.kubiav.com.
+- **Tienda Gratis.** La base de datos ya está lista: tablas, planes y plan gratis con 15 productos. Para que la persona publique sola, falta que Daniela cargue en Vercel las claves secretas del servidor y cree su cuenta Resend. **ACTUALIZADO 2026-12-07 tarde:** base real conectada y en producción. El botón final de Crear tienda es «Publicar mi tienda»: pide correo y código y publica al instante. WhatsApp queda solo como ayuda. Resend y sus DNS configurados por Daniela. Falta su prueba real de registro desde el celular. No quitar el proxy del comodín *.kubiav.com: lo usan las tiendas.
 - **Aprende con KubIA.** Después de la Cumbre, muchas personas se ofrecieron a dar talleres gratis. Se organiza en 6 caminos:
   - Emprende y vende;
   - Oficios que dan ingreso;
