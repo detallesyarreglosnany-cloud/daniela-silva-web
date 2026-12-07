@@ -96,3 +96,5 @@
   - La Tienda Gratis está lista en código y en base de datos, pero faltan claves en Vercel y la cuenta Resend.
   - En la app no hay nada de cursos. Hay que construirlo.
 - Memoria privada guardada en app-kubia, commit c25bbc5, rama `ccr-eb33e5a8-z37asj`.
+
+- 2026-12-07 (tarde): App KubIA. Botón verde «Mi tienda» lleva directo al panel de pedidos, enlace de dueña y app instalable en el teléfono. Publicado. Siguiente: avisos de pedido nuevo. Detalle en app-kubia docs/PENDIENTES.md.
