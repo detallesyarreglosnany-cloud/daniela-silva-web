@@ -1,6 +1,28 @@
 # ESTADO · Dónde quedamos
 
-**Última actualización:** 2026-12-03 noche
+**Última actualización:** 2026-12-07
+
+## RETOMAR AQUÍ (2026-12-07)
+Orden acordado con Daniela:
+1. **Memoria:** hecho.
+2. **Activar Tienda Gratis real:** en curso.
+3. **Aprende con KubIA, etapa 1:** después.
+
+- **Detalle privado:** repo `app-kubia`, rama `ccr-eb33e5a8-z37asj`.
+  - `docs/PENDIENTES.md`, sección «AHORA»: pasos exactos para activar la tienda.
+  - `docs/aprende/PLAN_APRENDE.md`: plan, decisiones, textos y etapas de Aprende.
+  - `docs/estrategia/MVP_ACADEMIAS.md`: estrategia para concursos. Es privada, no se copia aquí.
+- **Tienda Gratis.** La base de datos ya está lista: tablas, planes y plan gratis con 15 productos. Para que la persona publique sola, falta que Daniela cargue en Vercel las claves secretas del servidor y cree su cuenta Resend. Mientras tanto, «Solicitar activación» sigue por WhatsApp. kubiav.com/tienda ya lleva a app.kubiav.com.
+- **Aprende con KubIA.** Después de la Cumbre, muchas personas se ofrecieron a dar talleres gratis. Se organiza en 6 caminos:
+  - Emprende y vende;
+  - Oficios que dan ingreso;
+  - Liderazgo y mujer;
+  - Salud y familia;
+  - Ánimo y propósito;
+  - Tecnología e IA.
+
+  Cada taller sigue un molde único con módulos, herramienta y tarea. Los formadores tendrán su espacio con foto, marca, video y frase de inspiración. La sección lleva la etiqueta «Programa piloto».
+- **Forma de trabajo:** Opus orquesta y revisa. Haiku (`lector`) solo lee y responde con `ruta:línea`. `programador` o `cursos` implementan tareas ya decididas.
 **Fecha clave:** Cumbre de Transformación Empresarial Amazonas 2026 · viernes 4 dic 2026, 2:00 p. m. · Club Parapata, Puerto Ayacucho.
 **Contacto oficial:** kubiasoluciones@gmail.com
 
@@ -60,7 +82,7 @@ Hoja de tracción: negocios activos, pedidos, pagos registrados, personas capaci
 ### Publicado (verificado 2026-12-03)
 - app.kubiav.com: inicio "Bienvenido a la era digital", demos por subdominio y sección "Aprende con KubIA" con bloque Súmate. Postulaciones al programa gratuito hasta febrero 2027, primer programa en febrero.
 - taller.kubiav.com: Taller KubIA con calendario de gastos. Proyecto Vercel aparte, en la misma cuenta.
-- kubiav.com/tienda sigue abriendo WhatsApp.
+- kubiav.com/tienda lleva a app.kubiav.com (verificado 2026-12-07).
 - Cada repo tiene `main` igual a `claude/peaceful-cerf-krjxuv`, y Vercel publica desde `main`.
 
 ### Cumbre 4 dic

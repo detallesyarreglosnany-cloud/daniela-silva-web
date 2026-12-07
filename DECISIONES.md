@@ -10,6 +10,10 @@
 | 2026-11-17 | Nada se anuncia como disponible si no existe: pagos con bancos y SENIAT son "en diseño". | Credibilidad ante bancos e instituciones. |
 | 2026-11-17 | Micrositio interactivo + ficha PDF de 1 página para Banesco (no solo un PDF largo). | Los bancos suelen bloquear enlaces; el PDF siempre llega. |
 | 2026-11-17 | No usar la palabra "startup". | Pedido de Daniela. |
+| 2026-12-07 | La escuela gratuita se llama «Aprende con KubIA», con etiqueta «Programa piloto». | Nombre que ya existe en la app. |
+| 2026-12-07 | Daniela revisa todos los talleres y las opiniones antes de publicar. Su equipo aprende a verificar. | Calidad y cuidado de menores. |
+| 2026-12-07 | Los formadores no tienen cuenta ni panel por ahora: envían su material y reciben un resumen mensual por WhatsApp. | Simple para empezar. El panel llega en la etapa 3. |
+| 2026-12-07 | Orden: primero activar la Tienda Gratis real y después construir Aprende etapa 1. | La tienda está casi lista. |
 | 2026-11-18 | Trabajo con agentes: Opus (orquesta y estrategia), `programador` = Sonnet (escribe código), `lector` = Haiku (lee e inventaria). | Ahorro de tokens; ver README de agentes. |
 
 | 2026-11-18 | Sin cifras en la comunicación ("empresarios de Amazonas", no "300"). | Decisión de Daniela. |

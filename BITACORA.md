@@ -79,3 +79,20 @@
 - Presentación en PDF descargable (21 diapositivas): docs/cumbre/Presentacion-Pasaporte-Era-Digital.pdf. El QR de la diapositiva 18 abre https://app.kubiav.com.
 - Video de la cumbre: 4K horizontal, sin música, fotos de Drive en orden y sin repetir, con lugar, año y descripción. Salida de Venezuela en 2018, confirmado por Daniela. Cierre con el video del logo. Entregado también en 1080p.
 - Imágenes de patrocinadores: plantilla lista y ejemplo de Condimentos del Sur. Faltan los datos de los 32 comercios.
+
+## 2026-12-07 · Después de la Cumbre: Aprende con KubIA y activación de la tienda
+- La Cumbre fue productiva. Llegaron personas que quieren dar talleres gratis:
+  - coaching en liderazgo femenino;
+  - contadores, administradores y empresarios;
+  - educadores de adolescentes;
+  - médicos obstetras;
+  - academias de uñas;
+  - mensajes de aliento sin doctrina religiosa.
+- Diseño acordado:
+  - 6 caminos, organizados por necesidad y no por profesión;
+  - molde único de taller: bienvenida, de 3 a 5 módulos con video, herramienta y tarea, y constancia de participación;
+  - reglas para salud, menores, sin venta, y sin política ni religión.
+- Revisión del estado:
+  - La Tienda Gratis está lista en código y en base de datos, pero faltan claves en Vercel y la cuenta Resend.
+  - En la app no hay nada de cursos. Hay que construirlo.
+- Memoria privada guardada en app-kubia, commit c25bbc5, rama `ccr-eb33e5a8-z37asj`.
