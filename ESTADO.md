@@ -95,3 +95,6 @@ Hoja de tracción: negocios activos, pedidos, pagos registrados, personas capaci
 - Claves del servidor en Vercel, cuenta Resend, nombres o logos de patrocinadores.
 - Permisos para nombrar a la empresa local y a Galaxia Nails. Confirmar si Damasco acepta cuotas.
 - Fotos para la presentación.
+
+## Logo oficial · NO CAMBIAR
+Ver `marca/MARCA.md` y `marca/kubia-logo-oficial.png`. Fondo negro, «Kub» blanco, «IA» turquesa #03C6B0 y «Soluciones» blanco.
