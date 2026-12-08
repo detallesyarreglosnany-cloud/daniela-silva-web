@@ -108,3 +108,4 @@
 - **2026-12-08** · Tienda: formas de pago por tienda, repartidores propios, botones + y −, carrito fijo y número de WhatsApp con código de país. Publicado tras un arreglo rápido.
 - **2026-12-08** · Educación separada en dos: KubIA Aprende (gratis) y KubIA Capacitaciones (cursos pagos). Logo de KubIA Capacitaciones aprobado.
 - **2026-12-08** · KubIA Aprende publicada para revisión de Daniela. Capacitaciones sigue en construcción, sin publicar.
+- **2026-12-08** · Publicados KubIA Capacitaciones completa, el Panel KubIA central instalable y los programas «Por solicitud».
