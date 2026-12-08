@@ -1,6 +1,12 @@
 # ESTADO · Dónde quedamos
 
-**Última actualización:** 2026-12-07
+**Última actualización:** 2026-12-08
+
+## RETOMAR AQUÍ (2026-12-08)
+- **KubIA Aprende publicada para que Daniela la revise:** app.kubiav.com/aprende y su panel de revisión. Escuela gratis con voluntarios, registro de quien aprende y formulario «Quiero enseñar».
+- **KubIA Capacitaciones en construcción:** cursos grabados que venden los capacitadores, con verificación de Daniela. Base lista; faltan cursos, pagos y panel del capacitador. Se publica completa en un solo despliegue. El botón «Vende tu curso» queda escondido hasta entonces.
+- **Tienda:** formas de pago, repartidores propios, botones + y −, carrito fijo y arreglo del WhatsApp publicados el 8 dic.
+- Detalle privado en `app-kubia`, `docs/PENDIENTES.md`.
 
 ## RETOMAR AQUÍ (2026-12-07)
 Orden acordado con Daniela:

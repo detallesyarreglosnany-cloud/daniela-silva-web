@@ -105,3 +105,6 @@
 - app.kubiav.com/marketplace en línea: 19 categorías con Internacional, banners, Aliados desde el exterior, sección en el editor y enlace en cada tienda.
 - Base de datos preparada. Destacadas y ocultas las decide Daniela.
 - Vercel: encuesta-deploy respaldada en app-kubia/respaldos. kubia-presentacion duplica construcciones; Daniela la desconecta desde el panel.
+- **2026-12-08** · Tienda: formas de pago por tienda, repartidores propios, botones + y −, carrito fijo y número de WhatsApp con código de país. Publicado tras un arreglo rápido.
+- **2026-12-08** · Educación separada en dos: KubIA Aprende (gratis) y KubIA Capacitaciones (cursos pagos). Logo de KubIA Capacitaciones aprobado.
+- **2026-12-08** · KubIA Aprende publicada para revisión de Daniela. Capacitaciones sigue en construcción, sin publicar.
