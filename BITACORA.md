@@ -109,3 +109,4 @@
 - **2026-12-08** · Educación separada en dos: KubIA Aprende (gratis) y KubIA Capacitaciones (cursos pagos). Logo de KubIA Capacitaciones aprobado.
 - **2026-12-08** · KubIA Aprende publicada para revisión de Daniela. Capacitaciones sigue en construcción, sin publicar.
 - **2026-12-08** · Publicados KubIA Capacitaciones completa, el Panel KubIA central instalable y los programas «Por solicitud».
+- **2026-12-08** · Separación de textos Aprende y Capacitaciones lista para fusionar. Diseño del cobro de comisiones de Capacitaciones en revisión de Daniela; detalle privado en `app-kubia`.
