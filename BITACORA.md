@@ -110,3 +110,4 @@
 - **2026-12-08** · KubIA Aprende publicada para revisión de Daniela. Capacitaciones sigue en construcción, sin publicar.
 - **2026-12-08** · Publicados KubIA Capacitaciones completa, el Panel KubIA central instalable y los programas «Por solicitud».
 - **2026-12-08** · Separación de textos Aprende y Capacitaciones lista para fusionar. Diseño del cobro de comisiones de Capacitaciones en revisión de Daniela; detalle privado en `app-kubia`.
+- **2026-12-08** · Diseño del cobro de comisiones de Capacitaciones aprobado en lo funcional; versión consolidada en revisión de Daniela. Detalle privado en `app-kubia`.
