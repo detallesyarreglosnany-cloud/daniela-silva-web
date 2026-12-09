@@ -9,18 +9,25 @@ Sitio estático (HTML/CSS/JS) publicado en Vercel desde la raíz del repo. Sin b
 - Este repo es **público**: no guardar aquí estrategia, propuestas a terceros ni datos sensibles.
 
 ## Cómo se reparte el trabajo (obligatorio en toda sesión)
-La sesión principal (Opus) **orquesta**: decide, diseña, revisa el diff, hace commit y push. Delegar así:
+Objetivo: gastar menos tokens. Cada modelo hace solo lo que le toca.
 
-| Tarea | Quién | Ejemplo |
-|---|---|---|
-| Preguntas concretas sobre el proyecto: ubicar archivos, textos, precios, nombres; devolver `ruta:línea` | `lector` (Haiku, solo lectura) | "¿Dónde está el hero y qué dice?" |
-| Implementar una tarea **ya decidida**, con archivos y criterios claros | `programador` (Sonnet, no hace commit) | "Cambia el hero por este texto en index.html" |
-| Estrategia, decisiones, textos para instituciones, revisión final | Opus (sesión principal) | Plan Banesco, biografía |
+| Modelo | Papel | Hace | No hace |
+|---|---|---|---|
+| **Opus** (sesión principal) | Orquestador | Decide, diseña, escribe textos importantes, revisa el diff y verifica el resultado, hace commit y push | Leer archivos largos para buscar algo, escribir código repetitivo |
+| **Sonnet** (`programador` y agentes de módulo) | Ejecutor | Implementa tareas ya decididas, con archivos y criterio de terminado | Decidir estrategia, hacer commit |
+| **Haiku** (`lector`) | Lector | Ubica archivos, textos, precios y nombres; responde con `ruta:línea` | Modificar archivos, auditar, opinar de diseño |
 
-- Tarea grande = primero `lector` para ubicar, luego Opus decide, luego `programador` implementa, y Opus revisa.
-- Tarea pequeña (1-2 líneas) = hacerla directo; lanzar un agente cuesta más.
-- No pedirle a `lector` que "lea todo el proyecto" ni que audite: solo preguntas concretas.
-- Al lanzar `programador`, darle la tarea completa (archivos, texto exacto, criterio de terminado): empieza sin contexto.
+Flujo de una tarea grande:
+1. `lector` ubica lo necesario.
+2. Opus decide qué hacer.
+3. `programador` implementa con instrucciones completas: archivos, texto exacto y criterio de terminado, porque empieza sin contexto.
+4. Opus revisa el diff y verifica antes del commit.
+
+Reglas:
+- Tarea pequeña de 1 o 2 líneas: Opus la hace directo, porque lanzar un agente cuesta más.
+- Antes de abrir un archivo largo, Opus manda a `lector` con una pregunta concreta. Nunca "lee todo el proyecto".
+- Tareas independientes entre sí: lanzar los agentes en paralelo.
+- Opus no repite en el chat lo que ya está en un archivo; resume en pocas líneas.
 
 ## Reglas de contenido
 - No inventar títulos, fechas, cifras, clientes ni logos. Lo no confirmado: `[POR CONFIRMAR]`.
