@@ -111,3 +111,8 @@
 - **2026-12-08** · Publicados KubIA Capacitaciones completa, el Panel KubIA central instalable y los programas «Por solicitud».
 - **2026-12-08** · Separación de textos Aprende y Capacitaciones lista para fusionar. Diseño del cobro de comisiones de Capacitaciones en revisión de Daniela; detalle privado en `app-kubia`.
 - **2026-12-08** · Diseño del cobro de comisiones de Capacitaciones aprobado en lo funcional; versión consolidada en revisión de Daniela. Detalle privado en `app-kubia`.
+
+## 2026-12-09 · Certificados de la cumbre y regla de trabajo por modelos
+- Certificados: el modelo ganador es la versión con franja azul a la izquierda y todo centrado. Hay tres modelos: participación, reconocimiento para protocolo y reconocimiento para patrocinadores, este último con el logo y el nombre en mayúsculas. Llevan el QR a cumbre.kubiav.com, que todavía no existe. Las 4 firmas van escaneadas. No dicen horas académicas, solo duración de 7 horas, de 2:00 a 9:00 pm. Los archivos están en el scratchpad de la sesión: cert/cert2.html y logos 01 a 32.
+- Pendiente: las firmas de José Ramón, Juan Ernesto y Tania, que la usuaria va a subir; la firma de Daniela, que se hace en kubia-presentacion.vercel.app/firma.html; y las listas de asistentes y de protocolo con nombre y cédula.
+- Regla de trabajo Opus, Sonnet y Haiku escrita en el CLAUDE.md de app-kubia, TALLER-KUBIA y daniela-silva-web. En app-kubia se fusionó con el CLAUDE.md que llegó en el PR 1.
