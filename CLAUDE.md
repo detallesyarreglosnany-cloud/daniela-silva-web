@@ -3,6 +3,7 @@
 Sitio estático (HTML/CSS/JS) publicado en Vercel desde la raíz del repo. Sin build.
 
 ## Antes de trabajar
+- **Primero leer `docs/contexto/`**, en especial `FORMA_DE_TRABAJO.md`: quién hace qué entre Opus, Sonnet y Haiku, el flujo obligatorio y cómo ser proactivo. Se aplica siempre, sin que Daniela lo recuerde.
 - La memoria del proyecto (estado, plan, decisiones, ideas en espera, bitácora) vive en la rama **`kubia-hq`** de este repo.
   Al empezar: `git fetch origin kubia-hq && git show origin/kubia-hq:ESTADO.md`
   Al terminar una tarea: `git worktree add ../kubia-hq kubia-hq` (si no existe), actualizar `ESTADO.md` y `BITACORA.md`, commit y push a `kubia-hq`.
