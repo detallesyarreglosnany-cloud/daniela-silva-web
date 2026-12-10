@@ -117,3 +117,7 @@
 - Pendiente: las firmas de José Ramón, Juan Ernesto y Tania, que la usuaria va a subir; la firma de Daniela, que se hace en kubia-presentacion.vercel.app/firma.html; y las listas de asistentes y de protocolo con nombre y cédula.
 - Regla de trabajo Opus, Sonnet y Haiku escrita en el CLAUDE.md de app-kubia, TALLER-KUBIA y daniela-silva-web. En app-kubia se fusionó con el CLAUDE.md que llegó en el PR 1.
 - **2026-12-09** · Diseño del cobro de comisiones de Capacitaciones aprobado. Primera fase técnica hecha en la rama de app-kubia, sin tocar producción.
+
+## 2026-12-10 · Documento de forma de trabajo
+- Nuevo `docs/contexto/FORMA_DE_TRABAJO.md` en los tres repos, en la rama `claude/forma-de-trabajo`. El CLAUDE.md de cada uno manda a leerlo primero.
+- En TALLER-KUBIA, el CLAUDE.md de esta rama incluye todo lo de la rama `claude/peaceful-cerf-krjxuv`; basta fusionar esta.

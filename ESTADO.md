@@ -51,6 +51,7 @@ Orden acordado con Daniela:
 - Menú de 7 enlaces: Soluciones, Míralo funcionando, Planes, Capacitación, Nosotros, Alianzas, Diagnóstico gratis. Pie con Mi historia, Comparte y gana y Cumbre Amazonas 2026.
 
 ## FORMA DE TRABAJO (desde 2026-11-18)
+**Desde 2026-12-10:** la regla de modelos y agentes vive en `docs/contexto/FORMA_DE_TRABAJO.md` de cada repo, y el CLAUDE.md manda a leerla primero. Opus 5.5 orquesta, diseña, verifica y aprueba; Sonnet 5.5 ejecuta; Haiku 5.5 lee y busca. Se aplica sin que Daniela lo recuerde. Rama `claude/forma-de-trabajo` en app-kubia, daniela-silva-web y TALLER-KUBIA, pendiente de que Daniela fusione.
 Cambios por LOTES completos: planear → construir todo → verificar → publicar una sola vez. Nada de publicar frase por frase.
 
 ## LOTE 1 · PUBLICADO (2026-11-18)
