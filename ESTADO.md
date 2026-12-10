@@ -9,7 +9,7 @@
 
 ## Proyecto nuevo en análisis (2026-12-10)
 - Programa de formación de KubIA. Documentos privados en app-kubia, rama `claude/ia-en-accion`.
-- Página de diagnóstico `/ia-en-accion` y su sección en el Panel KubIA: construidas, probadas y revisadas en esa rama. Tablas creadas en producción el 2026-12-10. Falta que Daniela fusione la solicitud de cambios #2 de app-kubia para publicarla.
+- Página de diagnóstico `/ia-en-accion` y su sección en el Panel KubIA: construidas, probadas y revisadas en esa rama. Tablas creadas en producción el 2026-12-10. PUBLICADA el 2026-12-10 tras fusionar la solicitud de cambios #2. Pendiente: vista previa propia al compartir el enlace y campaña.
 
 ## RETOMAR AQUÍ (2026-12-08)
 - **KubIA Aprende publicada para que Daniela la revise:** app.kubiav.com/aprende y su panel de revisión. Escuela gratis con voluntarios, registro de quien aprende y formulario «Quiero enseñar».
