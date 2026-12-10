@@ -121,3 +121,6 @@
 ## 2026-12-10 · Documento de forma de trabajo
 - Nuevo `docs/contexto/FORMA_DE_TRABAJO.md` en los tres repos, en la rama `claude/forma-de-trabajo`. El CLAUDE.md de cada uno manda a leerlo primero.
 - En TALLER-KUBIA, el CLAUDE.md de esta rama incluye todo lo de la rama `claude/peaceful-cerf-krjxuv`; basta fusionar esta.
+
+## 2026-12-10 · Diagnóstico de formación
+- Página pública de diagnóstico y panel privado construidos por etapas en app-kubia, rama `claude/ia-en-accion`. Pruebas en verde y revisión independiente apta. No publicado.
