@@ -1,6 +1,14 @@
 # ESTADO · Dónde quedamos
 
-**Última actualización:** 2026-12-08
+**Última actualización:** 2026-12-10
+
+## RETOMAR AQUÍ · APP KUBIA (2026-12-10)
+- **Comisiones de Capacitaciones en PAUSA por decisión de Daniela**, en la última parte de la Fase A2: pasar el servidor y las pantallas al modelo nuevo. Fases A1 y A2 hasta el borrado del esquema viejo: hechas y probadas. Lo de la parte final está guardado como WIP sin verificar en la rama `ccr-eb33e5a8-z37asj` de app-kubia, commit de 2026-12-10.
+- Al retomar: terminar ese WIP, correr pruebas sin omitidas, build, revisión del verificador y commit. Luego Fase A3, panel de Daniela. Nada en producción hasta la Fase A5 con su aprobación.
+- Detalle privado en `app-kubia/docs/PENDIENTES.md` y `docs/capacitaciones/`.
+
+## Proyecto nuevo en análisis (2026-12-10)
+- Programa de formación de KubIA. Documentos privados en app-kubia, rama `claude/ia-en-accion`.
 
 ## RETOMAR AQUÍ (2026-12-08)
 - **KubIA Aprende publicada para que Daniela la revise:** app.kubiav.com/aprende y su panel de revisión. Escuela gratis con voluntarios, registro de quien aprende y formulario «Quiero enseñar».
