@@ -129,4 +129,4 @@
 - Videos hechos con HyperFrames y ElevenLabs en el estudio de la sesión: "a la medida", "pedidos por WhatsApp" y "4 sistemas". Los archivos no van al repo público.
 - Daniela aprobó coral y ámbar como colores de apoyo en el video de los 4 sistemas.
 - Idea en espera: reel a cámara "¿Qué hace KubIA?", ver IDEAS-EN-ESPERA.
-- En curso: video del tablero en acción, con venta en vivo, control desde el celular y asistente virtual.
+- Video "tablero KubIA" hecho: 76 s, vertical, diálogo con dos voces venezolanas en tono jocoso. Muestra venta en vivo, control desde el celular, apagón, panel con dashboards, finanzas, marketing y ventas, el asistente virtual, el acompañamiento y el footer "© 2026 Todos los derechos reservados · KubIA Soluciones · Realizado y desarrollado por Daniela Silva". Daniela confirmó que el asistente virtual ya existe. No se habla de pago único ni de renovaciones.
