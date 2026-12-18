@@ -124,3 +124,9 @@
 
 ## 2026-12-10 · Diagnóstico de formación
 - Página pública de diagnóstico y panel privado construidos por etapas en app-kubia, rama `claude/ia-en-accion`. Pruebas en verde y revisión independiente apta. No publicado.
+
+## 2026-12-18 · Reels con motion graphics
+- Videos hechos con HyperFrames y ElevenLabs en el estudio de la sesión: "a la medida", "pedidos por WhatsApp" y "4 sistemas". Los archivos no van al repo público.
+- Daniela aprobó coral y ámbar como colores de apoyo en el video de los 4 sistemas.
+- Idea en espera: reel a cámara "¿Qué hace KubIA?", ver IDEAS-EN-ESPERA.
+- En curso: video del tablero en acción, con venta en vivo, control desde el celular y asistente virtual.
