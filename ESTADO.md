@@ -1,5 +1,7 @@
 # ESTADO · Dónde quedamos
 
+> Desde el 2026-12-21 el estado y la bitácora de la app KubIA viven en el repo privado de la app. Este archivo queda para la web kubiav.com.
+
 **Última actualización:** 2026-12-10
 
 ## RETOMAR AQUÍ · APP KUBIA (2026-12-10)
