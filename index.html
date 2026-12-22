@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>KubIA Soluciones · Deja el cuaderno. Tu negocio cabe en tu bolsillo.</title>
-<meta name="description" content="Ventas, pedidos, inventario y finanzas en un solo lugar, desde tu teléfono y vendiendo 24/7. Tienda con QR, precios en las monedas que uses a la tasa del día, y funciona sin internet. Hecho en Amazonas, para el mundo.">
-<meta name="theme-color" content="#0B1210">
+<title>KubIA Soluciones · Herramientas y sistemas que crecen contigo</title>
+<meta name="description" content="Empiezas con lo que necesitas hoy. Cuando tu negocio crece, sumas gestión, inventario y administración sin empezar de cero. Hecho en Amazonas.">
+<meta name="theme-color" content="#050B08">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_VE">
-<meta property="og:title" content="KubIA Soluciones · Tu negocio cabe en tu bolsillo">
-<meta property="og:description" content="Tienda con QR, pedidos, inventario y finanzas desde tu teléfono. Funciona sin internet. Hecho en Amazonas, para el mundo.">
+<meta property="og:title" content="KubIA Soluciones · Herramientas y sistemas que crecen contigo">
+<meta property="og:description" content="Empiezas con lo que necesitas hoy. Cuando tu negocio crece, sumas gestión, inventario y administración sin empezar de cero. Hecho en Amazonas.">
 <meta property="og:image" content="https://kubiav.com/assets/og-kubia.png">
 <meta property="og:url" content="https://kubiav.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -22,494 +22,335 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Space+Grotesk:wght@600&display=swap">
 <style>
+/* ==== 1. TOKENS: para cambiar la marca, edita solo este bloque ==== */
 :root{
-  --ink:#0B1210; --ink2:#111A17; --ink3:#18241F; --line:#22322C;
-  --em:#10B981; --em2:#34D399; --emd:#0A7D58; --glow:rgba(16,185,129,.35);
-  --white:#FFFFFF; --paper:#F4F7F5; --muted:#8FA39B; --muted2:#5E6F68; --text:#E8EFEC;
-  --r:22px; --gut:clamp(16px,4vw,40px); --max:1160px;
+  --bg:#050B08; --bg-elev:#0A1410; --bg-elev-2:#0F1C16;
+  --fg:#FFFFFF; --fg-muted:#A7B5AE; --fg-subtle:#6F7F77;
+  --brand:#10B981; --brand-light:#34D399; --brand-ink:#04130D; --brand-soft:rgba(16,185,129,.12);
+  --line:rgba(255,255,255,.08); --line-strong:rgba(255,255,255,.16);
+  --font-display:'Space Grotesk',system-ui,sans-serif; --font-body:'DM Sans',system-ui,sans-serif;
+  --radius:14px; --radius-sm:10px;
+  --space-section:clamp(72px,10vw,128px); --container:1200px; --gut:clamp(20px,4vw,40px);
+  --ease:cubic-bezier(.2,.8,.2,1);
 }
+/* ==== 2. BASE ==== */
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--ink);color:var(--text);font-family:Sora,system-ui,sans-serif;font-weight:400;line-height:1.55;overflow-x:hidden}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.6;overflow-x:hidden}
+@media(min-width:900px){body{font-size:17px}}
 img,video{max-width:100%;display:block;height:auto}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-.wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--gut)}
-section{position:relative;padding-block:clamp(48px,6vw,84px)}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--em2)}
-.eyebrow::before{content:"";width:18px;height:2px;background:var(--em);border-radius:2px}
-h1,h2,h3{font-weight:700;letter-spacing:-.035em;line-height:1.05;color:var(--white)}
-h2{font-size:clamp(30px,4.2vw,48px);margin:10px 0 12px}
-h3{font-size:20px;letter-spacing:-.02em;line-height:1.2}
-.lead{font-size:clamp(16px,1.9vw,19px);color:var(--muted);max-width:620px}
-.serif{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;letter-spacing:0}
-.em{color:var(--em)}
+summary{cursor:pointer}
+.wrap{max-width:var(--container);margin:0 auto;padding-inline:var(--gut)}
+section{position:relative;padding-block:var(--space-section);scroll-margin-top:64px}
+.tight{padding-top:0}
+.alt{background:var(--bg-elev);border-block:1px solid var(--line)}
+.ic{width:24px;height:24px;flex:none;color:var(--brand-light)}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,48px);margin:14px 0 18px}
+h3{font-size:20px;line-height:1.25}
+b,strong{font-weight:500}
+.lead{color:var(--fg-muted);max-width:62ch}
+.lead b{color:var(--fg)}
+.em{color:var(--brand-light)}
 .center{text-align:center}.center .lead{margin-inline:auto}
+.eyebrow{display:inline-block;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-light)}
+:focus-visible{outline:2px solid var(--brand-light);outline-offset:3px;border-radius:var(--radius-sm)}
+h3[tabindex]:focus{outline:none}
 
-/* Botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s}
-.btn:active{transform:scale(.97)}
-.btn-em{background:var(--em);color:#04140E;box-shadow:0 10px 30px -8px var(--glow)}
-.btn-em:hover{background:var(--em2);box-shadow:0 14px 40px -6px var(--glow)}
-.btn-ghost{border:1.5px solid var(--line);color:var(--white);background:rgba(255,255,255,.02)}
-.btn-ghost:hover{border-color:var(--em);color:var(--em2)}
-.btn svg{width:20px;height:20px;flex:none}
+/* ==== 3. BOTONES ==== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 22px;border-radius:var(--radius-sm);font-weight:500;font-size:16px;line-height:1.25;text-align:center;transition:background .2s var(--ease),border-color .2s var(--ease)}
+.btn svg{width:20px;height:20px;flex:none;color:inherit}
+.btn-em{background:var(--brand);color:var(--brand-ink)}
+.btn-em:hover{background:var(--brand-light)}
+.btn-ghost{border:1px solid var(--line-strong);color:var(--fg)}
+.btn-ghost:hover{border-color:var(--brand)}
+.link{display:inline-flex;align-items:center;min-height:44px;font-weight:500;border-bottom:1px solid var(--line-strong)}
+.link:hover{border-color:var(--brand)}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:32px}
 
-/* Logo */
-.logo{display:inline-flex;align-items:flex-end;font-weight:600;letter-spacing:-.045em;line-height:.78;font-size:26px;color:var(--white)}
-.logo .ia{position:relative;color:var(--em)}
-.logo .sol{position:absolute;right:.02em;top:100%;margin-top:3px;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:.34em;letter-spacing:0;color:var(--muted);white-space:nowrap;line-height:1}
+/* ==== 4. BARRA ==== */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(5,11,8,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent}
+.nav.solid{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.nav nav{display:none;gap:32px;font-size:15px;color:var(--fg-muted)}
+.nav nav a{display:inline-flex;align-items:center;min-height:44px}
+.nav nav a:hover{color:var(--fg)}
+.nav-cta{flex:none;min-height:44px;padding:8px 14px;font-size:14px}
+@media(min-width:860px){.nav nav{display:flex}}
 
-/* Navegación */
-.nav{position:fixed;inset:0 0 auto 0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-.nav.solid{background:rgba(11,18,16,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
-.nav nav{display:none;gap:28px;font-size:14px;color:var(--muted)}
-.nav nav a:hover{color:var(--white)}
-.nav nav a{white-space:nowrap}
-.nav .btn{min-height:42px;padding:0 18px;font-size:14px}
-@media(min-width:1100px){.nav nav{display:flex;gap:16px}}
-.nav .btn{flex:none}
-@media(min-width:1280px){.nav nav{gap:26px}}
-@media(max-width:1180px){.nav nav a[href='#comparte']{display:none}}
+/* ==== 5. PORTADA ==== */
+.hero{padding-top:calc(116px + env(safe-area-inset-top,0px));overflow:hidden}
+.hero::before{content:"";position:absolute;width:900px;height:900px;right:-300px;top:-300px;background:radial-gradient(closest-side,rgba(16,185,129,.18),transparent);pointer-events:none}
+.hero-grid{display:grid;gap:64px;align-items:center;position:relative}
+@media(min-width:960px){.hero-grid{grid-template-columns:7fr 5fr}}
+.stamp{display:inline-block;padding:6px 12px;border:1px solid var(--line-strong);border-radius:999px;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-light)}
+h1{font-size:clamp(38px,5.8vw,72px);line-height:1.04;margin:24px 0}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);max-width:52ch}
+.stage{position:relative;max-width:380px;width:100%;margin:0 auto;height:540px}
+.phone{position:absolute;left:50%;transform:translateX(-50%);width:256px;height:540px;border-radius:40px;padding:8px;background:var(--bg-elev-2);border:1px solid var(--line-strong)}
+.phone .scr{width:100%;height:100%;border-radius:32px;overflow:hidden;background:var(--fg)}
+.qrcard,.order{position:absolute;background:var(--bg-elev);border:1px solid var(--line-strong);border-radius:var(--radius)}
+.qrcard{left:0;bottom:40px;width:124px;padding:10px;background:var(--fg);color:var(--brand-ink)}
+.qrcard span{display:block;text-align:center;font-size:11px;font-weight:500;margin-top:6px}
+.order{right:0;top:90px;display:flex;gap:12px;align-items:center;padding:12px 16px}
+.order b{display:block;font-size:14px}.order small{font-size:12px;color:var(--fg-muted)}
+.refchip{display:none;margin-top:18px;padding:8px 14px;border-radius:999px;background:var(--brand-soft);font-size:13px;color:var(--brand-light);width:fit-content}
+.refchip.on{display:block}
 
-/* Fondo tecnológico */
-.orb{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;opacity:.55}
-
-/* Portada */
-.hero{padding-top:calc(100px + env(safe-area-inset-top,0px));padding-bottom:48px;overflow:hidden;display:flex;align-items:center}
-.hero .orb.a{width:520px;height:520px;background:#0E9F6E;top:-180px;right:-160px}
-.hero .orb.b{width:380px;height:380px;background:#064E3B;bottom:-120px;left:-140px}
-.hero-grid{display:grid;gap:56px;align-items:center;position:relative}
-@media(min-width:960px){.hero-grid{grid-template-columns:1.08fr .92fr}}
-.stamp{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 10px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.03)}
-.stamp i{width:8px;height:8px;border-radius:50%;background:var(--em);box-shadow:0 0 0 4px rgba(16,185,129,.18);animation:pulse 2s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(16,185,129,0)}}
-.hero h1{font-size:clamp(38px,5.6vw,66px);margin:18px 0 18px}
-.hero h1 .line2{display:block;color:var(--em)}
-.hero .lead{font-size:clamp(17px,2vw,20px);color:#B5C4BE}
-.hero .lead b{color:var(--white);font-weight:600}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-
-.founder-mini{display:flex;align-items:center;gap:12px;margin-top:28px}
-.founder-mini img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center 20%;border:2px solid var(--em)}
-.founder-mini b{display:block;color:var(--white);font-size:15px;font-weight:600}
-.founder-mini span{font-size:13px;color:var(--muted)}
-
-/* Teléfono + QR animado */
-.stage{position:relative;height:560px;max-width:440px;margin:0 auto;width:100%}
-.phone{position:absolute;left:50%;top:0;transform:translateX(-50%);width:258px;height:548px;border-radius:42px;background:#050807;padding:9px;box-shadow:0 0 0 1.5px #2A3A34,0 40px 80px -20px rgba(0,0,0,.8),0 0 120px -30px var(--glow)}
-.phone .scr{width:100%;height:100%;border-radius:34px;overflow:hidden;background:#fff;position:relative}
-.phone .scr img{width:100%;height:auto;animation:scrollapp 14s ease-in-out infinite}
-@keyframes scrollapp{0%,18%{transform:translateY(0)}45%,62%{transform:translateY(-26%)}88%,100%{transform:translateY(0)}}
-.phone .notch{position:absolute;top:13px;left:50%;transform:translateX(-50%);width:64px;height:18px;border-radius:20px;background:#050807;z-index:2}
-.phone .scr{padding-top:22px}
-.qrcard{position:absolute;left:-6px;bottom:52px;width:132px;padding:12px;border-radius:18px;background:#fff;box-shadow:0 20px 50px -10px rgba(0,0,0,.6);transform:rotate(-7deg);animation:float 6s ease-in-out infinite}
-.qrcard img{width:100%;border-radius:6px}
-.qrcard span{display:block;text-align:center;font-size:10px;font-weight:700;color:var(--ink);margin-top:6px;letter-spacing:.02em}
-.qrcard::after{content:"";position:absolute;inset:-3px;border-radius:21px;border:2px solid var(--em);opacity:0;animation:qrglow 4s ease-in-out infinite}
-.qrcard .scanline{position:absolute;left:12px;right:12px;height:2px;top:14px;background:var(--em);box-shadow:0 0 12px 3px var(--glow);animation:scan 4s ease-in-out infinite}
-@keyframes scan{0%,100%{top:14px;opacity:0}10%{opacity:1}45%{top:116px;opacity:1}55%,99%{opacity:0;top:116px}}
-@keyframes qrglow{0%,40%{opacity:0}50%,70%{opacity:1}90%,100%{opacity:0}}
-@keyframes float{50%{transform:rotate(-7deg) translateY(-10px)}}
-.order{position:absolute;right:-4px;top:96px;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:16px;background:rgba(17,26,23,.92);border:1px solid var(--line);backdrop-filter:blur(8px);box-shadow:0 20px 40px -12px rgba(0,0,0,.6);animation:fly 7s ease-in-out infinite}
-.order .ic{width:34px;height:34px;border-radius:10px;background:rgba(16,185,129,.16);display:grid;place-items:center;color:var(--em)}
-.order b{display:block;font-size:13px;color:var(--white)}
-.order small{font-size:11px;color:var(--muted)}
-@keyframes fly{0%,8%{opacity:0;transform:translate(-90px,160px) scale(.7)}22%,78%{opacity:1;transform:none}92%,100%{opacity:0;transform:translate(10px,-10px)}}
-.paid{position:absolute;right:16px;bottom:120px;padding:9px 14px;border-radius:999px;background:var(--em);color:#04140E;font-size:12px;font-weight:700;box-shadow:0 10px 30px -6px var(--glow);animation:pop 7s ease-in-out infinite}
-@keyframes pop{0%,40%{opacity:0;transform:scale(.6)}48%,85%{opacity:1;transform:scale(1)}95%,100%{opacity:0}}
-@media(max-width:420px){.stage{height:520px}.phone{width:236px;height:502px}.qrcard{width:112px;left:-2px}.order{right:0}}
-
-/* Problema */
-.problem{background:var(--paper);color:var(--ink)}
-.problem h2{color:var(--ink)}
-.problem .eyebrow{color:var(--emd)}
-.problem .lead{color:var(--muted2)}
-.pgrid{display:grid;gap:48px;align-items:center}
-@media(min-width:960px){.pgrid{grid-template-columns:1.1fr .9fr}}
-.pains{display:grid;gap:12px;margin:30px 0}
-@media(min-width:600px){.pains{grid-template-columns:1fr 1fr}}
-.pain{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:18px;background:#fff;border:1px solid #E2E8E5}
-.pain .e{font-size:24px;line-height:1}
-.pain p{font-size:15px;font-weight:600;color:var(--ink);line-height:1.35}
-.closing{font-size:clamp(19px,2.4vw,24px);font-weight:600;color:var(--ink);letter-spacing:-.02em;line-height:1.35;max-width:540px}
-.closing span{color:var(--emd)}
-.reel{position:relative;width:100%;max-width:320px;margin:0 auto;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#000;box-shadow:0 30px 60px -20px rgba(11,18,16,.45)}
-.reel video{width:100%;height:100%;object-fit:cover}
-.reel .snd{position:absolute;right:12px;bottom:12px;padding:8px 12px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:600;backdrop-filter:blur(6px)}
-
-/* Calculadora */
-.calc{background:var(--ink2);border-block:1px solid var(--line)}
-.calcbox{display:grid;gap:18px;margin-top:28px;padding:clamp(20px,4vw,36px);border-radius:28px;background:var(--ink);border:1px solid var(--line)}
-@media(min-width:900px){.calcbox{grid-template-columns:1.2fr .8fr;align-items:center}}
-.sliders{display:grid;gap:20px}
-.sliders label{display:grid;grid-template-columns:1fr auto;gap:8px 12px;font-size:14px;color:#C4D2CC}
-.sliders b{color:var(--em2);font-size:18px}
-.sliders input{grid-column:1/-1;width:100%;accent-color:var(--em);height:28px}
-.cres{text-align:center;padding:24px;border-radius:22px;background:linear-gradient(160deg,rgba(225,29,72,.14),var(--ink2));border:1px solid rgba(225,29,72,.35)}
-.cres small{color:var(--muted);font-size:13px}
-.cres .big{font-size:clamp(44px,8vw,64px);font-weight:800;letter-spacing:-.05em;color:#FB7185;line-height:1.05;margin:4px 0}
-.cres p{font-size:12.5px;color:var(--muted2);margin:12px 0 16px}
-.cres .btn{width:100%}
-
-/* QR momento */
-.qr{overflow:hidden;text-align:center}
-.qr .orb{width:640px;height:640px;background:#0E9F6E;left:50%;top:40%;transform:translate(-50%,-50%);opacity:.22}
-.qr h2{font-size:clamp(36px,5.6vw,64px);letter-spacing:-.05em}
-.qr h2 span{display:inline-block;opacity:.18;transition:opacity .5s,color .5s}
-.qr h2 span.on{opacity:1}
-.qr h2 span:last-child.on{color:var(--em)}
-.steps3{display:grid;gap:14px;margin:32px auto 22px;max-width:980px;text-align:left}
-@media(min-width:800px){.steps3{grid-template-columns:repeat(3,1fr)}}
-.s3{position:relative;padding:26px;border-radius:var(--r);background:linear-gradient(180deg,var(--ink3),var(--ink2));border:1px solid var(--line);overflow:hidden}
-.s3 .n{font-size:12px;font-weight:700;color:var(--em);letter-spacing:.14em}
-.s3 .e{font-size:34px;margin:14px 0 10px}
-.s3 p{color:var(--muted);font-size:15px}
-.s3::after{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--em);transition:width 1.2s ease}
-.s3.in::after{width:100%}
-.fx{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:8px}
-.chip{padding:9px 16px;border-radius:999px;border:1px solid var(--line);font-size:14px;color:var(--text);background:rgba(255,255,255,.03)}
-.chip b{color:var(--em2);font-weight:700}
-
-/* Soluciones */
-.grp-t{display:flex;margin-top:36px}
-.cards{display:grid;gap:14px;margin-top:14px;align-items:start}
-.soon{margin-top:44px;padding:22px;border-radius:var(--r);border:1px dashed rgba(16,185,129,.4)}
-.soon-chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 12px}
-.soon-chips span{padding:8px 14px;border-radius:999px;background:var(--ink2);border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--white)}
-.soon p{font-size:13px;color:var(--muted)}
-@media(min-width:680px){.cards{grid-template-columns:1fr 1fr}}
-@media(min-width:1020px){.cards{grid-template-columns:repeat(3,1fr)}}
-.card{position:relative;overflow:hidden;border-radius:var(--r);background:radial-gradient(120% 90% at 100% 0%,color-mix(in srgb,var(--c) 22%,transparent),transparent 60%),var(--ink2);border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));transition:border-color .3s,transform .3s}
-.card::before{content:attr(data-e);position:absolute;right:-18px;top:-14px;font-size:150px;line-height:1;opacity:.2;transform:rotate(-12deg);pointer-events:none;transition:transform .5s,opacity .5s}
-.card:hover::before,.card[open]::before{transform:rotate(-4deg) scale(1.08);opacity:.28}
-.card:hover{border-color:var(--c);transform:translateY(-3px)}
-.card summary,.card .body{position:relative;z-index:1}
-.card summary{list-style:none;cursor:pointer;padding:26px 26px 22px}
-.card summary::-webkit-details-marker{display:none}
-.card .tag{display:inline-flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:18px;font-size:32px;line-height:1;background:color-mix(in srgb,var(--c) 20%,transparent);border:1px solid color-mix(in srgb,var(--c) 40%,transparent);margin-bottom:18px;box-shadow:0 10px 30px -12px var(--c)}
-.card h3 .k{color:var(--muted);font-weight:400}
-.card p.f{color:var(--muted);font-size:15px;margin-top:8px}
-.card .more{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:13px;font-weight:600;color:var(--c)}
-.card .more::after{content:"+";font-size:18px;line-height:1;transition:transform .3s}
-.card[open] .more::after{transform:rotate(45deg)}
-.card[open]{border-color:var(--c)}
-.card .body{padding:0 26px 26px}
-.card ul{list-style:none;display:grid;gap:9px;border-top:1px solid var(--line);padding-top:18px}
-.card li{display:flex;gap:10px;font-size:14px;color:#C4D2CC}
-.card li::before{content:"";flex:none;width:6px;height:6px;margin-top:8px;border-radius:50%;background:var(--c)}
-.case{margin-top:16px;padding:14px;border-radius:14px;background:rgba(16,185,129,.08);border:1px dashed rgba(16,185,129,.35);font-size:13px;color:#C4D2CC}
-.case b{color:var(--white)}
-.case .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px;text-align:center}
-.case .nums strong{display:block;font-size:20px;color:var(--em2);letter-spacing:-.02em}
-.card .pz{margin-top:14px;font-size:13px;font-weight:600;color:var(--muted)}
-@media(min-width:1020px){.card.corp{grid-column:auto}}
-.card .wa{display:inline-flex;margin-top:18px;font-size:14px;font-weight:600;color:var(--c)}
-
-.rubros{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
-.rubros span{font-size:13px;color:var(--muted);margin-right:4px}
-.rubros a{padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:13px;background:var(--ink2)}
-.rubros a:hover{border-color:var(--em);color:var(--em2)}
-/* Hecho aquí */
-.here{background:var(--ink2);border-block:1px solid var(--line)}
-.five{display:grid;gap:12px;margin-top:28px}
-@media(min-width:680px){.five{grid-template-columns:1fr 1fr}}
-@media(min-width:1020px){.five{grid-template-columns:repeat(5,1fr)}}
-.fv{position:relative;padding:22px;border-radius:var(--r);background:var(--ink);border:1px solid var(--line)}
-.fv .e{display:block;font-size:34px;margin-bottom:14px}
-.fv s{display:block;font-size:14px;color:var(--muted2);text-decoration-color:#E11D48;text-decoration-thickness:2px}
-.fv p{font-size:15px;font-weight:600;color:var(--white);margin-top:8px;line-height:1.4}
-.fv p::before{content:"✓ ";color:var(--em)}
-.punch{margin-top:34px;font-size:clamp(20px,2.6vw,28px);font-weight:700;letter-spacing:-.02em;line-height:1.3;color:var(--white);max-width:820px}
-.offline-demo{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:12px;font-weight:600}
-.offline-demo{color:#F59E0B}.offline-demo .dot{width:8px;height:8px;border-radius:50%;background:currentColor;transition:background .3s}
-.offline-demo.ok{color:var(--em2)}
-
-.sync{display:grid;gap:22px;align-items:center;margin-top:28px;padding:clamp(22px,4vw,34px);border-radius:var(--r);background:linear-gradient(120deg,rgba(16,185,129,.16),var(--ink) 70%);border:1px solid rgba(16,185,129,.4)}
-@media(min-width:900px){.sync{grid-template-columns:1fr 1.1fr}}
-.problem .sync{background:linear-gradient(120deg,#0B3D2E,var(--ink) 70%)}
-.problem .sync h3{color:var(--white)}
-.problem .closing{margin-top:22px}
-.sync h3{font-size:clamp(22px,2.6vw,28px)}
-.sync p{color:var(--muted);margin-top:8px;font-size:15px}
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;position:relative}
-.flow::before{content:"";position:absolute;left:12%;right:12%;top:28px;height:2px;background:var(--line)}
-.flow::after{content:"";position:absolute;left:12%;top:24px;width:10px;height:10px;border-radius:50%;background:var(--em);box-shadow:0 0 14px 4px var(--glow);animation:travel 2.4s linear infinite}
-@keyframes travel{from{left:12%}to{left:calc(88% - 10px)}}
-.fl{position:relative;z-index:1;text-align:center;font-size:12px;font-weight:600;color:var(--text)}
-.fl i{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 8px;border-radius:16px;background:var(--ink2);border:1px solid var(--line);font-style:normal;font-size:24px}
-.fl small{display:block;font-weight:400;color:var(--em2);font-size:11px;margin-top:2px}
-
-/* Casos reales */
-.casos{display:grid;gap:18px;margin-top:34px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.caso{display:flex;flex-direction:column;border-radius:26px;overflow:hidden;background:linear-gradient(160deg,var(--ink3),var(--ink2));border:1px solid var(--line);transition:transform .25s,border-color .25s,box-shadow .25s;text-decoration:none;color:inherit}
-.caso:hover{transform:translateY(-6px);border-color:var(--c,var(--em));box-shadow:0 24px 50px -20px var(--c,var(--glow))}
-.caso .shot{position:relative;aspect-ratio:4/5;overflow:hidden;background:#000}
-.caso .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 4s ease-out}
-.caso:hover .shot img{transform:translateY(-6%) scale(1.03)}
-.caso .shot::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(transparent,var(--ink3))}
-.caso .tags{position:absolute;left:14px;top:14px;z-index:1;display:flex;flex-wrap:wrap;gap:6px}
-.caso .tags span{font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:999px;background:rgba(11,18,16,.82);border:1px solid var(--c,var(--em));color:var(--white);backdrop-filter:blur(6px)}
-.caso .in{padding:6px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
-.caso h3{font-size:20px;color:var(--white);letter-spacing:-.01em}
-.caso p{font-size:14.5px;color:var(--muted);flex:1}
-.btn-ver{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:62px;margin-top:12px;border-radius:18px;background:var(--c,var(--em));color:#04140E;font-weight:800;font-size:19px;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 12px 30px -10px var(--c,var(--glow));transition:transform .2s,filter .2s}
-.btn-ver:hover{filter:brightness(1.1)}.btn-ver:active{transform:scale(.97)}
-.card .btn-ver{min-height:56px;font-size:16px;margin:4px 0 12px}
-.casos-note{margin-top:22px;text-align:center;color:var(--muted);font-size:14px}
-/* Demo */
-.demo-grid{display:grid;gap:40px;align-items:center}
-@media(min-width:960px){.demo-grid{grid-template-columns:1fr 1fr}}
-.shots{display:flex;gap:14px;justify-content:center}
-.shots img{width:31%;max-width:180px;border-radius:20px;border:6px solid #050807;box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
-.shots img:nth-child(2){transform:translateY(-26px)}
-.demo-box{padding:clamp(24px,4vw,40px);border-radius:28px;background:linear-gradient(160deg,var(--ink3),var(--ink2));border:1px solid var(--line)}
-.demo-box .qrs{display:none;align-items:center;gap:16px;margin-top:26px;padding:14px;border-radius:18px;border:1px solid var(--line)}
-.demo-box .qrs img{width:92px;background:#fff;padding:8px;border-radius:12px}
-.demo-box .qrs p{font-size:13px;color:var(--muted)}
-@media(min-width:900px){.demo-box .qrs{display:flex}}
-.vids{display:grid;gap:14px;margin-top:28px}
-@media(min-width:760px){.vids{grid-template-columns:1fr 1fr}}
-.vids.one{grid-template-columns:1fr!important;max-width:420px;margin-inline:auto}
-.vid{border-radius:var(--r);overflow:hidden;background:var(--ink2);border:1px solid var(--line)}
-.vid video{width:100%;aspect-ratio:9/16;max-height:620px;object-fit:contain;background:#000}
-.vid .cap{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.vid .cap b{font-size:15px;color:var(--white)}
-.vid .cap small{font-size:13px;color:var(--muted)}
-
-/* Cómo trabajamos */
-.how{background:var(--paper);color:var(--ink)}
-.how h2{color:var(--ink)}.how .eyebrow{color:var(--emd)}.how .lead{color:var(--muted2)}
-.timeline{display:grid;gap:14px;margin-top:28px;counter-reset:s}
-@media(min-width:900px){.timeline{grid-template-columns:repeat(4,1fr)}}
-.tl{position:relative;padding:26px;border-radius:var(--r);background:#fff;border:1px solid #E2E8E5}
-.tl::before{counter-increment:s;content:"0" counter(s);display:block;font-size:44px;font-weight:800;letter-spacing:-.05em;color:var(--em);line-height:1;margin-bottom:16px}
-.tl h3{color:var(--ink)}
-.tl p{font-size:14px;color:var(--muted2);margin-top:8px}
-.tl .free{display:inline-block;margin-top:12px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,.14);color:var(--emd);font-size:12px;font-weight:700}
-
-/* Planes */
-.plans{display:grid;gap:14px;margin-top:28px;align-items:stretch}
-@media(min-width:900px){.plans{grid-template-columns:repeat(3,1fr)}}
-.plan{position:relative;display:flex;flex-direction:column;padding:28px 24px;border-radius:var(--r);background:var(--ink2);border:1px solid var(--line)}
-.plan.star{background:linear-gradient(180deg,rgba(16,185,129,.14),var(--ink2) 45%);border-color:var(--em);box-shadow:0 30px 70px -30px var(--glow)}
-.plan .badge{position:absolute;top:-12px;left:24px;padding:5px 12px;border-radius:999px;background:var(--em);color:#04140E;font-size:12px;font-weight:700}
-.plan h3{font-size:24px}
-.plan .for{color:var(--muted);font-size:14px;margin:6px 0 20px;min-height:42px}
-.price{position:relative;min-height:92px;margin-bottom:20px}
-.reveal{width:100%;min-height:58px;border-radius:16px;border:1.5px dashed rgba(16,185,129,.5);color:var(--em2);font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px;background:rgba(16,185,129,.05);transition:background .2s}
-.reveal:hover{background:rgba(16,185,129,.12)}
-.reveal svg{width:18px;height:18px}
-.amount{display:none;animation:rise .6s cubic-bezier(.2,.8,.2,1.2)}
-.price.open .reveal{display:none}
-.price.open .amount{display:block}
-.amount .m{font-size:46px;font-weight:800;letter-spacing:-.05em;color:var(--white);line-height:1}
-.amount .m small{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0}
-.amount .impl{font-size:14px;color:var(--muted);margin-top:6px}
-.amount .impl s{color:var(--muted2)}
-.amount .launch{display:inline-block;margin-bottom:8px;padding:4px 10px;border-radius:999px;background:rgba(245,158,11,.15);color:#FBBF24;font-size:12px;font-weight:700}
-.amount .m s.old{font-size:22px;font-weight:600;color:var(--muted2);margin-right:8px;letter-spacing:-.02em}
-.amount .frz{font-size:12px;color:var(--em2);margin-top:6px;font-weight:600}
-@keyframes rise{from{opacity:0;transform:translateY(14px) scale(.96);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
-.spec{list-style:none;display:grid;gap:10px;font-size:13.5px;color:#C4D2CC;flex:1;align-content:start}
-.spec li{display:flex;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
-.spec li span{color:var(--muted);flex:1 1 auto}
-.spec li b{font-weight:600;color:var(--white);text-align:right;flex:0 1 auto;max-width:60%}
-.spec li.full{display:block}
-.spec li.full span{display:block;margin-bottom:4px}
-.spec li.full b{display:block;text-align:left;font-weight:400;color:#C4D2CC}
-.bonus{margin-top:18px;padding:14px;border-radius:14px;background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.25)}
-.bonus p{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--em2);margin-bottom:8px}
-.bonus ul{list-style:none;display:grid;gap:6px;font-size:13px;color:#D4E0DB}
-.plan .btn{margin-top:20px;width:100%}
-.allinc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
-.founder{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:22px;padding:22px 26px;border-radius:var(--r);background:linear-gradient(90deg,var(--em),#0E9F6E);color:#04140E}
-.founder b{font-size:18px;letter-spacing:-.02em}
-.founder p{font-size:14px;max-width:640px;font-weight:600}
-.fpack{list-style:none;display:grid;gap:6px;margin:12px 0 10px;font-size:14px}
-.fpack strong{font-weight:700}
-.founder .btn{background:#04140E;color:var(--white)}
-.extras{margin-top:18px;font-size:14px;color:var(--muted);text-align:center}
-.extras b{color:var(--text)}
-
-/* Comparte y gana */
-.share-grid{display:grid;gap:14px;margin-top:28px}
-@media(min-width:900px){.share-grid{grid-template-columns:repeat(3,1fr)}}
-.sg{position:relative;overflow:hidden;display:flex;flex-direction:column;padding:28px 24px;border-radius:var(--r);background:var(--ink2);border:1px solid var(--line)}
-.sg::before{content:attr(data-e);position:absolute;right:-14px;top:-18px;font-size:120px;opacity:.14;transform:rotate(-12deg);pointer-events:none}
-.sg .who{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--em2)}
-.sg h3{font-size:22px;margin:10px 0 10px}
-.sg p{font-size:15px;color:var(--muted)}
-.sg .big{font-size:44px;font-weight:800;letter-spacing:-.05em;color:var(--white);line-height:1;margin:6px 0 4px}
-.sg .btn{margin-top:auto}
-.sg .sp{flex:1;min-height:18px}
-.comm{list-style:none;display:grid;gap:8px;margin:14px 0 6px}
-.comm li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 12px;border-radius:12px;background:var(--ink);border:1px solid var(--line);font-size:14px}
-.comm li b{color:var(--em2);font-size:18px;letter-spacing:-.02em}
-.comm li small{color:var(--muted);font-size:12px;display:block}
-.how3{display:grid;gap:12px;margin-top:22px;counter-reset:h}
-@media(min-width:900px){.how3{grid-template-columns:repeat(3,1fr)}}
-.how3 div{display:flex;gap:12px;align-items:flex-start;padding:18px;border-radius:18px;border:1px dashed rgba(16,185,129,.4);font-size:14px;color:#C4D2CC}
-.how3 div::before{counter-increment:h;content:counter(h);flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--em);color:#04140E;font-weight:800}
-.how3 code{color:var(--em2);font-family:inherit;font-weight:600;word-break:break-all}
-.terms{margin-top:16px;font-size:12.5px;color:var(--muted2);line-height:1.6}
-.refchip{display:none;margin-top:14px;padding:8px 14px;border-radius:999px;background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.4);font-size:13px;color:var(--em2);width:fit-content}
-.refchip.on{display:inline-block}
-
-.value{margin-top:28px;padding:clamp(22px,4vw,36px);border-radius:28px;background:linear-gradient(135deg,rgba(16,185,129,.14),var(--ink2) 55%);border:1px solid rgba(16,185,129,.4)}
-.vtop{display:grid;gap:20px;align-items:center}
-@media(min-width:800px){.vtop{grid-template-columns:1fr auto}}
-.value h3{font-size:clamp(22px,3vw,32px);margin:10px 0 8px;line-height:1.15}
-.value .vtop p{color:var(--muted)}
-.perday{text-align:center;padding:18px 26px;border-radius:22px;background:var(--ink);border:1px solid var(--line)}
-.perday b{display:block;font-size:48px;font-weight:800;letter-spacing:-.05em;color:var(--em2);line-height:1.05}
-.perday small{color:var(--muted);font-size:13px}
-.vgrid{display:grid;gap:10px;margin-top:24px}
-@media(min-width:680px){.vgrid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1020px){.vgrid{grid-template-columns:repeat(5,1fr)}}
-.vgrid div{padding:16px;border-radius:16px;background:var(--ink);border:1px solid var(--line);font-size:13.5px;color:var(--muted)}
-.vgrid span{display:block;font-size:24px;margin-bottom:8px}
-.vgrid b{display:block;color:var(--white);font-size:15px;margin-bottom:4px}
-
-/* Amazonas */
-.ama{overflow:hidden}
-.ama .orb{width:520px;height:520px;background:#065F46;right:-200px;top:10%;opacity:.4}
-.ama-grid{display:grid;gap:48px;align-items:center;position:relative}
-@media(min-width:900px){.ama-grid{grid-template-columns:.85fr 1.15fr}}
-.portrait{position:relative;max-width:420px;margin:0 auto;width:100%}
-.portrait img{width:100%;aspect-ratio:1;object-fit:cover;object-position:center 20%;border-radius:28px;position:relative;z-index:1}
-.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:28px;border:1.5px solid var(--em);opacity:.6}
-.portrait .loc{position:absolute;z-index:2;left:-10px;bottom:28px;padding:10px 16px;border-radius:999px;background:var(--ink);border:1px solid var(--line);font-size:13px;font-weight:600}
-.tline{list-style:none;display:grid;gap:12px;margin:28px 0 48px;position:relative}
-@media(min-width:900px){.tline{grid-template-columns:repeat(3,1fr)}.tline::before{content:"";position:absolute;left:8%;right:8%;top:30px;height:2px;background:linear-gradient(90deg,var(--em),rgba(16,185,129,.15))}}
-.tline li{position:relative;padding:22px;border-radius:var(--r);background:var(--ink2);border:1px solid var(--line)}
-.tline .ti{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--ink);border:2px solid var(--em);font-size:28px;margin:-4px 0 14px;position:relative;z-index:1}
-.tline b{display:block;color:var(--white);font-size:18px;margin-bottom:6px}
-.tline p{color:var(--muted);font-size:15px}
-.tline i{color:var(--em2);font-style:normal;font-weight:600}
-.hi{font-size:clamp(28px,4vw,40px);margin:12px 0 14px}
-.mep{color:#C4D2CC;font-size:16px}
-.mep+.mep{margin-top:10px}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:22px}
-@media(min-width:600px){.stats{grid-template-columns:repeat(4,1fr)}}
-.stats div{padding:14px 12px;border-radius:16px;background:var(--ink2);border:1px solid var(--line);font-size:12.5px;color:var(--muted);line-height:1.3}
-.stats b{display:block;font-size:28px;font-weight:800;letter-spacing:-.04em;color:var(--em2);margin-bottom:4px}
-.path{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px;position:relative}
-.path::before{content:"";position:absolute;left:16%;right:16%;top:22px;height:2px;background:linear-gradient(90deg,rgba(16,185,129,.25),var(--em))}
-.path li{position:relative;text-align:center;font-size:12.5px;color:var(--muted);line-height:1.3}
-.path span{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 8px;border-radius:50%;background:var(--ink);border:2px solid var(--em);font-size:20px;position:relative;z-index:1}
-.path b{display:block;color:var(--white);font-size:14px;margin-bottom:2px}
-.perfil{font-size:13px;font-weight:600;color:var(--em2);margin:0 0 16px;line-height:1.4}
-.destacado{margin-top:18px;padding:14px 18px;border-left:3px solid var(--em);background:rgba(16,185,129,.07);border-radius:0 14px 14px 0;color:var(--white);font-size:16px;line-height:1.5;font-weight:600}
-.motto{margin-top:18px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:var(--em2);line-height:1.3}
-.travel{display:flex;gap:12px;align-items:flex-start;margin-top:16px;padding:14px 16px;border-radius:16px;border:1px dashed rgba(96,165,250,.55);background:rgba(96,165,250,.07)}
-.travel span{font-size:22px}
-.travel p{font-size:14px;color:#C4D2CC}
-.travel b{color:var(--white)}
-.countries{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.countries span{padding:5px 10px;border-radius:999px;background:var(--ink3);font-size:12px;color:var(--text)}
-.sign{margin-top:22px}
-.sign img{width:220px;opacity:.95}
-.sign small{display:block;color:var(--muted);font-size:13px;margin-top:4px}
-
-/* FAQ */
-.faq{background:var(--ink2);border-block:1px solid var(--line)}
-.qa{max-width:820px;margin:24px auto 0;display:grid;gap:10px}
-.qa details{border-radius:18px;background:var(--ink);border:1px solid var(--line);transition:border-color .3s}
-.qa details[open]{border-color:rgba(16,185,129,.45)}
-.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;font-weight:600;color:var(--white)}
-.qa summary::-webkit-details-marker{display:none}
-.qa summary::after{content:"+";font-size:24px;font-weight:300;color:var(--em);transition:transform .3s}
-.qa details[open] summary::after{transform:rotate(45deg)}
-.qa details p{padding:0 22px 20px;color:var(--muted)}
-
-/* Diagnóstico */
-.quiz{max-width:720px;margin:24px auto 0;padding:clamp(22px,4vw,40px);border-radius:28px;background:linear-gradient(160deg,var(--ink3),var(--ink2));border:1px solid var(--line)}
-.bar{height:4px;border-radius:4px;background:var(--line);overflow:hidden;margin-bottom:28px}
-.bar i{display:block;height:100%;width:0;background:var(--em);transition:width .4s}
-.q{display:none;animation:rise .45s ease}
-.q.on{display:block}
-.q h3{font-size:clamp(20px,2.6vw,26px);margin-bottom:6px}
-.q .hint{font-size:14px;color:var(--muted);margin-bottom:20px}
+/* ==== 6. SELECTOR ==== */
+.quiz{max-width:760px;margin:40px auto 0;padding:clamp(20px,4vw,40px);border-radius:var(--radius);background:var(--bg);border:1px solid var(--line)}
+.bar{height:2px;background:var(--line);margin-bottom:28px}
+.bar i{display:block;height:100%;width:0;background:var(--brand);transition:width .25s var(--ease)}
+.q{display:none}.q.on{display:block}
+.q .hint{font-size:14px;color:var(--fg-muted);margin:4px 0 20px}
 .opts{display:grid;gap:10px}
 @media(min-width:560px){.opts{grid-template-columns:1fr 1fr}}
-.opt{display:flex;align-items:center;gap:12px;min-height:56px;padding:12px 16px;border-radius:16px;border:1.5px solid var(--line);background:var(--ink);text-align:left;font-size:15px;transition:border-color .2s,background .2s}
-.opt:hover{border-color:rgba(16,185,129,.6)}
-.opt.sel{border-color:var(--em);background:rgba(16,185,129,.1)}
-.opt .e{font-size:20px}
-.qnav{display:flex;justify-content:space-between;align-items:center;margin-top:24px;gap:12px}
-.qnav .back{color:var(--muted);font-size:14px;padding:10px 0}
-.qnav .back[hidden]{visibility:hidden;display:block}
-.field{display:grid;gap:8px;margin-bottom:14px}
-.field label{font-size:13px;color:var(--muted)}
-.field input{min-height:52px;padding:0 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--ink);color:var(--white);font:inherit;font-size:16px}
-.field input:focus{outline:none;border-color:var(--em)}
-.result{padding:18px;border-radius:16px;background:var(--ink);border:1px solid var(--line);font-size:14px;color:#C4D2CC;white-space:pre-line;margin-bottom:18px}
-.result b{color:var(--em2)}
+.opt{display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 14px;border-radius:var(--radius-sm);border:1px solid var(--line);background:var(--bg-elev);text-align:left;line-height:1.3;transition:border-color .2s var(--ease),background .2s var(--ease)}
+.opt:hover{border-color:var(--line-strong);background:var(--bg-elev-2)}
+.opt.sel{border-color:var(--brand);background:var(--brand-soft)}
+#qsol{font-size:clamp(26px,3.4vw,36px);margin:10px 0}
+.why{color:var(--fg-muted);margin-bottom:24px}
+.qnav{display:flex;justify-content:space-between;align-items:center;margin-top:20px;font-size:14px;color:var(--fg-muted)}
+.back{min-height:44px;font-size:14px}.back[hidden]{display:block;visibility:hidden}
 
-/* Cierre */
-.final{text-align:center;overflow:hidden}
-.final .orb{width:700px;height:700px;background:#0E9F6E;left:50%;top:60%;transform:translate(-50%,-50%);opacity:.3}
-.final h2{font-size:clamp(32px,4.8vw,54px);max-width:820px;margin-inline:auto}
-.final .btn{margin-top:28px;min-height:60px;padding:0 30px;font-size:16px}
+/* ==== 7. TARJETAS COMUNES ==== */
+.cap-card,.fv,.tline li,.s3,.plan,.sg,.card,.caso,.tl,.eq-card,.vid,.demo-box{background:var(--bg-elev);border:1px solid var(--line);border-radius:var(--radius)}
+.alt :is(.caso,.sg){background:var(--bg)}
+.cap-card,.fv,.plan,.card,.caso,.tl,.sg{transition:border-color .2s var(--ease),transform .2s var(--ease)}
+:is(.cap-card,.fv,.plan,.card,.caso,.tl,.sg):hover{border-color:var(--line-strong);transform:translateY(-2px)}
+.tag{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:var(--radius-sm);background:var(--brand-soft);margin-bottom:18px}
 
-footer{padding:48px 0 calc(40px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+/* Problema y qué ganas */
+.deja{padding-bottom:0}
+.deja-box{text-align:center;max-width:820px;margin:0 auto}
+.deja-box .lead{margin-inline:auto}.deja-box .cta-row{justify-content:center}
+.cap-grid{display:grid;gap:16px;margin-top:48px}
+@media(min-width:700px){.am-grid,.cap-grid.ali-grid{grid-template-columns:repeat(2,1fr)}.cap-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.cap-grid.ali-grid{grid-template-columns:repeat(4,1fr)}}
+.cap-card{padding:28px}
+.cap-card p,.s3 p{color:var(--fg-muted);font-size:15px;margin-top:8px}
+.pgrid{display:grid;gap:56px;align-items:center}
+@media(min-width:960px){.pgrid{grid-template-columns:7fr 5fr}}
+.closing{font-family:var(--font-display);font-size:clamp(20px,2.4vw,26px);line-height:1.35;margin-top:32px;max-width:520px}
+.closing span{color:var(--brand-light)}
+.reel{position:relative;width:100%;max-width:300px;margin:0 auto;aspect-ratio:9/16;border-radius:28px;overflow:hidden;border:1px solid var(--line-strong)}
+.reel video{width:100%;height:100%;object-fit:cover}
+.reel .snd{position:absolute;right:10px;bottom:10px;min-height:44px;padding:0 14px;border-radius:999px;background:rgba(5,11,8,.8);font-size:13px}
+.five{display:grid;gap:16px;margin-top:64px}
+@media(min-width:680px){.five{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.five{grid-template-columns:repeat(5,1fr)}}
+.fv{padding:22px}.fv .e{display:block;margin-bottom:16px}
+.fv s{display:block;font-size:14px;color:var(--fg-muted);text-decoration-color:var(--brand)}
+.fv p{font-size:15px;font-weight:500;margin-top:8px;line-height:1.45}
+.sync{display:grid;gap:28px;align-items:center;margin-top:16px;padding:clamp(24px,4vw,36px);border:1px solid var(--line);border-radius:var(--radius)}
+@media(min-width:900px){.sync{grid-template-columns:1fr 1fr}}
+.sync p{color:var(--fg-muted);margin-top:8px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.fl{display:grid;justify-items:center;gap:8px;font-size:13px}
+
+/* Calculadora */
+.calc{background:var(--bg-elev);border-block:1px solid var(--line)}
+.calcbox{display:grid;gap:32px;margin-top:40px;padding:clamp(20px,4vw,36px);border-radius:var(--radius);background:var(--bg);border:1px solid var(--line)}
+@media(min-width:900px){.calcbox{grid-template-columns:7fr 5fr;align-items:center}}
+.sliders{display:grid;gap:20px}
+.sliders label{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:15px;color:var(--fg-muted)}
+.sliders b{color:var(--brand-light);font-size:18px}
+.sliders input{grid-column:1/-1;width:100%;accent-color:var(--brand);height:44px;cursor:pointer}
+.cres{text-align:center;padding:24px;border-radius:var(--radius);border:1px solid var(--line-strong)}
+.cres small,.cres p{color:var(--fg-muted);font-size:14px}
+.cres .big{font-family:var(--font-display);font-size:clamp(44px,7vw,64px);color:var(--brand-light);line-height:1.1;margin:6px 0}
+.cres p{margin:14px 0 18px}.cres .btn{width:100%}
+
+/* Escanean, piden, pagan */
+.qr{text-align:center}
+.qr h2{font-size:clamp(34px,5vw,60px)}
+.qr h2 span{display:inline-block;opacity:.25;transition:opacity .25s var(--ease)}
+.qr h2 span.on{opacity:1}.qr h2 span:last-child.on{color:var(--brand-light)}
+.steps3{display:grid;gap:16px;margin:48px 0 24px;text-align:left}
+@media(min-width:800px){.steps3{grid-template-columns:repeat(3,1fr)}}
+.s3{padding:28px}.s3 .n{font-size:12px;letter-spacing:.12em;color:var(--brand-light)}.s3 .e{margin:18px 0 12px}
+.s3 .e .ic{width:32px;height:32px}
+.fx,.allinc{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.chip{padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;color:var(--fg-muted)}
+.chip b{color:var(--brand-light)}
+
+/* Soluciones */
+.rubros{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:28px}
+.rubros span{font-size:14px;color:var(--fg-muted);margin-right:4px}
+.rubros a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);font-size:14px}
+.rubros a:hover,.rubros a.on{border-color:var(--brand)}
+.grp-t{display:block;margin-top:56px}
+.cards{display:grid;gap:16px;margin-top:16px;align-items:start}
+@media(min-width:680px){.cards{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.cards{grid-template-columns:repeat(3,1fr)}.cards.cuatro{grid-template-columns:repeat(4,1fr)}.cards.dos{grid-template-columns:1fr 1fr}}
+.card summary{list-style:none;padding:24px}
+.card summary::-webkit-details-marker{display:none}
+.estado{display:inline-block;float:right;padding:3px 10px;border-radius:999px;border:1px solid var(--line-strong);font-size:12px;color:var(--brand-light)}
+.card p.f{color:var(--fg-muted);font-size:15px;margin-top:8px}
+.card .more{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:14px;font-weight:500;color:var(--brand-light)}
+.card .more::after{content:"+";font-size:18px;line-height:1}
+.card[open] .more::after{content:"−"}
+.card .body{padding:0 24px 24px}
+.card ul{list-style:none;display:grid;gap:8px;border-top:1px solid var(--line);padding-top:16px}
+.card li{display:flex;gap:10px;font-size:14px;color:var(--fg-muted)}
+.card li::before{content:"";flex:none;width:5px;height:5px;margin-top:9px;border-radius:50%;background:var(--brand)}
+.card .wa{display:flex;align-items:center;min-height:44px;margin-top:8px;font-size:15px;font-weight:500;color:var(--brand-light)}
+.card .btn-ver{width:100%;margin-top:16px}
+.ej h4{font-size:14px;margin-top:20px;margin-bottom:10px}
+.case{margin-top:16px;padding:14px;border-radius:var(--radius-sm);border:1px solid var(--line);font-size:14px;color:var(--fg-muted)}
+.case b{color:var(--fg)}.case a{text-decoration:underline}
+.soon{margin-top:56px;padding:24px;border-radius:var(--radius);border:1px dashed var(--line-strong)}
+.soon-chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 12px}
+.soon-chips span{padding:6px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px}
+.soon p{font-size:14px;color:var(--fg-muted)}
+
+/* Ejemplos */
+.casos{display:grid;gap:16px;margin-top:48px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.caso{display:flex;flex-direction:column;overflow:hidden}
+.caso .shot{position:relative;aspect-ratio:4/5;overflow:hidden;border-bottom:1px solid var(--line)}
+.caso .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.caso .tags{position:absolute;left:12px;top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.caso .tags span{font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(5,11,8,.85);border:1px solid var(--line-strong)}
+.caso .in{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.caso p{font-size:15px;color:var(--fg-muted);flex:1}
+.casos-note{margin-top:28px;text-align:center;color:var(--fg-muted);font-size:15px}
+.casos-note a{color:var(--brand-light);text-decoration:underline}
+
+/* Demo y videos */
+.demo-grid{display:grid;gap:56px;align-items:center}
+@media(min-width:960px){.demo-grid{grid-template-columns:1fr 1fr}}
+.demo-box{padding:clamp(24px,4vw,40px)}
+.demo-box .qrs{display:none;align-items:center;gap:16px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.demo-box .qrs img{width:92px;background:var(--fg);padding:8px;border-radius:var(--radius-sm)}
+.demo-box .qrs p{font-size:14px;color:var(--fg-muted)}
+@media(min-width:900px){.demo-box .qrs{display:flex}}
+.shots{display:flex;gap:14px;justify-content:center}
+.shots img{width:31%;max-width:170px;border-radius:20px;border:1px solid var(--line-strong)}
+.vids{display:grid;margin:48px auto 0;max-width:380px}
+.tight .vids{margin-top:0}
+.vid{overflow:hidden}
+.vid video{width:100%;aspect-ratio:9/16;max-height:600px;object-fit:contain;background:var(--bg)}
+.vid .cap{padding:16px 20px}.vid small{color:var(--fg-muted)}
+
+/* Cómo trabajamos */
+.how{background:var(--bg-elev);border-block:1px solid var(--line)}
+.timeline{display:grid;gap:16px;margin-top:48px;counter-reset:s}
+@media(min-width:900px){.timeline{grid-template-columns:repeat(4,1fr)}}
+.tl{padding:28px;background:var(--bg)}
+.tl::before{counter-increment:s;content:"0" counter(s);display:block;font-family:var(--font-display);font-size:28px;color:var(--brand-light);margin-bottom:18px}
+.tl p{font-size:15px;color:var(--fg-muted);margin-top:8px}
+.tl .free{display:inline-block;margin-top:14px;font-size:13px;color:var(--brand-light)}
+
+/* Escalera */
+.plans{display:grid;gap:16px;margin-top:48px}
+@media(min-width:640px){.plans{grid-template-columns:1fr 1fr}}
+@media(min-width:1040px){.plans{grid-template-columns:repeat(4,1fr)}}
+.plan{display:flex;flex-direction:column;align-items:flex-start;padding:28px 24px}
+.plan.star{border-color:var(--brand)}
+.plan .estado{float:none;margin-bottom:20px}
+.plan p{color:var(--fg-muted);font-size:15px;margin:10px 0 24px;flex:1}
+.plan .btn{width:100%}
+.extras{margin-top:24px;font-size:15px;color:var(--fg-muted);text-align:center}
+.value{margin-top:64px;padding:clamp(22px,4vw,36px);border-radius:var(--radius);border:1px solid var(--line)}
+.vtop{display:grid;gap:24px;align-items:center}
+@media(min-width:800px){.vtop{grid-template-columns:1fr auto}}
+.value h3{font-size:clamp(22px,2.6vw,30px);margin:12px 0 8px}
+.value .vtop p{color:var(--fg-muted)}
+.perday{text-align:center;padding:18px 26px;border-radius:var(--radius);border:1px solid var(--line-strong)}
+.perday b{display:block;font-family:var(--font-display);font-size:28px;color:var(--brand-light)}
+.perday small{color:var(--fg-muted);font-size:13px}
+.vgrid{display:grid;gap:24px;margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
+@media(min-width:680px){.vgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.vgrid{grid-template-columns:repeat(5,1fr)}}
+.vgrid div{font-size:14px;color:var(--fg-muted)}
+.vgrid .ic{display:block;margin-bottom:10px}.vgrid b{display:block;color:var(--fg);font-size:15px}
+.founder{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:16px;padding:24px 28px;border-radius:var(--radius);border:1px solid var(--brand);background:var(--brand-soft)}
+.fpack{list-style:none;margin-top:8px;font-size:15px;color:var(--fg-muted)}
+
+/* Historia */
+.mision{max-width:18ch}
+.sub{margin-top:56px;font-size:clamp(22px,2.6vw,30px)}
+.tline{list-style:none;display:grid;gap:16px;margin:24px 0 72px}
+@media(min-width:900px){.tline{grid-template-columns:repeat(3,1fr)}}
+.tline li{padding:28px}.tline .ti{display:block;margin-bottom:16px}
+.tline b{display:block;font-size:18px;margin-bottom:6px}
+.tline p{color:var(--fg-muted);font-size:15px}.tline i{color:var(--brand-light);font-style:normal}
+.ama-grid{display:grid;gap:56px;align-items:start}
+@media(min-width:900px){.ama-grid{grid-template-columns:5fr 7fr}}
+.portrait{position:relative;max-width:420px;margin:0 auto;width:100%}
+.portrait img{width:100%;aspect-ratio:1;object-fit:cover;object-position:center 20%;border-radius:var(--radius);border:1px solid var(--line-strong)}
+.portrait .loc{position:absolute;left:12px;bottom:12px;display:flex;gap:6px;align-items:center;padding:6px 14px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13px}
+.portrait .loc .ic{width:16px;height:16px}
+.hi{font-size:clamp(28px,4vw,40px);margin:12px 0}
+.perfil{font-size:14px;color:var(--brand-light);margin-bottom:16px}
+.mep{color:var(--fg-muted)}.mep+.mep{margin-top:12px}
+.destacado{margin-top:24px;padding:4px 0 4px 20px;border-left:2px solid var(--brand);font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:28px}
+@media(min-width:600px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stats div{padding:14px;border-radius:var(--radius-sm);border:1px solid var(--line);font-size:13px;color:var(--fg-muted);line-height:1.35}
+.stats b{display:flex;align-items:center;height:36px;font-family:var(--font-display);font-size:28px;color:var(--brand-light)}
+.stats .ic{width:28px;height:28px}
+.travel{display:flex;gap:14px;align-items:flex-start;margin-top:16px;padding:16px;border-radius:var(--radius-sm);border:1px dashed var(--line-strong);font-size:15px;color:var(--fg-muted)}
+.travel b{color:var(--fg)}
+.countries{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.countries span{padding:4px 12px;border-radius:999px;border:1px solid var(--line);font-size:13px}
+.sign{margin-top:24px}.sign img{width:220px}.sign small{display:block;color:var(--fg-muted);font-size:13px;margin-top:4px}
+
+/* Capacitación, equipo y alianzas */
+.cap-how{margin-top:32px}.cap-how h3{font-size:17px;margin-bottom:12px}
+.cap-how ul{list-style:none;display:grid;gap:10px}
+.cap-how li{display:flex;gap:10px;align-items:center;padding:14px 16px;border-radius:var(--radius-sm);border:1px solid var(--line);font-size:15px}
+@media(min-width:900px){.cap-how ul{grid-template-columns:repeat(4,1fr)}}
+.cap-cta{display:flex;flex-direction:column;gap:12px;margin-top:32px}
+@media(min-width:700px){.cap-cta{flex-direction:row}}
+.ali-note{margin-top:20px;font-size:15px;color:var(--fg-muted)}
+.eq-sub{margin-top:40px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-light)}
+.eq-grid{display:grid;gap:16px;margin-top:14px}
+.eq-card{display:flex;align-items:center;gap:18px;padding:20px}
+.eq-ph{position:relative;flex:none;width:96px;height:96px;border-radius:50%;overflow:hidden;border:1px solid var(--line-strong);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:26px;color:var(--brand-light)}
+.eq-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;font-size:0;color:transparent}
+.eq-card h4{font-size:18px}.eq-card p{margin-top:4px;font-size:14px;color:var(--fg-muted)}
+@media(min-width:700px){.eq-grid{grid-template-columns:repeat(3,1fr)}.eq-card{flex-direction:column;text-align:center}}
+
+/* Preguntas, comparte, cierre, pie */
+.faq{background:var(--bg-elev);border-block:1px solid var(--line)}
+.qa{max-width:820px;margin:40px auto 0;display:grid;gap:10px}
+.qa details{border-radius:var(--radius);background:var(--bg);border:1px solid var(--line)}
+.qa details[open]{border-color:var(--line-strong)}
+.qa summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;font-weight:500}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font-size:24px;color:var(--brand)}
+.qa details[open] summary::after{content:"−"}
+.qa details p{padding:0 22px 20px;color:var(--fg-muted)}
+.share-grid{display:grid;gap:16px;margin-top:48px}
+@media(min-width:900px){.share-grid{grid-template-columns:repeat(3,1fr)}}
+.sg{display:flex;flex-direction:column;padding:28px 24px}
+.sg .who{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-light)}
+.sg h3{margin:10px 0}.sg p{font-size:15px;color:var(--fg-muted)}
+.sg .big{font-family:var(--font-display);font-size:44px;line-height:1;margin-top:12px}
+.sg .sp{flex:1;min-height:18px}
+.terms{margin-top:16px;font-size:14px;color:var(--fg-muted)}.terms a{color:var(--brand-light);text-decoration:underline}
+.final{text-align:center}
+.final h2{max-width:20ch;margin-inline:auto}
+.final .btn{margin-top:20px}
+footer{padding:56px 0 calc(96px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);font-size:14px;color:var(--fg-muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-end}
 footer .meta{display:grid;gap:6px}
-footer a:hover{color:var(--em2)}
-footer .copy{width:100%;font-size:12px;color:var(--muted2)}
+footer a:hover{color:var(--brand-light)}
+footer .copy{width:100%;font-size:13px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:52px;height:52px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;transform:scale(0);visibility:hidden;transition:transform .2s var(--ease),visibility .2s}
+.fab.show{transform:scale(1);visibility:visible}
+.fab svg{width:26px;height:26px}
 
-/* Botón flotante de WhatsApp */
-.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:58px;height:58px;border-radius:50%;background:var(--em);color:#04140E;display:grid;place-items:center;box-shadow:0 14px 34px -8px var(--glow);transform:scale(0);transition:transform .35s cubic-bezier(.2,.8,.2,1.3)}
-.fab.show{transform:scale(1)}
-.fab svg{width:28px;height:28px}
-
-/* Aparición al hacer scroll */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+/* ==== 8. MOVIMIENTO ==== */
+.rv{opacity:0;transform:translateY(12px);transition:opacity .25s var(--ease),transform .25s var(--ease)}
 .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.qr h2 span{opacity:1}}
-:focus-visible{outline:2px solid var(--em2);outline-offset:3px;border-radius:8px}
-.cap-grid{display:grid;gap:14px;margin-top:28px}
-.am-grid{grid-template-columns:1fr}
-@media(min-width:700px){.am-grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1000px){.am-grid{grid-template-columns:repeat(3,1fr)}}
-.cap-card{border-radius:var(--r);background:var(--ink2);border:1px solid var(--line);padding:24px}
-.cap-card .tag{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:16px;font-size:30px;background:rgba(16,185,129,.15);border:1px solid rgba(16,185,129,.35);margin-bottom:14px}
-.cap-card p{color:var(--muted);font-size:15px;margin-top:8px}
-.cap-how{margin-top:24px}.cap-how h3{font-size:16px;margin-bottom:12px}
-.cap-how ul{list-style:none;display:grid;gap:10px;padding:0}
-.cap-how li{padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.02);font-size:15px;color:var(--white)}
-.cap-cta{display:flex;flex-direction:column;gap:12px;margin-top:28px}
-.ali-note{margin-top:20px;font-size:14px;color:var(--muted)}
-@media(min-width:700px){.cap-grid.ali-grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1000px){.cap-grid.ali-grid{grid-template-columns:repeat(4,1fr)}}
-@media(min-width:700px){.cap-grid{grid-template-columns:repeat(3,1fr)}.cap-how ul{grid-template-columns:repeat(4,1fr)}.cap-cta{flex-direction:row}}
-.eq-sub{margin-top:32px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--em2)}
-.eq-grid{display:grid;gap:14px;margin-top:14px;grid-template-columns:1fr}
-.eq-card{display:flex;align-items:center;gap:18px;border-radius:var(--r);background:var(--ink2);border:1px solid var(--line);padding:20px}
-.eq-ph{position:relative;flex:none;width:104px;height:104px;border-radius:50%;overflow:hidden;background:var(--ink3);border:2px solid rgba(16,185,129,.45);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:var(--em)}
-.eq-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;font-size:0;color:transparent}
-.eq-card h4{font-size:18px;font-weight:700;color:var(--white);letter-spacing:-.02em}
-.eq-card p{margin-top:4px;font-size:14px;color:var(--em2)}
-@media(min-width:700px){.eq-grid{grid-template-columns:repeat(3,1fr)}.eq-card{flex-direction:column;text-align:center}}
-.hero h1.mision{font-size:clamp(34px,4.8vw,58px)}
-.hero h1 .grad{color:#34D399;text-shadow:0 2px 18px rgba(52,211,153,.35)}
-.hl-em{color:#34D399;font-weight:600}.hl-w{color:var(--white);font-weight:600}
-.deja{padding:56px 0 8px}
-.deja-box{text-align:center;max-width:760px;margin:0 auto}
-.deja-box .lead{margin-inline:auto}
-.deja-box .lead b{color:var(--white);font-weight:600}
-.deja-box .cta-row{justify-content:center;margin-top:24px}
-@property --ga{syntax:"<angle>";inherits:false;initial-value:0deg}
-.btn-glow{position:relative;isolation:isolate;box-shadow:0 0 22px rgba(52,211,153,.18);border-color:transparent!important;background:var(--ink)!important}
-.btn-glow::before{content:"";position:absolute;inset:-2px;border-radius:inherit;padding:2px;background:conic-gradient(from var(--ga),rgba(52,211,153,.35) 0deg,#34D399 40deg,#ECFDF5 70deg,#34D399 100deg,rgba(52,211,153,.35) 140deg,rgba(52,211,153,.35) 360deg);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:gspin 3.2s linear infinite;z-index:-1}
-.btn-glow::after{content:"";position:absolute;inset:-6px;border-radius:inherit;background:conic-gradient(from var(--ga),transparent 0deg,rgba(52,211,153,.55) 70deg,transparent 140deg,transparent 360deg);filter:blur(12px);animation:gspin 3.2s linear infinite;z-index:-2;opacity:.8}
-.btn-glow:hover::after{opacity:1}
-@keyframes gspin{to{--ga:360deg}}
-@media (prefers-reduced-motion:reduce){.btn-glow::before,.btn-glow::after{animation:none}}
+.rv.in:is(.cap-card,.fv,.plan,.card,.caso,.tl,.sg):hover{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.qr h2 span{opacity:1}}
 </style>
 <script src="/assets/kubia-track.js"></script>
 </head>
@@ -518,6 +359,39 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.13c-.25.69-1.44 1.32-1.98 1.37-.51.05-.99.24-3.34-.7-2.82-1.11-4.6-4-4.74-4.18-.14-.19-1.13-1.5-1.13-2.87s.71-2.03.97-2.31c.25-.28.55-.35.73-.35l.53.01c.17.01.4-.06.62.48.25.6.85 2.07.92 2.22.07.15.12.32.02.51-.1.19-.15.31-.29.48l-.44.51c-.15.15-.3.31-.13.6.17.28.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.38-.24.65-.15.26.1 1.68.79 1.97.94.29.15.48.22.55.34.07.12.07.69-.18 1.38Z"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.52.85l10.4-6.5a1 1 0 0 0 0-1.7L9.52 4.65A1 1 0 0 0 8 5.5Z"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 9l1.5-5h15L21 9M3 9v1a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0V9M3 9h18M5 13v7h14v-7M9 20v-5h6v5"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 6h11v11H3zM14 10h4l3 3v4h-7M7.5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.7A8.4 8.4 0 1 1 21 11.5z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M7 3h10v18H7zM11 18h2"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M21 8l-9-5-9 5v8l9 5 9-5V8zM3 8l9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21a7 7 0 0 1 14 0M16 3.5a4 4 0 0 1 0 7.5M18 14.5a7 7 0 0 1 4 6.5"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h12M16 13.5h2"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.5 11h10L20 7H6M9 20h.01M17 20h.01"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 10h18M7 15h4"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 20V4M4 20h16M8 17v-5M12 17V8M16 17v-7"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 21V5l8-2v18M12 8l8 2v11M2 21h20M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9 8l-5 4 5 4M15 8l5 4-5 4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 6c-2-1.5-5-2-9-1v14c4-1 7-.5 9 1 2-1.5 5-2 9-1V5c-4-1-7-.5-9 1zM12 6v14"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 6h12v12H3zM15 10l6-3v10l-6-3"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 17v4M17 19h4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M7 15a4.5 4.5 0 1 1 1-8.9A6 6 0 0 1 19.5 8 3.5 3.5 0 0 1 18 15zM8 18l-1 3M13 18l-1 3M18 18l-1 3"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M20 11a8 8 0 0 0-14-5L4 8M4 3v5h5M4 13a8 8 0 0 0 14 5l2-2M20 21v-5h-5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></symbol>
+  <symbol id="i-feather" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M20 4c-7 0-13 5-13 12v1M4 21l9-9M7 17h6l6-7"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M22 3L2 10l7 3 3 8zM9 13L22 3"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7C9 7 7 6 7 4.5S10 2 12 7c2-5 5-4 5-2.5S15 7 12 7"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 9h4l5-4v14l-5-4H4zM17 9a4 4 0 0 1 0 6"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4c0 3 1 4 3 4M17 6h3c0 3-1 4-3 4M12 14v4M8 21h8M10 18h4v3h-4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5 19c0-9 6-14 15-14 0 9-5 15-14 14M5 19l8-8"/></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></symbol>
 </svg>
 
@@ -526,17 +400,11 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
     <a href="#inicio" class="logo" style="flex:none" aria-label="KubIA Soluciones, inicio"><img src="/assets/logo-kubia.webp" alt="KubIA Soluciones" width="640" height="231" style="height:40px;width:auto;max-width:none;flex:none;display:block;object-fit:contain"></a>
     <nav aria-label="Secciones">
       <a href="#soluciones">Soluciones</a>
-      <a href="#casos">Míralo funcionando</a>
-      <a href="#planes">Planes</a>
-      <a href="#capacitacion">Capacitación</a>
+      <a href="#casos">Ejemplos</a>
+      <a href="https://app.kubiav.com/aprende">Aprende</a>
       <a href="/nosotros">Nosotros</a>
-      <a href="#alianzas">Alianzas</a>
-      <a href="#diagnostico">Diagnóstico gratis</a>
-      <a href="https://app.kubiav.com" style="color:var(--em2);font-weight:800">Crear mi tienda</a>
     </nav>
-    <a class="btn btn-em wa-link" href="#" data-msg="Hola Daniela, vi el sitio de KubIA y quiero saber más.">
-      <svg><use href="#i-wa"/></svg>Hablemos
-    </a>
+    <a class="btn btn-em nav-cta" href="https://app.kubiav.com/?origen=landing-menu">Crear mi tienda gratis</a>
   </div>
 </header>
 
@@ -544,25 +412,83 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
 
 <!-- 1 · PORTADA -->
 <section class="hero" id="inicio">
-  <div class="orb a"></div><div class="orb b"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="stamp"><i></i>KubIA Soluciones · Amazonas, Venezuela 🌿</span>
-      <h1 class="mision">El futuro también<span class="line2">se desarrolla en <span class="grad">Amazonas</span>.</span></h1>
-      <p class="lead">Desarrollamos <span class="hl-em">sistemas digitales</span> para <span class="hl-w">comercios, empresas e instituciones</span>, capacitamos a personas y equipos y acompañamos a cada cliente <span class="hl-em">en su mismo idioma</span>. <b>La luz que se va, la señal que falla y la distancia no nos detienen. Son nuestro punto de partida.</b></p>
+      <span class="stamp">KubIA Soluciones · Hecho en Amazonas</span>
+      <h1>Herramientas y sistemas que <span class="em">crecen igual que tu negocio.</span></h1>
+      <p class="lead">Empiezas con lo que necesitas hoy. Cuando tu negocio crece, sumas gestión, inventario y administración sin empezar de cero.</p>
       <div class="cta-row">
-        <a class="btn btn-em" href="https://app.kubiav.com">Crear mi tienda</a>
-        <a class="btn btn-ghost" href="#soluciones">Para mi negocio</a>
-        <a class="btn btn-ghost btn-glow" href="/aliados"><span>Para empresas e instituciones</span></a>
+        <a class="btn btn-em" href="#diagnostico">¿Qué necesita tu negocio?</a>
+        <a class="link" href="#soluciones">Ver soluciones</a>
       </div>
       <span class="refchip" id="refchip"></span>
-      <a class="founder-mini" href="#nosotros"><img src="/assets/daniela-silva.jpg" alt="Daniela Silva" width="900" height="900"><div><b>Daniela Silva</b><span>Fundadora de KubIA · Conóceme ↓</span></div></a>
     </div>
     <div class="stage" aria-hidden="true">
-      <div class="phone"><div class="notch"></div><div class="scr"><img src="/assets/app-tienda.jpg" alt="" width="560" height="1213" fetchpriority="high"></div></div>
-      <div class="qrcard"><div class="scanline"></div><img src="/assets/qr-demo.svg" alt=""><span>Escanea y pide</span></div>
-      <div class="order"><div class="ic">🛒</div><div><b>Nuevo pedido</b><small>Carmen · 3 productos</small></div></div>
-      <div class="paid">✓ Pago recibido</div>
+      <div class="phone"><div class="scr"><img src="/assets/app-tienda.jpg" alt="" width="560" height="1213" fetchpriority="high"></div></div>
+      <div class="qrcard"><img src="/assets/qr-demo.svg" alt="" width="200" height="200"><span>Escanea y pide</span></div>
+      <div class="order"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg><div><b>Nuevo pedido</b><small>Carmen · 3 productos</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · SELECTOR: 3 preguntas. Los id de rubro son los de la app (src/content/rubros.ts) -->
+<section class="alt" id="diagnostico">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">¿Qué necesita tu negocio?</span>
+      <h2>Dime cómo vendes y te digo por dónde empezar.</h2>
+      <p class="lead">Son 3 preguntas. Sin registro.</p>
+    </div>
+    <div class="quiz rv" id="quiz">
+      <div class="bar"><i id="qbar"></i></div>
+
+      <div class="q on" data-key="rubro">
+        <h3 tabindex="-1">¿Cuál es tu rubro?</h3><p class="hint">Elige el más parecido.</p>
+        <div class="opts">
+          <button class="opt" type="button" data-v="comida" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-store"/></svg>Comida y bebidas</button>
+          <button class="opt" type="button" data-v="moda" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>Moda y accesorios</button>
+          <button class="opt" type="button" data-v="bodega" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg>Tienda y bodega</button>
+          <button class="opt" type="button" data-v="mayor" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg>Venta al mayor</button>
+          <button class="opt" type="button" data-v="belleza" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>Belleza y cuidado personal</button>
+          <button class="opt" type="button" data-v="salud" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg>Salud y bienestar</button>
+          <button class="opt" type="button" data-v="profesionales" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-note"/></svg>Servicios profesionales</button>
+          <button class="opt" type="button" data-v="tecnicos" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg>Servicios técnicos y del hogar</button>
+          <button class="opt" type="button" data-v="educacion" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-grad"/></svg>Educación</button>
+          <button class="opt" type="button" data-v="turismo" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg>Turismo y eventos</button>
+          <button class="opt" type="button" data-v="artesania" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-gift"/></svg>Hecho a mano</button>
+          <button class="opt" type="button" data-v="otro" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-box"/></svg>Otro negocio</button>
+        </div>
+      </div>
+
+      <div class="q" data-key="ventas">
+        <h3 tabindex="-1">¿Cómo vendes hoy?</h3><p class="hint">Lo que más usas.</p>
+        <div class="opts">
+          <button class="opt" type="button" data-v="whatsapp" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>Por WhatsApp, a mano</button>
+          <button class="opt" type="button" data-v="instagram" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg>Por Instagram</button>
+          <button class="opt" type="button" data-v="local" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-store"/></svg>En mi local</button>
+          <button class="opt" type="button" data-v="calle" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>En la calle, con vendedores</button>
+        </div>
+      </div>
+
+      <div class="q" data-key="dolor">
+        <h3 tabindex="-1">¿Qué es lo que más te duele?</h3><p class="hint">Elige uno.</p>
+        <div class="opts">
+          <button class="opt" type="button" data-v="precios" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>Responder precios todo el día</button>
+          <button class="opt" type="button" data-v="pedidos" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-note"/></svg>Pedidos desordenados</button>
+          <button class="opt" type="button" data-v="cuentas" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg>No sé cuánto tengo ni cuánto gano</button>
+          <button class="opt" type="button" data-v="deudas" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg>Clientes que me deben</button>
+          <button class="opt" type="button" data-v="procesos" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg>Citas, reservas u otro proceso propio</button>
+        </div>
+      </div>
+
+      <div class="q" data-key="fin" aria-live="polite">
+        <span class="eyebrow">Te recomendamos empezar aquí</span>
+        <h3 tabindex="-1" id="qsol"></h3>
+        <p class="why" id="qwhy"></p>
+        <a class="btn btn-em" id="qsend" href="#" target="_blank" rel="noopener"></a>
+      </div>
+
+      <div class="qnav"><button class="back" id="qback" type="button" hidden>← Atrás</button><span id="qstep">1 de 3</span></div>
     </div>
   </div>
 </section>
@@ -576,7 +502,7 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
       <p class="lead">Ventas, pedidos, inventario y finanzas en un solo lugar. <b>Desde tu teléfono, vendiendo 24/7.</b></p>
       <div class="cta-row">
         <a class="btn btn-em wa-link" href="#" data-msg="Hola Daniela, vi el sitio de KubIA y quiero ordenar mi negocio. ¿Hablamos?"><svg><use href="#i-wa"/></svg>Hablemos por WhatsApp</a>
-        <a class="btn btn-ghost" href="/kubia/"><svg><use href="#i-play"/></svg>Probar gratis</a>
+        <a class="btn btn-ghost" href="/kubia/"><svg><use href="#i-play"/></svg>Ver una tienda de ejemplo</a>
       </div>
     </div>
   </div>
@@ -588,15 +514,15 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
     <div class="rv">
       <span class="eyebrow">Hecho para Amazonas</span>
       <h2>Amazonas <span class="em">también avanza.</span></h2>
-      <p class="lead">Quedarse también es avanzar. Por eso creamos herramientas que funcionan aquí: con poca señal, cuando se va la luz y en el teléfono que ya tienes.</p>
+      <p class="lead">Quedarse también es avanzar. Por eso creamos herramientas pensadas para aquí: para la poca señal y para el teléfono que ya tienes.</p>
     </div>
     <div class="cap-grid am-grid">
-      <div class="cap-card rv"><span class="tag">📶</span><h3>Funciona con poca señal</h3><p>Y sigue funcionando sin internet. Todo se pone al día cuando vuelve la conexión.</p></div>
-      <div class="cap-card rv"><span class="tag">🪶</span><h3>Pesa poco</h3><p>Carga rápido con datos móviles, sin gastarte el saldo.</p></div>
-      <div class="cap-card rv"><span class="tag">💬</span><h3>Si usas WhatsApp, sabes usar KubIA</h3><p>Botones grandes, pasos cortos y nada de palabras raras.</p></div>
-      <div class="cap-card rv"><span class="tag">🎬</span><h3>Se aprende viendo</h3><p>Videos cortos y recorridos guiados por voz.</p></div>
-      <div class="cap-card rv"><span class="tag">🔗</span><h3>Se comparte por enlace</h3><p>Tus clientes no instalan nada: abren el enlace y compran.</p></div>
-      <div class="cap-card rv"><span class="tag">🤝</span><h3>Te acompañamos en persona</h3><p>Instalamos, capacitamos a tu equipo y seguimos contigo.</p></div>
+      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg></span><h3>Abierta aunque se vaya la luz</h3><p>Aunque tu local quede a oscuras, tu tienda en línea sigue recibiendo pedidos.</p></div>
+      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-feather"/></svg></span><h3>Pesa poco</h3><p>Carga rápido con datos móviles, sin gastarte el saldo.</p></div>
+      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg></span><h3>Si usas WhatsApp, sabes usar KubIA</h3><p>Botones grandes, pasos cortos y nada de palabras raras.</p></div>
+      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span><h3>Se aprende viendo</h3><p>Videos cortos y recorridos guiados por voz.</p></div>
+      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></span><h3>Se comparte por enlace</h3><p>Tus clientes no instalan nada: abren el enlace y compran.</p></div>
+      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><h3>Te acompañamos en persona</h3><p>Instalamos, capacitamos a tu equipo y seguimos contigo.</p></div>
     </div>
   </div>
 </section>
@@ -613,24 +539,24 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
       <div class="rv">
         <div class="reel">
           <video id="reel" src="/kubia/videos/KubIA-Reel-Mercadito-movil.mp4" muted loop playsinline preload="metadata" poster="/assets/reel-poster.jpg" aria-label="Reel: Mercadito Orinoco"></video>
-          <button class="snd" id="reelSnd" type="button">🔇 Activar sonido</button>
+          <button class="snd" id="reelSnd" type="button">Activar sonido</button>
         </div>
       </div>
     </div>
     <div class="five" style="margin-top:48px">
-      <div class="fv rv"><span class="e">💬</span><s>Clientes esperando respuesta</s><p>Ven tus productos y precios solos, a cualquier hora.</p></div>
-      <div class="fv rv"><span class="e">📒</span><s>Pedidos perdidos en el chat</s><p>Cada pedido llega completo y ordenado.</p></div>
-      <div class="fv rv"><span class="e">📦</span><s>No saber qué te queda</s><p>El inventario se descuenta solo con cada venta.</p></div>
-      <div class="fv rv"><span class="e">💸</span><s>Cuentas que no cuadran</s><p>Sabes quién pagó y quién debe, en la moneda que uses.</p></div>
-      <div class="fv rv"><span class="e">📶</span><s>Se fue la señal, se paró todo</s><p>Sigues vendiendo y todo se pone al día al volver.</p><div class="offline-demo" id="net"><span class="dot"></span><span class="t">Sin señal · guardando</span></div></div>
+      <div class="fv rv"><span class="e"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg></span><s>Clientes esperando respuesta</s><p>Ven tus productos y precios solos, a cualquier hora.</p></div>
+      <div class="fv rv"><span class="e"><svg class="ic" aria-hidden="true"><use href="#i-note"/></svg></span><s>Pedidos perdidos en el chat</s><p>Cada pedido llega completo y ordenado.</p></div>
+      <div class="fv rv"><span class="e"><svg class="ic" aria-hidden="true"><use href="#i-box"/></svg></span><s>No saber qué te queda</s><p>El inventario se descuenta solo con cada venta.</p></div>
+      <div class="fv rv"><span class="e"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg></span><s>Cuentas que no cuadran</s><p>Sabes quién pagó y quién debe, en la moneda que uses.</p></div>
+      <div class="fv rv"><span class="e"><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg></span><s>Se fue la luz y se paró todo</s><p>Tu tienda en línea sigue abierta.</p></div>
     </div>
     <div class="sync rv">
-      <div><h3>⚡ Todo se sincroniza en segundos</h3><p>Pedidos, despachos, estados y pagos. Lo que pasa en el teléfono de tu cliente, tu vendedor o tu repartidor aparece en tu panel al instante. Y si no hay señal, se pone al día apenas vuelve.</p></div>
+      <div><h3>Todo en un mismo lugar</h3><p>Con la gestión activada, los pedidos, despachos, estados y pagos que registras quedan en tu panel.</p></div>
       <div class="flow" aria-hidden="true">
-        <div class="fl"><i>🛒</i>Pedidos<small>al instante</small></div>
-        <div class="fl"><i>🚚</i>Despachos<small>al instante</small></div>
-        <div class="fl"><i>📍</i>Estados<small>al instante</small></div>
-        <div class="fl"><i>💳</i>Pagos<small>al instante</small></div>
+        <div class="fl"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg>Pedidos</div>
+        <div class="fl"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg>Despachos</div>
+        <div class="fl"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Estados</div>
+        <div class="fl"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg>Pagos</div>
       </div>
     </div>
   </div>
@@ -664,15 +590,14 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
 
 <!-- 3 · EL MOMENTO QR -->
 <section class="qr" id="qr">
-  <div class="orb"></div>
   <div class="wrap" style="position:relative">
     <span class="eyebrow">Así de simple</span>
     <h2 id="qrTitle"><span>Escanean.</span> <span>Piden.</span> <span>Pagan.</span></h2>
-    <p class="lead" style="margin-inline:auto">Tu cliente escanea un QR en tu mostrador, tu vitrina o tu Instagram, ve todo lo que tienes con su precio, arma su pedido y paga desde su teléfono. A ti te llega listo, ordenado y con su forma de entrega.</p>
+    <p class="lead" style="margin-inline:auto">Tu cliente escanea un QR en tu mostrador, tu vitrina o tu Instagram, ve todo lo que tienes con su precio, arma su pedido, paga con su banco y te manda el comprobante. A ti te llega listo, ordenado y con su forma de entrega.</p>
     <div class="steps3">
-      <div class="s3 rv"><span class="n">PASO 1</span><div class="e">📲</div><h3>Escanea</h3><p>Desde el mostrador, la vitrina o tu Instagram. Sin descargar nada.</p></div>
-      <div class="s3 rv"><span class="n">PASO 2</span><div class="e">🛒</div><h3>Arma su pedido</h3><p>Ve fotos, precios y disponibilidad, y elige delivery o retiro.</p></div>
-      <div class="s3 rv"><span class="n">PASO 3</span><div class="e">💳</div><h3>Paga con el QR de su banco</h3><p>Y a ti te llega el pedido completo, listo para despachar.</p></div>
+      <div class="s3 rv"><span class="n">PASO 1</span><div class="e"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Escanea</h3><p>Desde el mostrador, la vitrina o tu Instagram. Sin descargar nada.</p></div>
+      <div class="s3 rv"><span class="n">PASO 2</span><div class="e"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg></div><h3>Arma su pedido</h3><p>Ve fotos, precios y disponibilidad, y elige delivery o retiro.</p></div>
+      <div class="s3 rv"><span class="n">PASO 3</span><div class="e"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg></div><h3>Paga con su banco</h3><p>Te manda el comprobante y a ti te llega el pedido completo.</p></div>
     </div>
     <div class="fx"><span class="chip">Precios en <b>$</b> dólares</span><span class="chip"><b>€</b> euros</span><span class="chip"><b>Bs</b> bolívares</span><span class="chip"><b>COP</b> pesos</span><span class="chip">a la <b>tasa del día</b></span></div>
   </div>
@@ -683,98 +608,100 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
   <div class="wrap">
     <div class="rv">
       <span class="eyebrow">Nuestras soluciones</span>
-      <h2>Una para cada forma <br>de vender.</h2>
+      <h2>Una para cada etapa de tu negocio.</h2>
       <p class="lead">Toca cada una para ver qué incluye.</p>
     </div>
-    <div class="rubros rv"><span>¿Cuál es tu negocio?</span><a href="/sirve-para-mi" style="border-color:var(--em);color:var(--em2);font-weight:700">✨ Ver los 24 tipos de negocio →</a><a href="/para/bodegones">🛒 Bodegones y abastos</a><a href="/para/distribuidoras">🚚 Distribuidoras</a><a href="/para/carnicerias">🥩 Carnicerías y charcuterías</a><a href="/para/restaurantes">🍔 Restaurantes y comida</a><a href="/para/tiendas-de-ropa">👗 Tiendas de ropa y accesorios</a><a href="/para/repuestos">🔧 Repuestos y ferreterías</a><a href="/para/salud-y-belleza">💅 Salud, belleza y servicios</a></div>
-    <span class="eyebrow grp-t rv">Vender</span>
-    <div class="cards">
-      <details class="card rv" data-e="🛍️" style="--c:#10B981">
+    <div class="rubros rv"><span>¿Cuál es tu negocio?</span><a href="/sirve-para-mi" class="on">Ver los 24 tipos de negocio →</a><a href="/para/bodegones">Bodegones y abastos</a><a href="/para/distribuidoras">Distribuidoras</a><a href="/para/carnicerias">Carnicerías y charcuterías</a><a href="/para/restaurantes">Restaurantes y comida</a><a href="/para/tiendas-de-ropa">Tiendas de ropa y accesorios</a><a href="/para/repuestos">Repuestos y ferreterías</a><a href="/para/salud-y-belleza">Salud, belleza y servicios</a></div>
+    <span class="eyebrow grp-t rv">Vender y administrar</span>
+    <div class="cards cuatro">
+      <details class="card rv">
         <summary>
-          <span class="tag">🛍️</span>
-          <h3><span class="k">KubIA</span> Tienda</h3>
-          <p class="f">Tu catálogo y tu tienda en línea, abierta 24/7.</p>
+          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-store"/></svg></span><span class="estado">Gratis</span>
+          <h3>KubIA Tienda Gratis</h3>
+          <p class="f">Tu catálogo en línea y los pedidos directo a tu WhatsApp.</p>
           <span class="more">Qué incluye</span>
         </summary>
-        <div class="body"><ul>
-          <li>Catálogo con fotos y precios en varias monedas, a la tasa del día</li><li>QR para pedir y pagar</li><li>Carrito con sugerencias</li><li>Delivery, retiro o envío nacional</li><li>Pago con QR del banco y captura</li><li>Confirmación por WhatsApp</li><li>Seguimiento del pedido</li><li>"Repetir mi último pedido"</li>
-        </ul><a class="btn-ver" href="/demo/coalmar/" target="_blank" rel="noopener" style="--c:#10B981">▶ Ver ejemplo</a><a class="wa" href="#planes">Ver planes →</a></div>
+        <div class="body"><ul><li>Fotos y precios de tus productos</li><li>Carga desde Excel o CSV</li><li>Tu logo, tus colores y tu portada</li><li>Cartel QR para tu mostrador</li><li>Sin comisión: tu cliente te paga directo a ti</li></ul><a class="btn btn-ghost btn-ver" href="/demo/coalmar/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver ejemplo</a><a class="wa" href="https://app.kubiav.com/?origen=landing-soluciones">Crear mi tienda gratis →</a></div>
       </details>
-      <details class="card rv" data-e="📅" style="--c:#A78BFA">
+      <details class="card rv">
         <summary>
-          <span class="tag">📅</span>
-          <h3><span class="k">KubIA</span> Agenda</h3>
-          <p class="f">Tus clientes reservan solos. Tú solo atiendes.</p>
+          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-note"/></svg></span><span class="estado">Por solicitud</span>
+          <h3>KubIA Tienda + Gestión</h3>
+          <p class="f">Tus pedidos en pantalla, con todo tu historial guardado.</p>
           <span class="more">Qué incluye</span>
         </summary>
-        <div class="body"><ul>
-          <li>Reservas en línea 24/7</li><li>Recordatorios automáticos</li><li>Pagos y abonos</li><li>Portal del cliente</li><li>Gestión de personal y turnos</li><li>Historial de cada cliente</li>
-        </ul><a class="btn-ver" href="/demo/obstetra/" target="_blank" rel="noopener" style="--c:#A78BFA">▶ Ver ejemplo real</a>
-        <div class="case"><b>Caso real:</b> <a href="https://cleaning.angelss.co" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Cleaning Angels</a>, una agencia de servicios de limpieza en Washington DC que gestionaba sus reservas por WhatsApp.
-          <div class="nums"><div><strong>−40%</strong>inasistencias</div><div><strong>+25%</strong>reservas en 60 días</div><div><strong>15 h</strong>ahorradas por semana</div></div>
-        </div>
-        <p class="pz">Precio según tu diagnóstico</p><a class="wa wa-link" href="#" data-msg="Hola Daniela, me interesa KubIA Agenda.">Pide tu diagnóstico →</a></div>
+        <div class="body"><ul><li>Estados de cada pedido</li><li>Datos de tus compradores</li><li>Tus formas de pago a la vista</li><li>Inventario que se descuenta con cada pedido</li><li>Ventas y ganancia del día</li></ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero KubIA Tienda + Gestión para mi negocio.">Hablar con KubIA →</a></div>
       </details>
-      <details class="card rv" data-e="🤖" style="--c:#F472B6">
+      <details class="card rv">
         <summary>
-          <span class="tag">🤖</span>
-          <h3><span class="k">KubIA</span> Asistente</h3>
-          <p class="f">Una IA que responde tu WhatsApp mientras trabajas.</p>
+          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></span><span class="estado">Por solicitud</span>
+          <h3>KubIA Administrativo</h3>
+          <p class="f">¿Cuánto tienes, cuánto te costó y cuánto ganaste?</p>
           <span class="more">Qué incluye</span>
         </summary>
-        <div class="body"><ul>
-          <li>Responde precios y disponibilidad</li><li>Toma pedidos y reservas</li><li>Atiende de noche y fines de semana</li><li>Te pasa los casos difíciles</li>
-        </ul><p class="pz">Precio según tu diagnóstico</p><a class="wa wa-link" href="#" data-msg="Hola Daniela, me interesa KubIA Asistente.">Pide tu diagnóstico →</a></div>
+        <div class="body"><ul><li>Precio de compra y de venta</li><li>Ganancia por producto</li><li>Compras, entradas, salidas y traslados</li><li>Cierre de caja diario</li><li>Cuentas por cobrar y por pagar</li></ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero solicitar KubIA Administrativo.">Hablar con KubIA →</a></div>
       </details>
-    </div>
-    <span class="eyebrow grp-t rv">Operar y cobrar</span>
-    <div class="cards">
-      <details class="card rv" data-e="🚚" style="--c:#F59E0B">
+      <details class="card rv">
         <summary>
-          <span class="tag">🚚</span>
-          <h3><span class="k">KubIA</span> Distribución</h3>
-          <p class="f">Preventa en ruta, despachos organizados y cobranzas al día.</p>
+          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg></span><span class="estado">En desarrollo</span>
+          <h3>KubIA Contable</h3>
+          <p class="f">Lo que le entregas a tu contador.</p>
           <span class="more">Qué incluye</span>
         </summary>
-        <div class="body"><ul>
-          <li>Preventa en ruta desde el teléfono</li><li>Pedidos aunque no haya señal</li><li>Organización de despachos y hoja de carga</li><li>Seguimiento de cobranzas y cuentas por cobrar</li><li>Control de crédito por cliente</li><li>Tasa del día</li><li>Reportes por vendedor</li>
-        </ul><a class="btn-ver" href="/demo/coalmar/" target="_blank" rel="noopener" style="--c:#F59E0B">▶ Ver ejemplo real</a><p class="pz">Precio según tu diagnóstico</p><a class="wa wa-link" href="#" data-msg="Hola Daniela, me interesa KubIA Distribución.">Pide tu diagnóstico →</a></div>
-      </details>
-      <details class="card rv" data-e="📊" style="--c:#38BDF8">
-        <summary>
-          <span class="tag">📊</span>
-          <h3><span class="k">KubIA</span> Gestión</h3>
-          <p class="f">Inventario, finanzas y quién te debe, en tiempo real.</p>
-          <span class="more">Qué incluye</span>
-        </summary>
-        <div class="body"><ul>
-          <li>Inventario en vivo con alertas</li><li>Ventas en mostrador y en línea juntas</li><li>Finanzas y flujo de caja</li><li>Quién te debe y desde cuándo</li><li>Clientes (CRM) con historial</li><li>Roles y permisos para tu equipo</li><li>Reportes en tu teléfono</li>
-        </ul><a class="btn-ver" href="/demo/coalmar/" target="_blank" rel="noopener" style="--c:#38BDF8">▶ Ver el panel en acción</a><p class="pz">Precio según tu diagnóstico</p><a class="wa wa-link" href="#" data-msg="Hola Daniela, me interesa KubIA Gestión.">Pide tu diagnóstico →</a></div>
+        <div class="body"><ul><li>Libros de compras y ventas</li><li>Retenciones</li><li>Balance y estado de resultados</li><li>Hoy no emite facturas fiscales ni está conectado al SENIAT</li></ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero saber sobre KubIA Contable.">Preguntar →</a></div>
       </details>
     </div>
-    <span class="eyebrow grp-t rv">A la medida</span>
-    <div class="cards">
-      <details class="card custom rv" data-e="💡" style="--c:#FACC15">
+    <span class="eyebrow grp-t rv">Empresas e instituciones</span>
+    <div class="cards dos">
+      <details class="card rv">
         <summary>
-          <span class="tag">💡</span>
-          <h3><span class="k">KubIA</span> a la Medida</h3>
-          <p class="f">¿Tienes una idea? La convertimos en tu sistema.</p>
+          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg></span><span class="estado">Por solicitud</span>
+          <h3>KubIA Software a medida</h3>
+          <p class="f">Herramientas hechas para el trabajo de tu empresa.</p>
           <span class="more">Qué incluye</span>
         </summary>
-        <div class="body"><ul>
-          <li>Tu idea de negocio convertida en sistema</li><li>Marca blanca con tu nombre</li><li>Integraciones a la medida</li><li>Precio a convenir</li>
-        </ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, tengo una idea y quiero convertirla en un sistema (KubIA a la Medida).">Cuéntame tu idea →</a></div>
+        <div class="body"><ul><li>Hecho para tu proceso</li><li>Menos horas en tareas repetidas</li><li>Información ordenada en un solo lugar</li></ul><div class="ej"><h4>Ejemplos de lo que se construye</h4>
+          <ul><li>Agenda para reservas en línea</li><li>Asistente que responde consultas</li><li>Distribución con preventa, despachos y cobranzas</li><li>Sistemas corporativos para varias sedes</li></ul></div>
+        <div class="case"><b>Caso real:</b> <a href="https://cleaning.angelss.co" target="_blank" rel="noopener">Cleaning Angels</a>, una agencia de servicios de limpieza en Washington DC que gestionaba sus reservas por WhatsApp.</div><a class="btn btn-ghost btn-ver" href="/demo/obstetra/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver ejemplo de agenda</a><a class="btn btn-ghost btn-ver" href="/demo/coalmar/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver ejemplo de distribución</a><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero un software a la medida para mi empresa.">Contar mi caso →</a></div>
       </details>
-      <details class="card corp rv" data-e="🏛️" style="--c:#60A5FA">
+      <details class="card rv">
         <summary>
-          <span class="tag">🏛️</span>
-          <h3><span class="k">KubIA</span> Corporativo</h3>
-          <p class="f">Para grandes empresas, públicas y privadas.</p>
+          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><span class="estado">Por solicitud</span>
+          <h3>KubIA Institucional</h3>
+          <p class="f">Para cámaras, alcaldías, gremios y fundaciones.</p>
           <span class="more">Qué incluye</span>
         </summary>
-        <div class="body"><ul>
-          <li>Varias sedes y departamentos en un solo sistema</li><li>Muchos usuarios, con permisos por área</li><li>Conexión con los sistemas que ya usan</li><li>Reportes para la gerencia</li><li>Capacitación para todo el personal</li><li>Soporte dedicado</li>
-        </ul><p class="pz">Precio a convenir</p><a class="wa wa-link" href="#" data-msg="Hola Daniela, escribo por KubIA Corporativo para nuestra institución / empresa.">Agendemos una reunión →</a></div>
+        <div class="body"><ul><li>Registro de participantes</li><li>Tiendas digitales para cada participante</li><li>Seguimiento del programa</li><li>Acompañamiento grupal</li></ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero hablar de KubIA Institucional para mi organización.">Hablar de mi organización →</a><a class="wa" href="/aliados">Para empresas e instituciones →</a></div>
+      </details>
+    </div>
+    <span class="eyebrow grp-t rv">Acompañamiento y formación</span>
+    <div class="cards">
+      <details class="card rv">
+        <summary>
+          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><span class="estado">Gratis</span>
+          <h3>KubIA Aprende</h3>
+          <p class="f">Clases cortas y gratis de muchos temas, desde tu celular.</p>
+          <span class="more">Qué incluye</span>
+        </summary>
+        <div class="body"><ul><li>Taller de inteligencia artificial</li><li>Sin tecnicismos</li><li>Voluntarios que enseñan lo que saben</li></ul><a class="wa" href="https://app.kubiav.com/aprende">Entrar a KubIA Aprende →</a></div>
+      </details>
+      <details class="card rv">
+        <summary>
+          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-grad"/></svg></span><span class="estado">Para capacitadores</span>
+          <h3>KubIA Capacitaciones</h3>
+          <p class="f">Vende tus cursos grabados y cobra directo a tus alumnos.</p>
+          <span class="more">Qué incluye</span>
+        </summary>
+        <div class="body"><ul><li>Cursos por módulos y lecciones</li><li>Avance de cada alumno a la vista</li><li>Capacitación para equipos y empresas</li></ul><a class="wa" href="https://app.kubiav.com/capacitaciones">Quiero vender mis cursos →</a></div>
+      </details>
+      <details class="card rv">
+        <summary>
+          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span><span class="estado">Por solicitud</span>
+          <h3>KubIA Contenido IA</h3>
+          <p class="f">Guiones, fotos, flyers y tarjetas para vender más.</p>
+          <span class="more">Qué incluye</span>
+        </summary>
+        <div class="body"><ul><li>Guion de video corto</li><li>Ideas de fotos</li><li>Flyer o post con tu QR</li><li>Tarjeta de presentación</li></ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero un paquete de contenido con IA para mi negocio.">Quiero mi paquete →</a></div>
       </details>
     </div>
     <div class="soon rv">
@@ -786,31 +713,31 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
 </section>
 
 <!-- CASOS REALES -->
-<section id="casos" style="background:var(--ink2);border-block:1px solid var(--line)">
+<section id="casos" class="alt">
   <div class="wrap">
     <div class="rv center">
       <h2>Míralo funcionando, <span class="em">no te lo imagines.</span></h2>
       <p class="lead" style="margin-inline:auto">Tiendas, distribuidoras y consultorios que diseñamos. Ábrelos en tu teléfono y recórrelos como lo haría su cliente.</p>
     </div>
     <div class="casos">
-      <a class="caso rv" href="/demo/amazonas-market/" target="_blank" rel="noopener" style="--c:#34D399">
-        <div class="shot"><img src="/assets/casos/amazonas-market.webp" alt="Amazonas Market, distribuidora de insumos para bodegas con catálogo y pedidos en línea" loading="lazy" width="400" height="600"><div class="tags"><span>🚚 Distribución</span><span>🛍️ Tienda</span></div></div>
-        <div class="in"><h3>Amazonas Market</h3><p>Distribuidora de insumos para bodegas: catálogo 24/7, pedidos con seguimiento del envío, pago en línea, crédito y cobranza conectados al control administrativo.</p><span class="btn-ver">▶ Ver</span></div>
+      <a class="caso rv" href="/demo/amazonas-market/" target="_blank" rel="noopener">
+        <div class="shot"><img src="/assets/casos/amazonas-market.webp" alt="Amazonas Market, distribuidora de insumos para bodegas con catálogo y pedidos en línea" loading="lazy" width="400" height="600"><div class="tags"><span>Distribución</span><span>Tienda</span></div></div>
+        <div class="in"><h3>Amazonas Market</h3><p>Distribuidora de insumos para bodegas: catálogo 24/7, pedidos con seguimiento del envío, pago con comprobante, crédito y cobranza conectados al control administrativo.</p><span class="btn btn-ghost btn-ver"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver</span></div>
       </a>
-      <a class="caso rv" href="/demo/coalmar/" target="_blank" rel="noopener" style="--c:#38BDF8">
-        <div class="shot"><img src="/assets/casos/coalmar.webp" alt="Tienda y panel de gestión para una distribuidora de alimentos" loading="lazy" width="400" height="600"><div class="tags"><span>🚚 Distribución</span><span>📊 Gestión</span></div></div>
-        <div class="in"><h3>Inversiones Coalmar</h3><p>Tienda 24/7 y panel del negocio: pedidos que llegan en segundos, créditos, pagos, inventario y comisiones. Con recorrido guiado por voz.</p><span class="btn-ver">▶ Ver</span></div>
+      <a class="caso rv" href="/demo/coalmar/" target="_blank" rel="noopener">
+        <div class="shot"><img src="/assets/casos/coalmar.webp" alt="Tienda y panel de gestión para una distribuidora de alimentos" loading="lazy" width="400" height="600"><div class="tags"><span>Distribución</span><span>Gestión</span></div></div>
+        <div class="in"><h3>Inversiones Coalmar</h3><p>Tienda 24/7 y panel del negocio: pedidos que llegan en segundos, créditos, pagos, inventario y comisiones. Con recorrido guiado por voz.</p><span class="btn btn-ghost btn-ver"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver</span></div>
       </a>
-      <a class="caso rv" href="/demo/obstetra/" target="_blank" rel="noopener" style="--c:#F472B6">
-        <div class="shot"><img src="/assets/casos/obstetra.webp" alt="Sitio de una ginecóloga obstetra con citas en línea" loading="lazy" width="400" height="600"><div class="tags"><span>📅 Agenda</span><span>🩺 Salud</span></div></div>
-        <div class="in"><h3>Consultorio de Ginecología y Obstetricia</h3><p>Sus pacientes reservan solas, reciben recordatorios y tienen su portal. La doctora ve su agenda desde el teléfono.</p><span class="btn-ver">▶ Ver</span></div>
+      <a class="caso rv" href="/demo/obstetra/" target="_blank" rel="noopener">
+        <div class="shot"><img src="/assets/casos/obstetra.webp" alt="Sitio de una ginecóloga obstetra con citas en línea" loading="lazy" width="400" height="600"><div class="tags"><span>Agenda</span><span>Salud</span></div></div>
+        <div class="in"><h3>Consultorio de Ginecología y Obstetricia</h3><p>Sus pacientes reservan solas, reciben recordatorios y tienen su portal. La doctora ve su agenda desde el teléfono.</p><span class="btn btn-ghost btn-ver"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver</span></div>
       </a>
-      <a class="caso rv" href="https://cleaning.angelss.co" target="_blank" rel="noopener" style="--c:#FACC15">
-        <div class="shot"><img src="/assets/casos/angels.webp" alt="Sitio de Cleaning Angels, limpieza premium en Washington DC" loading="lazy" width="400" height="600"><div class="tags"><span>📅 Agenda</span><span>🇺🇸 Washington DC</span></div></div>
-        <div class="in"><h3>Cleaning Angels</h3><p>Agencia de limpieza en DC, Virginia y Maryland que reservaba por WhatsApp. Hoy sus clientes reservan solos.</p><span class="btn-ver">▶ Ver</span></div>
+      <a class="caso rv" href="https://cleaning.angelss.co" target="_blank" rel="noopener">
+        <div class="shot"><img src="/assets/casos/angels.webp" alt="Sitio de Cleaning Angels, limpieza premium en Washington DC" loading="lazy" width="400" height="600"><div class="tags"><span>Agenda</span><span>Washington DC</span></div></div>
+        <div class="in"><h3>Cleaning Angels</h3><p>Agencia de limpieza en DC, Virginia y Maryland que reservaba por WhatsApp. Hoy sus clientes reservan solos.</p><span class="btn btn-ghost btn-ver"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver</span></div>
       </a>
     </div>
-    <p class="casos-note">¿Quieres el tuyo? <a href="#demo" style="color:var(--em2);font-weight:700">Pruébalo gratis</a> o <a class="wa-link" href="#" data-msg="Hola Daniela, vi los casos reales en kubiav.com y quiero uno para mi negocio." style="color:var(--em2);font-weight:700">escríbenos</a>.</p>
+    <p class="casos-note">¿Quieres el tuyo? <a href="#demo">Mira una tienda de ejemplo</a> o <a class="wa-link" href="#" data-msg="Hola Daniela, vi los casos reales en kubiav.com y quiero uno para mi negocio.">escríbenos</a>.</p>
   </div>
 </section>
 
@@ -821,9 +748,9 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
       <div class="demo-box rv">
         <span class="eyebrow">Pruébala ahora</span>
         <h2>No te lo contamos. <span class="em">Pruébalo.</span></h2>
-        <p class="lead">Haz un pedido como si fueras cliente y mira cómo llega al panel del negocio. Apaga el internet a mitad de camino, si quieres.</p>
-        <div class="cta-row"><a class="btn btn-em" href="/kubia/"><svg><use href="#i-play"/></svg>Probar gratis</a></div>
-        <div class="qrs"><img src="/assets/qr-demo.svg" alt="Código QR de la demo de KubIA"><p>¿Estás en la computadora? <b style="color:var(--white)">Escanea con tu teléfono</b> y pruébala como la vería tu cliente.</p></div>
+        <p class="lead">Haz un pedido como si fueras cliente y mira cómo llega al panel del negocio. Sin registrarte.</p>
+        <div class="cta-row"><a class="btn btn-ghost" href="/kubia/"><svg><use href="#i-play"/></svg>Ver una tienda de ejemplo</a></div>
+        <div class="qrs"><img src="/assets/qr-demo.svg" alt="Código QR de la demo de KubIA"><p>¿Estás en la computadora? <b>Escanea con tu teléfono</b> y pruébala como la vería tu cliente.</p></div>
       </div>
       <div class="shots rv" aria-hidden="true">
         <img src="/assets/app-tienda.jpg" alt="" loading="lazy" width="560" height="1213">
@@ -853,90 +780,46 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
   </div>
 </section>
 
-<!-- 8 · PLANES -->
+<!-- 8 · ESCALERA -->
 <section id="planes">
   <div class="wrap">
     <div class="center rv">
-      <span class="eyebrow">Planes de KubIA Tienda</span>
-      <h2>Elige cómo quieres arrancar</h2>
-      <p class="lead">Todos incluyen tu tienda con QR, pedidos, inventario y funcionamiento sin internet. Las demás soluciones se cotizan según tu diagnóstico.</p>
-    </div>
-    <div class="value rv">
-      <div class="vtop">
-        <div><span class="eyebrow">Lo que de verdad pagas</span>
-          <h3>Pagas la implementación una sola vez. <span class="em">Tu sistema trabaja para ti todos los días.</span></h3>
-          <p>Después, una mensualidad pequeña lo mantiene vivo, seguro y al día.</p></div>
-        <div class="perday"><small>Precio</small><b style="font-size:30px">a tu medida</b><small>según tu diagnóstico gratis</small></div>
-      </div>
-      <div class="vgrid">
-        <div><span>🕐</span><b>24 horas, 7 días</b>No se enferma, no pide permiso, no se cansa.</div>
-        <div><span>🌧️</span><b>Así llueva</b>Tu tienda sigue abierta y recibiendo pedidos.</div>
-        <div><span>🔌</span><b>Así se vaya la luz</b>Aunque tu local quede a oscuras, tu tienda en línea sigue vendiendo.</div>
-        <div><span>⚡</span><b>Sin retrasos</b>Cada pedido te llega al instante.</div>
-        <div><span>🔄</span><b>Siempre al día</b>Recibe mejoras sin que vuelvas a pagar la implementación.</div>
-      </div>
+      <span class="eyebrow">Tu camino con KubIA</span>
+      <h2>Empiezas gratis. Creces cuando quieras.</h2>
     </div>
     <div class="plans">
-      <article class="plan rv">
-        <h3>Arranque</h3><p class="for">Para quien se configura solo</p>
-        <div class="price"><a class="reveal wa-link" href="#" data-msg="Hola Daniela, me interesa el plan Arranque de KubIA Tienda. ¿Me ayudas con mi diagnóstico?"><svg><use href="#i-wa"/></svg>Precio según tu diagnóstico</a></div>
-        <ul class="spec">
-          <li class="full"><span>Configuración</span><b>Tú cargas tus productos, fotos, precios, tasa, clientes y marca, con el manual en PDF</b></li>
-          <li><span>Onboarding</span><b>Opcional, aparte</b></li>
-          <li><span>Capacitación en vivo</span><b>2 sesiones</b></li>
-          <li><span>Capacitación virtual</span><b>1 al mes</b></li>
-          <li><span>Soporte</span><b>Fallas de la plataforma</b></li>
-          <li><span>Usuarios / roles</span><b>3 / 3</b></li>
-          <li><span>Productos con foto</span><b>Hasta 150</b></li>
-          <li><span>Sucursales</span><b>1</b></li>
-        </ul>
-        <a class="btn btn-ghost wa-link" href="#" data-msg="Hola Daniela, me interesa el plan Arranque de KubIA.">Lo quiero</a>
-      </article>
-      <article class="plan star rv">
-        <span class="badge">⭐ Recomendado</span>
-        <h3>Crece</h3><p class="for">Para quien quiere ayuda para arrancar</p>
-        <div class="price"><a class="reveal wa-link" href="#" data-msg="Hola Daniela, me interesa el plan Crece de KubIA Tienda. ¿Me ayudas con mi diagnóstico?"><svg><use href="#i-wa"/></svg>Precio según tu diagnóstico</a></div>
-        <ul class="spec">
-          <li class="full"><span>Configuración</span><b>Ponemos tu logo, colores y nombre; tú cargas tus productos</b></li>
-          <li><span>Onboarding</span><b>✅ Incluido</b></li>
-          <li><span>Capacitación en vivo</span><b>4 sesiones</b></li>
-          <li><span>Capacitación virtual</span><b>2 al mes</b></li>
-          <li><span>Soporte</span><b>Fallas y dudas de uso</b></li>
-          <li><span>Usuarios / roles</span><b>8 / 5</b></li>
-          <li><span>Productos con foto</span><b>Hasta 500</b></li>
-          <li><span>Sucursales</span><b>2</b></li>
-        </ul>
-        <div class="bonus"><p>Bonos</p><ul><li>🎁 QR imprimible para tu mostrador</li><li>🎁 Primer mes sin mensualidad</li><li>🎁 Te cargamos tus primeros 20 productos</li></ul></div>
-        <a class="btn btn-em wa-link" href="#" data-msg="Hola Daniela, me interesa el plan Crece de KubIA.">Lo quiero</a>
-      </article>
-      <article class="plan rv">
-        <h3>Total</h3><p class="for">Para quien quiere todo resuelto</p>
-        <div class="price"><a class="reveal wa-link" href="#" data-msg="Hola Daniela, me interesa el plan Total de KubIA Tienda. ¿Me ayudas con mi diagnóstico?"><svg><use href="#i-wa"/></svg>Precio según tu diagnóstico</a></div>
-        <ul class="spec">
-          <li class="full"><span>Configuración</span><b>Lo hacemos todo: catálogo, combos y promociones</b></li>
-          <li><span>Onboarding</span><b>✅ Completo</b></li>
-          <li><span>Capacitación en vivo</span><b>Las que tu equipo necesite</b></li>
-          <li><span>Capacitación virtual</span><b>Las que necesites</b></li>
-          <li><span>Soporte</span><b>Prioritario</b></li>
-          <li><span>Usuarios / roles</span><b>20 / sin límite</b></li>
-          <li><span>Productos con foto</span><b>Hasta 2.000</b></li>
-          <li><span>Sucursales</span><b>5</b></li>
-        </ul>
-        <div class="bonus"><p>Bonos</p><ul><li>🎁 Todo lo de Crece</li><li>🎁 Video promocional de 30 s con tu tienda</li><li>🎁 Tu tienda enlazada en tu Instagram y WhatsApp</li><li>🎁 Revisión de ventas a los 30 días</li></ul></div>
-        <a class="btn btn-ghost wa-link" href="#" data-msg="Hola Daniela, me interesa el plan Total de KubIA.">Lo quiero</a>
-      </article>
+      <article class="plan star rv"><span class="estado">Gratis</span><h3>Tienda Gratis</h3><p>Tu catálogo con tu marca. Los pedidos llegan completos a tu WhatsApp.</p><a class="btn btn-em" href="https://app.kubiav.com/?origen=landing-escalera">Crear mi tienda gratis</a></article>
+      <article class="plan rv"><span class="estado">Por solicitud</span><h3>Tienda + Gestión</h3><p>Los pedidos en tu pantalla, con su estado y todo tu historial.</p><a class="btn btn-ghost wa-link" href="#" data-msg="Hola Daniela, me interesa KubIA Tienda + Gestión.">Hablar con KubIA</a></article>
+      <article class="plan rv"><span class="estado">Por solicitud</span><h3>Administrativo</h3><p>Cuánto tienes, cuánto te costó y cuánto ganaste.</p><a class="btn btn-ghost wa-link" href="#" data-msg="Hola Daniela, me interesa KubIA Administrativo.">Hablar con KubIA</a></article>
+      <article class="plan rv"><span class="estado">Diagnóstico y propuesta</span><h3>A la medida</h3><p>Para empresas e instituciones con procesos propios.</p><a class="btn btn-ghost wa-link" href="#" data-msg="Hola Daniela, me interesa KubIA Software a medida.">Hablar con KubIA</a></article>
+    </div>
+    <p class="extras rv">Contable está en desarrollo. Hoy no emite facturas fiscales ni está conectado al SENIAT.</p>
+    <div class="value rv">
+      <div class="vtop">
+        <div><span class="eyebrow">En los planes pagados</span>
+          <h3>La puesta en marcha se paga una sola vez. <span class="em">Tu sistema trabaja para ti todos los días.</span></h3>
+          <p>Después, un mantenimiento mensual lo mantiene vivo, seguro y al día.</p></div>
+        <div class="perday"><small>Precio</small><b>A tu medida</b><small>según tu diagnóstico gratis</small></div>
+      </div>
+      <div class="vgrid">
+        <div><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><b>24 horas, 7 días</b>No se enferma, no pide permiso, no se cansa.</div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg><b>Así llueva</b>Tu tienda sigue abierta y recibiendo pedidos.</div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg><b>Así se vaya la luz</b>Aunque tu local quede a oscuras, tu tienda en línea sigue vendiendo.</div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg><b>Sin vueltas</b>Cada pedido te llega completo.</div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg><b>Siempre al día</b>Recibe mejoras sin volver a pagar la puesta en marcha.</div>
+      </div>
     </div>
     <div class="founder rv">
       <div>
-        <b>🚀 Paquete Fundador · solo para los primeros 10 negocios</b>
+        <b>Paquete Fundador · solo para los primeros 20 negocios</b>
         <ul class="fpack">
-          <li>🎁 <strong>2 meses de mensualidad gratis</strong></li>
-          <li>🎬📸 <strong>Beneficios sorpresa</strong> para tu negocio</li>
+          <li>2 meses de mantenimiento mensual gratis</li>
+          <li>Beneficios sorpresa para tu negocio</li>
         </ul>
       </div>
-      <a class="btn wa-link" href="#" data-msg="Hola Daniela, quiero uno de los 10 cupos del Paquete Fundador de KubIA.">Quiero mi cupo</a>
+      <a class="btn btn-ghost wa-link" href="#" data-msg="Hola Daniela, quiero uno de los 20 cupos del Paquete Fundador de KubIA.">Quiero mi cupo</a>
     </div>
-    <p class="extras rv"><b>Se contratan aparte:</b> onboarding, capacitación adicional, creación de catálogo y fotos, videos promocionales y KubIA Asistente.</p>
+    <p class="extras rv">Se contratan aparte: capacitación adicional, creación de catálogo y fotos y videos promocionales.</p>
   </div>
 </section>
 
@@ -948,45 +831,46 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
 <section id="capacitacion">
   <div class="wrap">
     <div class="rv">
-      <span class="eyebrow">KubIA Capacitación</span>
+      <span class="eyebrow">KubIA Capacitaciones</span>
       <h2>La tecnología sirve cuando <span class="em">sabes usarla.</span></h2>
       <p class="lead">Capacitamos a personas, equipos y empresas en su mismo idioma, sin tecnicismos. Si sabes usar WhatsApp, puedes aprender a manejar tu negocio desde el teléfono.</p>
     </div>
     <div class="cap-grid">
-      <article class="cap-card rv"><span class="tag" aria-hidden="true">🛒</span><h3>Comerciantes y emprendedores</h3><p>Vende por internet, ordena tu inventario y cobra sin perder el control. Talleres prácticos con tu propio teléfono.</p></article>
-      <article class="cap-card rv"><span class="tag" aria-hidden="true">👥</span><h3>Equipos de trabajo</h3><p>Capacitamos a tu personal para usar el sistema desde el primer día: vendedores, despachadores, caja y administración. Incluida en cada implementación.</p></article>
-      <article class="cap-card rv"><span class="tag" aria-hidden="true">🎓</span><h3>Jóvenes</h3><p>Formación en oficios digitales para que el talento de Amazonas encuentre oportunidades aquí. Junto a aliados e instituciones.</p></article>
+      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg></span><h3>Comerciantes y emprendedores</h3><p>Vende por internet, ordena tu inventario y cobra sin perder el control. Talleres prácticos con tu propio teléfono.</p></article>
+      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><h3>Equipos de trabajo</h3><p>Capacitamos a tu personal para usar el sistema desde el primer día: vendedores, despachadores, caja y administración. Incluida en cada puesta en marcha.</p></article>
+      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-grad"/></svg></span><h3>Jóvenes</h3><p>Formación en oficios digitales para que el talento de Amazonas encuentre oportunidades aquí. Junto a aliados e instituciones.</p></article>
     </div>
     <div class="cap-how rv">
       <h3>Así enseñamos</h3>
       <ul>
-        <li>📱 Videos cortos por WhatsApp</li><li>🤝 Práctica presencial</li><li>📶 Material liviano, funciona con poca señal</li><li>🗣️ Sin tecnicismos</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Videos cortos por WhatsApp</li><li><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Práctica presencial</li><li><svg class="ic" aria-hidden="true"><use href="#i-feather"/></svg>Material liviano, pensado para poca señal</li><li><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>Sin tecnicismos</li>
       </ul>
     </div>
     <div class="cap-cta rv">
-      <a class="btn btn-em wa-link" href="#" data-msg="Hola, quiero información sobre KubIA Capacitación para mi equipo.">Quiero capacitar a mi equipo</a>
-      <a class="btn btn-ghost wa-link" href="#" data-msg="Hola, represento a una institución y quiero conversar sobre una alianza con KubIA Capacitación.">Soy una institución: hablemos</a>
+      <a class="btn btn-em wa-link" href="#" data-msg="Hola, quiero información sobre KubIA Capacitaciones para mi equipo.">Quiero capacitar a mi equipo</a>
+      <a class="btn btn-ghost wa-link" href="#" data-msg="Hola, represento a una institución y quiero conversar sobre una alianza con KubIA Capacitaciones.">Soy una institución: hablemos</a>
     </div>
   </div>
 </section>
 
 <section class="ama" id="nosotros">
-  <div class="orb"></div>
   <div class="wrap" style="position:relative">
     <div class="rv">
       <span class="eyebrow">Cómo nace KubIA · Hecho en Amazonas</span>
-      <h2>Nació donde <span class="em">nada es fácil.</span></h2>
+      <h2 class="mision">El futuro también se desarrolla <span class="em">en Amazonas.</span></h2>
+      <p class="lead">Desarrollamos sistemas digitales para comercios, empresas e instituciones, capacitamos a personas y equipos y acompañamos a cada cliente en su mismo idioma. <b>La luz que se va, la señal que falla y la distancia no nos detienen. Son nuestro punto de partida.</b></p>
+      <h3 class="sub">Nació donde nada es fácil.</h3>
     </div>
     <ol class="tline">
-      <li class="rv"><span class="ti">😤</span><b>La frustración</b><p>Clientes que se iban porque nadie les respondía a tiempo. Y que no podían ver lo que querían comprar.</p></li>
-      <li class="rv"><span class="ti">⛈️</span><b>El reto</b><p>Lo construimos en uno de los lugares más difíciles del país: el internet va y viene, la luz se corta y mucha gente todavía desconfía de lo digital.</p></li>
-      <li class="rv"><span class="ti">🌱</span><b>La respuesta</b><p>Un sistema liviano que sigue funcionando sin internet. <i>Si funciona aquí, funciona en cualquier parte.</i></p></li>
+      <li class="rv"><span class="ti"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg></span><b>La frustración</b><p>Clientes que se iban porque nadie les respondía a tiempo. Y que no podían ver lo que querían comprar.</p></li>
+      <li class="rv"><span class="ti"><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg></span><b>El reto</b><p>Lo construimos en uno de los lugares más difíciles del país: el internet va y viene, la luz se corta y mucha gente todavía desconfía de lo digital.</p></li>
+      <li class="rv"><span class="ti"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg></span><b>La respuesta</b><p>Un sistema liviano, pensado para la poca señal. <i>Si funciona aquí, funciona en cualquier parte.</i></p></li>
     </ol>
 
     <div class="ama-grid me">
       <div class="portrait rv">
         <img src="/assets/daniela-silva.jpg" alt="Daniela Silva, fundadora de KubIA" loading="lazy" width="900" height="900">
-        <span class="loc">📍 Amazonas</span>
+        <span class="loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Amazonas</span>
       </div>
       <div class="rv">
         <span class="eyebrow">Quién está detrás</span>
@@ -999,13 +883,24 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
         <a class="btn btn-em" href="/nosotros" style="margin-top:22px">Conoce mi historia →</a>
         <div class="stats">
           <div><b>5+</b>años de experiencia</div>
-          <div><b>🏆</b>Premio AWE 2022 · Embajada de EE. UU.</div>
+          <div><b><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg></b>Premio AWE 2022 · Embajada de EE. UU.</div>
           <div><b>5</b>países con clientes</div>
-          <div><b>🎓</b>capacito personas y equipos</div>
+          <div><b><svg class="ic" aria-hidden="true"><use href="#i-grad"/></svg></b>capacito personas y equipos</div>
         </div>
-        <div class="countries"><span>🇻🇪 Venezuela</span><span>🇵🇪 Perú</span><span>🇪🇸 España</span><span>🇨🇦 Canadá</span><span>🇺🇸 Estados Unidos</span></div>
-        <div class="travel"><span>✈️</span><p><b>Voy a donde está tu equipo.</b> Me traslado entre ciudades y países para instalar el sistema, capacitar al personal y dejarlo funcionando. Ideal para empresas e instituciones.</p></div>
+        <div class="countries"><span>Venezuela</span><span>Perú</span><span>España</span><span>Canadá</span><span>Estados Unidos</span></div>
+        <div class="travel"><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><p><b>Voy a donde está tu equipo.</b> Me traslado entre ciudades y países para instalar el sistema, capacitar al personal y dejarlo funcionando. Ideal para empresas e instituciones.</p></div>
         <div class="sign"><img src="/assets/firma.png" alt="Firma de Daniela Silva" loading="lazy" width="700" height="191"><small>Daniela Silva · Fundadora de KubIA</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="vids one" style="margin-top:28px">
+      <div class="vid rv">
+        <video controls playsinline preload="none" poster="/assets/lanzamiento-poster.jpg?v=2" src="/kubia/videos/KubIA-Lanzamiento-movil.mp4?v=2"></video>
+        <div class="cap"><div><b>Así nace KubIA</b><br><small>El lanzamiento de la marca</small></div></div>
       </div>
     </div>
   </div>
@@ -1042,10 +937,10 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
       <p class="lead">KubIA es el resultado de becas, capacitaciones y oportunidades que alguien abrió. Hoy queremos abrir esas mismas puertas en Amazonas. Invitamos a instituciones, empresas, bancos, ONG y organismos de cooperación a construirlas con nosotros.</p>
     </div>
     <div class="cap-grid ali-grid">
-      <article class="cap-card rv"><span class="tag" aria-hidden="true">🎓</span><h3>Financiar formación</h3><p>Becas y talleres para comerciantes, equipos de trabajo y jóvenes de Amazonas.</p></article>
-      <article class="cap-card rv"><span class="tag" aria-hidden="true">🧪</span><h3>Pilotos con negocios locales</h3><p>Probar soluciones digitales de ventas, gestión y cobros con comercios reales de la región.</p></article>
-      <article class="cap-card rv"><span class="tag" aria-hidden="true">🏦</span><h3>Servicios financieros y pagos</h3><p>Acercar servicios bancarios y de pago digital para que el comercio local cobre y crezca mejor.</p></article>
-      <article class="cap-card rv"><span class="tag" aria-hidden="true">🤝</span><h3>Encuentros y conocimiento</h3><p>Ponencias, talleres y eventos para conectar especialistas con los empresarios de Amazonas.</p></article>
+      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-grad"/></svg></span><h3>Financiar formación</h3><p>Becas y talleres para comerciantes, equipos de trabajo y jóvenes de Amazonas.</p></article>
+      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg></span><h3>Pilotos con negocios locales</h3><p>Probar soluciones digitales de ventas, gestión y cobros con comercios reales de la región.</p></article>
+      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><h3>Servicios financieros y pagos</h3><p>Acercar servicios bancarios y de pago digital para que el comercio local cobre y crezca mejor.</p></article>
+      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><h3>Encuentros y conocimiento</h3><p>Ponencias, talleres y eventos para conectar especialistas con los empresarios de Amazonas.</p></article>
     </div>
     <p class="ali-note rv">Cada alianza se diseña a la medida: aportes, financiamiento, conocimiento o equipos.</p>
     <div class="cap-cta rv">
@@ -1060,97 +955,21 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
   <div class="wrap">
     <div class="center rv"><span class="eyebrow">Preguntas frecuentes</span><h2>Lo que todos preguntan</h2></div>
     <div class="qa">
-      <details><summary>¿Y si se va el internet?</summary><p>Sigues vendiendo. Todo se guarda en el teléfono y se sincroniza cuando vuelve la señal.</p></details>
-      <details><summary>¿Cada cuánto se actualiza la información?</summary><p>En segundos. Pedidos, despachos, estados y pagos se sincronizan al instante entre los teléfonos y tu panel.</p></details>
+      <details><summary>¿Y si se va la luz?</summary><p>Tu tienda en línea sigue abierta. Para ver y confirmar tus pedidos necesitas señal.</p></details>
+      <details><summary>¿Cada cuánto se actualiza la información?</summary><p>Cuando hay señal, los pedidos y sus cambios se ven en tu panel.</p></details>
       <details><summary>¿En qué monedas funciona?</summary><p>En las que uses: dólares, euros, bolívares, pesos y otras, a la tasa del día. Tú eliges cuáles se muestran.</p></details>
       <details><summary>¿Necesito computadora?</summary><p>No. Todo funciona desde el teléfono.</p></details>
       <details><summary>¿Mis datos son míos?</summary><p>Sí. Cada negocio ve solo su información.</p></details>
       <details><summary>¿Mis clientes tienen que descargar algo?</summary><p>No. Escanean el QR o abren tu enlace y listo.</p></details>
       <details><summary>¿Cuánto tarda en estar listo?</summary><p>Depende del plan. Te lo decimos en el diagnóstico.</p></details>
-      <details><summary>¿Cómo gano por recomendar KubIA?</summary><p>Si eres cliente, ganas 2 meses de mensualidad gratis por cada negocio que contrate. Si no lo eres, ganas un pago único por cada negocio que contrate: 10 $ en Arranque, 20 $ en Crece y 30 $ en Total. Mira "Comparte y gana".</p></details>
+      <details><summary>¿Cómo gano por recomendar KubIA?</summary><p>Si eres cliente, ganas 2 meses de mantenimiento mensual gratis por cada negocio que contrate. Si no lo eres, ganas un pago único por cada negocio que contrate. El monto te lo confirmamos al crear tu código.</p></details>
       <details><summary>¿Puedo cambiar de plan?</summary><p>Sí, cuando tu negocio crezca.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- DIAGNÓSTICO GRATIS -->
-<section id="diagnostico">
-  <div class="wrap">
-    <div class="center rv">
-      <span class="eyebrow">Diagnóstico gratis</span>
-      <h2>¿Qué necesita tu negocio?</h2>
-      <p class="lead">Responde 4 preguntas en 2 minutos. Al final te llevamos a WhatsApp con tus respuestas listas.</p>
-    </div>
-    <div class="quiz rv" id="quiz">
-      <div class="bar"><i id="qbar"></i></div>
-
-      <div class="q on" data-key="rubro">
-        <h3>¿Qué tipo de negocio tienes?</h3><p class="hint">Elige el más parecido.</p>
-        <div class="opts">
-          <button class="opt" type="button"><span class="e">🛒</span>Bodegón o abasto</button>
-          <button class="opt" type="button"><span class="e">🚚</span>Distribuidora</button>
-          <button class="opt" type="button"><span class="e">🥩</span>Carnicería o charcutería</button>
-          <button class="opt" type="button"><span class="e">🍔</span>Restaurante o comida</button>
-          <button class="opt" type="button"><span class="e">👗</span>Ropa o accesorios</button>
-          <button class="opt" type="button"><span class="e">🔧</span>Repuestos o ferretería</button>
-          <button class="opt" type="button"><span class="e">💅</span>Salud, belleza o servicios</button>
-          <button class="opt" type="button"><span class="e">✨</span>Otro</button>
-        </div>
-      </div>
-
-      <div class="q" data-key="ventas">
-        <h3>¿Cómo vendes hoy?</h3><p class="hint">Lo que más usas.</p>
-        <div class="opts">
-          <button class="opt" type="button"><span class="e">💬</span>Por WhatsApp, a mano</button>
-          <button class="opt" type="button"><span class="e">📸</span>Por Instagram</button>
-          <button class="opt" type="button"><span class="e">🏪</span>Solo en el local</button>
-          <button class="opt" type="button"><span class="e">🗺️</span>En la calle, con vendedores</button>
-        </div>
-      </div>
-
-      <div class="q" data-key="dolor">
-        <h3>¿Qué es lo que más te quita el sueño?</h3><p class="hint">Sé honesto, nadie te juzga.</p>
-        <div class="opts">
-          <button class="opt" type="button"><span class="e">💬</span>Responder precios todo el día</button>
-          <button class="opt" type="button"><span class="e">📦</span>No sé cuánto inventario tengo</button>
-          <button class="opt" type="button"><span class="e">💸</span>Clientes que me deben</button>
-          <button class="opt" type="button"><span class="e">📒</span>Pedidos desordenados</button>
-          <button class="opt" type="button"><span class="e">📅</span>Citas y reservas</button>
-          <button class="opt" type="button"><span class="e">💡</span>Tengo una idea y no sé cómo hacerla</button>
-        </div>
-      </div>
-
-      <div class="q" data-key="equipo">
-        <h3>¿Cuántas personas trabajan contigo?</h3><p class="hint">Contándote a ti.</p>
-        <div class="opts">
-          <button class="opt" type="button"><span class="e">🙋</span>Solo yo</button>
-          <button class="opt" type="button"><span class="e">👥</span>De 2 a 5</button>
-          <button class="opt" type="button"><span class="e">🏢</span>De 6 a 20</button>
-          <button class="opt" type="button"><span class="e">🏭</span>Más de 20</button>
-        </div>
-      </div>
-
-      <div class="q" data-key="fin">
-        <h3>¡Listo! Esto es lo que vemos</h3><p class="hint" id="qreco"></p>
-        <div class="field"><label for="qname">Tu nombre y el de tu negocio (opcional)</label><input id="qname" autocomplete="organization" placeholder="Ej.: Ana, Bodegón La Esquina"></div>
-        <div class="result" id="qres"></div>
-        <a class="btn btn-em" id="qsend" href="#" target="_blank" rel="noopener" style="width:100%"><svg><use href="#i-wa"/></svg>Enviar mi diagnóstico por WhatsApp</a>
-      </div>
-
-      <div class="qnav"><button class="back" id="qback" type="button" hidden>← Atrás</button><span style="font-size:13px;color:var(--muted)" id="qstep">1 de 4</span></div>
-    </div>
-    <div class="vids one" style="margin-top:28px">
-      <div class="vid rv">
-        <video controls playsinline preload="none" poster="/assets/lanzamiento-poster.jpg?v=2" src="/kubia/videos/KubIA-Lanzamiento-movil.mp4?v=2"></video>
-        <div class="cap"><div><b>Así nace KubIA</b><br><small>El lanzamiento de la marca</small></div></div>
-      </div>
     </div>
   </div>
 </section>
 
 <!-- 11 · CIERRE -->
 <section class="final">
-  <div class="orb"></div>
   <div class="wrap" style="position:relative">
     <h2 class="rv">Tu negocio, ordenado y <span class="em">vendiendo 24/7.</span></h2>
     <a class="btn btn-em wa-link rv" href="#" data-msg="Hola Daniela, quiero mi diagnóstico gratis de KubIA."><svg><use href="#i-wa"/></svg>Pide tu diagnóstico gratis por WhatsApp</a>
@@ -1159,7 +978,7 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
 
 </main>
 
-<section id="comparte" style="background:var(--ink2);border-block:1px solid var(--line)">
+<section id="comparte" class="alt">
   <div class="wrap">
     <div class="rv">
       <span class="eyebrow">Comparte y gana</span>
@@ -1167,35 +986,30 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
       <p class="lead">Si conoces un negocio que todavía anota en cuaderno, nos haces un favor a los dos.</p>
     </div>
     <div class="share-grid">
-      <div class="sg rv" data-e="🎁">
+      <div class="sg rv">
         <span class="who">¿Ya eres cliente?</span>
         <div class="big">2 meses</div>
-        <h3>de mensualidad gratis</h3>
-        <p>Por cada negocio que nos recomiendes y contrate. Y el negocio que llega recibe de regalo el <b style="color:var(--white)">QR imprimible</b> para su mostrador.</p>
+        <h3>de mantenimiento mensual gratis</h3>
+        <p>Por cada negocio que nos recomiendes y contrate. Y el negocio que llega recibe de regalo el <b>QR imprimible</b> para su mostrador.</p>
         <span class="sp"></span>
         <a class="btn btn-ghost" href="/afiliados">Crea tu cuenta y tu código</a>
       </div>
-      <div class="sg rv" data-e="💸" style="border-color:rgba(16,185,129,.55)">
+      <div class="sg rv">
         <span class="who">¿No eres cliente? Sé promotor</span>
         <h3>Gana comisión por cada negocio que traigas</h3>
-        <p>Un solo pago por cada negocio que contrate KubIA Tienda.</p>
-        <ul class="comm">
-          <li><span>Plan Arranque</span><b>10 $</b></li>
-          <li><span>Plan Crece</span><b>20 $</b></li>
-          <li><span>Plan Total</span><b>30 $</b></li>
-        </ul>
+        <p>Un solo pago por cada negocio que contrate un plan pagado. El monto te lo confirmamos al crear tu código.</p>
         <span class="sp"></span>
         <a class="btn btn-em" href="/afiliados">Quiero ser promotor</a>
       </div>
-      <div class="sg rv" data-e="⭐">
+      <div class="sg rv">
         <span class="who">Premio extra</span>
         <div class="big">3 clientes</div>
         <h3>= sesión de estrategia de 30 min con Daniela</h3>
-        <p>Cuando 3 negocios que recomendaste contraten el plan Crece o uno superior. Para clientes y promotores.</p>
+        <p>Cuando 3 negocios que recomendaste contraten un plan que aplique según las condiciones. Para clientes y promotores.</p>
         <span class="sp"></span>
       </div>
     </div>
-    <p class="terms rv">Aplican <a href="/terminos#comparte" style="color:var(--em2);text-decoration:underline">condiciones</a>.</p>
+    <p class="terms rv">Aplican <a href="/terminos#comparte">condiciones</a>.</p>
   </div>
 </section>
 
@@ -1204,23 +1018,23 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
     <div class="meta">
       <span class="logo" style="margin-bottom:18px"><img src="/assets/logo-kubia.webp" alt="KubIA Soluciones" width="640" height="231" loading="lazy" style="height:44px;width:auto;display:block"></span>
       <span>Desarrollado por Daniela Silva</span>
-      <span>📍 Amazonas</span>
+      <span>Amazonas</span>
     </div>
     <div class="meta" style="text-align:right">
-      <a class="wa-link" href="#" data-msg="Hola Daniela, vi el sitio de KubIA.">💬 WhatsApp 0422-1754245</a>
-      <a href="/kubia/">▶ Probar gratis</a>
-      <a href="#casos">⭐ Míralo funcionando</a>
-      <a href="#capacitacion">🎓 Capacitación</a>
-      <a href="#alianzas">🤝 Alianzas</a>
-      <a href="#equipo">👥 Equipo</a>
-      <a href="/nosotros">📖 Mi historia</a>
-      <a href="#comparte">💸 Comparte y gana</a>
-      <a href="https://cumbre.kubiav.com/" target="_blank" rel="noopener">🏛️ Cumbre Amazonas 2026</a>
+      <a class="wa-link" href="#" data-msg="Hola Daniela, vi el sitio de KubIA.">WhatsApp 0422-1754245</a>
+      <a href="/kubia/">Ver una tienda de ejemplo</a>
+      <a href="#casos">Míralo funcionando</a>
+      <a href="#capacitacion">Capacitación</a>
+      <a href="#alianzas">Alianzas</a>
+      <a href="#equipo">Equipo</a>
+      <a href="/nosotros">Mi historia</a>
+      <a href="#comparte">Comparte y gana</a>
+      <a href="https://cumbre.kubiav.com/" target="_blank" rel="noopener">Cumbre Amazonas 2026</a>
       <a href="/sirve-para-mi">¿KubIA sirve para mi negocio?</a>
       <a href="/afiliados">Gana recomendando KubIA</a>
       <a href="/terminos">Términos de servicio</a>
       <a href="/privacidad">Política de privacidad</a>
-      <a href="mailto:kubiasoluciones@gmail.com">✉️ kubiasoluciones@gmail.com</a>
+      <a href="mailto:kubiasoluciones@gmail.com">kubiasoluciones@gmail.com</a>
     </div>
     <p class="copy">© <span id="yr">2026</span> KubIA Soluciones. Todos los derechos reservados. Marca, diseños, textos, videos y sistemas son propiedad de KubIA; prohibida su reproducción total o parcial sin autorización. Hecho en Amazonas, para el mundo.</p>
   </div>
@@ -1239,7 +1053,7 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
     var q=(new URLSearchParams(location.search).get('ref')||'').trim().toUpperCase();
     if(!REF&&/^[A-Z0-9-]{2,20}$/.test(q)){REF=q;localStorage.setItem('kubia_ref',JSON.stringify({c:q,t:Date.now()}))}
   }catch(e){var q2=(new URLSearchParams(location.search).get('ref')||'').trim().toUpperCase();if(/^[A-Z0-9-]{2,20}$/.test(q2))REF=q2}
-  if(REF){var rc=document.getElementById('refchip');rc.textContent='🤝 Te recomendó: '+REF;rc.classList.add('on')}
+  if(REF){var rc=document.getElementById('refchip');rc.textContent='Te recomendó: '+REF;rc.classList.add('on')}
   function wa(msg){if(REF)msg+='\n\nMe recomendó: '+REF;return 'https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
   document.querySelectorAll('.wa-link').forEach(function(a){
     a.href=wa(a.dataset.msg||'Hola Daniela');a.target='_blank';a.rel='noopener';
@@ -1263,11 +1077,7 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
   // Reel: se reproduce solo cuando está a la vista
   var reel=document.getElementById('reel'),snd=document.getElementById('reelSnd');
   new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var p=reel.play();if(p&&p.catch)p.catch(function(){})}else reel.pause()})},{threshold:.4}).observe(reel);
-  snd.addEventListener('click',function(){reel.muted=!reel.muted;snd.textContent=reel.muted?'🔇 Activar sonido':'🔊 Sonido activado';if(!reel.muted){reel.currentTime=0;reel.play()}});
-
-  // Indicador sin internet / sincronizado
-  var net=document.getElementById('net'),on=false;
-  setInterval(function(){on=!on;net.classList.toggle('ok',on);net.lastChild.textContent=on?'Conectado · sincronizado ✓':'Sin señal · guardando'},3000);
+  snd.addEventListener('click',function(){reel.muted=!reel.muted;snd.textContent=reel.muted?'Activar sonido':'Sonido activado';if(!reel.muted){reel.currentTime=0;reel.play()}});
 
   // Calculadora
   function money(n){return Math.round(n).toLocaleString('es-VE')+' $'}
@@ -1279,42 +1089,34 @@ footer .copy{width:100%;font-size:12px;color:var(--muted2)}
       cmes=document.getElementById('cmes'),cano=document.getElementById('cano'),csend=document.getElementById('csend');
   [c1,c2,c3,c4].forEach(function(x){x.addEventListener('input',calc)});calc();
 
-  // Precios: se revelan al tocar
-  document.querySelectorAll('.reveal').forEach(function(b){b.addEventListener('click',function(){b.parentNode.classList.add('open')})});
-
-  // Diagnóstico
-  var qs=[].slice.call(document.querySelectorAll('.q')),i=0,ans={},bar=document.getElementById('qbar'),
-      back=document.getElementById('qback'),step=document.getElementById('qstep'),name=document.getElementById('qname');
-  var reco={
-    'Bodegón o abasto':'KubIA Tienda + Gestión','Distribuidora':'KubIA Distribución','Carnicería o charcutería':'KubIA Tienda + Gestión',
-    'Restaurante o comida':'KubIA Tienda','Ropa o accesorios':'KubIA Tienda','Repuestos o ferretería':'KubIA Tienda + Gestión',
-    'Salud, belleza o servicios':'KubIA Agenda','Otro':'KubIA a la Medida'};
-  function pick(){
-    var r=reco[ans.rubro]||'KubIA Tienda';
-    if(ans.dolor==='Citas y reservas')r='KubIA Agenda';
-    if(ans.dolor==='Tengo una idea y no sé cómo hacerla')r='KubIA a la Medida';
-    if(ans.dolor==='Responder precios todo el día'&&r.indexOf('Asistente')<0&&r!=='KubIA a la Medida')r+=' (y, si quieres, KubIA Asistente)';
-    var plan=ans.equipo==='Solo yo'?'plan Arranque o Crece':ans.equipo==='De 2 a 5'?'plan Crece':'plan Total';
-    if(r.indexOf('KubIA Tienda')!==0)plan='precio según el diagnóstico';
-    return {r:r,plan:plan};
+  // Selector: 3 preguntas y un escalón recomendado
+  var qs=[].slice.call(document.querySelectorAll('.q')),i=0,ans={},txt={},bar=document.getElementById('qbar'),
+      back=document.getElementById('qback'),step=document.getElementById('qstep'),send=document.getElementById('qsend');
+  var SOL={gratis:'KubIA Tienda Gratis',gestion:'KubIA Tienda + Gestión',admin:'KubIA Administrativo',medida:'KubIA Software a medida'};
+  var WHY={
+    precios:['gratis','Tu catálogo muestra los precios solo y el pedido te llega completo a tu WhatsApp.'],
+    pedidos:['gestion','Vas a ver cada pedido en tu pantalla, con su estado y todo tu historial.'],
+    cuentas:['admin','Primero necesitas saber cuánto tienes, cuánto te costó y cuánto ganaste.'],
+    deudas:['admin','Para cobrar a tiempo necesitas ver quién te debe, junto a tu inventario y tus ganancias.'],
+    procesos:['medida','Las citas, reservas y procesos propios piden una herramienta hecha para tu trabajo.']};
+  function result(){
+    var r=WHY[ans.dolor],k=r[0],why=r[1];
+    if(k==='gratis'&&ans.ventas==='calle'){k='gestion';why='Con vendedores en la calle necesitas ver todos los pedidos en una sola pantalla, con su estado.'}
+    document.getElementById('qsol').textContent=SOL[k];
+    document.getElementById('qwhy').textContent=why;
+    if(k==='gratis'){send.textContent='Crear mi tienda gratis';send.href='https://app.kubiav.com/?rubro='+ans.rubro+'&origen=landing-selector'}
+    else{send.textContent='Hablar con KubIA';send.href=wa('Hola Daniela, respondí las 3 preguntas en kubiav.com. Quiero hablar sobre '+SOL[k]+'. Mi rubro es '+txt.rubro+'.\nVendo: '+txt.ventas+'.\nLo que más me duele: '+txt.dolor+'.')}
   }
-  function msg(){var p=pick(),n=name.value.trim();
-    return 'Hola Daniela, hice el diagnóstico en el sitio de KubIA.'+(n?'\nSoy: '+n:'')+
-      '\n• Negocio: '+ans.rubro+'\n• Vendo: '+ans.ventas+'\n• Lo que más me cuesta: '+ans.dolor+'\n• Equipo: '+ans.equipo+
-      '\n• Recomendación: '+p.r+' · '+p.plan+'\n¿Agendamos los 20 minutos?'}
   function show(n){
     qs[i].classList.remove('on');i=n;qs[i].classList.add('on');
-    bar.style.width=(i/4*100)+'%';back.hidden=i===0;step.textContent=i<4?(i+1)+' de 4':'¡Listo!';
-    if(i===4){var p=pick();
-      document.getElementById('qreco').innerHTML='Te recomendamos <b style="color:var(--em2)">'+p.r+'</b> (<b style="color:var(--em2)">'+p.plan+'</b>). Lo confirmamos juntos en el diagnóstico.';
-      upd()}
+    bar.style.width=(i/3*100)+'%';back.hidden=i===0;step.textContent=i<3?(i+1)+' de 3':'Listo';
+    if(i===3)result();
+    qs[i].querySelector('h3').focus({preventScroll:true});
   }
-  function upd(){document.getElementById('qres').textContent=msg();document.getElementById('qsend').href=wa(msg())}
-  name.addEventListener('input',upd);
   qs.forEach(function(q,k){q.querySelectorAll('.opt').forEach(function(o){o.addEventListener('click',function(){
-    q.querySelectorAll('.opt').forEach(function(x){x.classList.remove('sel')});o.classList.add('sel');
-    ans[q.dataset.key]=o.lastChild.textContent.trim();
-    setTimeout(function(){show(k+1)},260);
+    q.querySelectorAll('.opt').forEach(function(x){x.classList.remove('sel');x.setAttribute('aria-pressed','false')});o.classList.add('sel');o.setAttribute('aria-pressed','true');
+    ans[q.dataset.key]=o.dataset.v;txt[q.dataset.key]=o.textContent.trim();
+    setTimeout(function(){if(i===k)show(k+1)},220);
   })})});
   back.addEventListener('click',function(){if(i>0)show(i-1)});
 })();
