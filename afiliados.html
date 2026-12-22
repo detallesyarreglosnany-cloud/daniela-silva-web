@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gana recomendando KubIA · Programa de afiliados</title><meta name="description" content="Recomienda KubIA a negocios que conoces y gana 10, 20 o 30 $ por cada implementación. Crea tu cuenta y recibe tu enlace al instante.">
+<title>Gana recomendando KubIA · Programa de afiliados</title><meta name="description" content="Recomienda KubIA a negocios que conoces y gana por cada uno que contrate. Escríbenos por WhatsApp para participar.">
 <link rel="canonical" href="https://kubiav.com/afiliados">
 <meta name="theme-color" content="#0B1210">
-<meta property="og:title" content="Gana recomendando KubIA · Programa de afiliados"><meta property="og:description" content="Recomienda KubIA a negocios que conoces y gana 10, 20 o 30 $ por cada implementación. Crea tu cuenta y recibe tu enlace al instante.">
+<meta property="og:title" content="Gana recomendando KubIA · Programa de afiliados"><meta property="og:description" content="Recomienda KubIA a negocios que conoces y gana por cada uno que contrate. Escríbenos por WhatsApp para participar.">
 <meta property="og:image" content="https://kubiav.com/assets/og-kubia.png"><meta property="og:url" content="https://kubiav.com/afiliados">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="apple-touch-icon" href="/assets/icon-180.png">
 <script defer src="/_vercel/insights/script.js"></script>
@@ -73,78 +73,23 @@ table{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}th,td{t
   <h1>Recomienda KubIA <span>y gana dinero.</span></h1>
   <p class="lead">Tu amigo, tu vecino, tu hermano o tu ex 👀 tiene un negocio al que le va bien. Clientes no le faltan… pero todo lo lleva en un cuaderno, una calculadora y un WhatsApp que solo vende en horario de oficina. Preséntale KubIA y gana por cada negocio que contrate. No necesitas saber nada de programación.</p>
   <div class="earn">
-    <p style="grid-column:1/-1">El monto por cada negocio que contrate te lo confirmamos al registrarte.</p>
+    <p style="grid-column:1/-1">El monto por cada negocio que contrate te lo confirmamos por WhatsApp.</p>
   </div>
-  <div style="max-width:380px;margin:26px auto 0;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#000"><video controls playsinline preload="none" poster="/assets/afiliados-poster.jpg" src="/kubia/videos/KubIA-Afiliados-movil.mp4" style="width:100%;display:block;aspect-ratio:9/16"></video></div>
-  <p style="text-align:center;margin-top:10px;font-size:13px;color:var(--muted)">▶ Mira en 1 minuto cómo funciona · <a href="/kubia/videos/KubIA-Afiliados-HD.mp4" style="color:var(--em2)">Descargar el video para compartir</a></p>
   <div class="steps">
-    <div>Crea tu cuenta aquí abajo. Recibes tu código al instante.</div>
-    <div><span>Comparte tu enlace o las tarjetas de <a href="/sirve-para-mi" style="color:var(--em2)">¿Sirve para mí?</a></span></div>
-    <div>Si el negocio contrata, lo ves en tu panel.</div>
-    <div>A los 30 días de su pago, cargas tus datos y cobras.</div>
+    <div>Escríbenos por WhatsApp y dinos que quieres recomendar KubIA.</div>
+    <div><span>Comparte las tarjetas de <a href="/sirve-para-mi" style="color:var(--em2)">¿Sirve para mí?</a></span></div>
+    <div>Pídele al negocio que nos diga tu nombre cuando nos escriba.</div>
+    <div>Si contrata, cobras 30 días después de su pago.</div>
   </div>
 </div></section>
 
 <section><div class="wrap" style="max-width:720px">
-  <div class="card" id="auth">
-    <div class="tabs"><button id="tReg" class="on" type="button">Crear cuenta</button><button id="tLog" type="button">Ya tengo cuenta</button></div>
-    <form id="fReg">
-      <label class="f">Tu nombre<input id="rNom" required maxlength="80" autocomplete="name"></label>
-      <label class="f">Tu WhatsApp<input id="rWa" required maxlength="20" inputmode="tel" placeholder="0414 000 0000" autocomplete="tel"></label>
-      <label class="f">Tu correo<input id="rMail" type="email" required autocomplete="email"></label>
-      <label class="f">Crea una contraseña (mínimo 8)<input id="rPass" type="password" required minlength="8" autocomplete="new-password"></label>
-      <button class="btn btn-em" style="width:100%" type="submit">Crear mi cuenta y ver mi código</button>
-    </form>
-    <form id="fLog" class="hide">
-      <label class="f">Correo<input id="lMail" type="email" required autocomplete="email"></label>
-      <label class="f">Contraseña<input id="lPass" type="password" required autocomplete="current-password"></label>
-      <button class="btn btn-em" style="width:100%" type="submit">Entrar a mi panel</button>
-      <p style="margin-top:12px;font-size:13px"><a href="#" id="olvide" style="color:var(--em2)">Olvidé mi contraseña</a></p>
-    </form>
-    <p class="msg" id="aMsg"></p>
-    <p style="font-size:12px;color:var(--muted);margin-top:6px">Al registrarte aceptas las <a href="/terminos#comparte" style="color:var(--em2)">condiciones del programa</a>.</p>
-  </div>
-
-  <div id="panel" class="hide">
-    <div class="card">
-      <span class="eyebrow">Tu panel</span>
-      <h2 style="font-size:28px;margin-top:6px">Hola, <span id="pNom"></span> 👋</h2>
-      <p style="color:var(--muted);font-size:14px">Tu código de afiliado:</p>
-      <div class="code"><b id="pCod"></b><span class="pill" id="pTipo"></span></div>
-      <p style="color:var(--muted);font-size:14px;margin-top:14px">Tu enlace para compartir:</p>
-      <div class="link" id="pLink"></div>
-      <div class="row" style="margin-top:12px">
-        <a class="btn btn-em" id="pShare" target="_blank" rel="noopener">📤 Compartir por WhatsApp</a>
-        <button class="btn btn-ghost" id="pCopy" type="button">Copiar mensaje</button>
-        <a class="btn btn-ghost" href="/sirve-para-mi">Tarjetas por tipo de negocio</a>
-      </div>
-      <div class="kpis">
-        <div><b id="kVis">0</b>visitas con tu código</div>
-        <div><b id="kCon">0</b>contactos por WhatsApp</div>
-        <div><b id="kCom">0</b>negocios que compraron</div>
-        <div><b id="kGan">0 $</b>ganado (<span id="kPend">0 $</span> por cobrar)</div>
-      </div>
-    </div>
-
-    <div class="card" style="margin-top:14px">
-      <h3>Tus negocios recomendados</h3>
-      <p style="color:var(--muted);font-size:13px">Aquí aparecen cuando el negocio nos contacta con tu código. La comisión queda lista 30 días después de que pague su implementación.</p>
-      <div style="overflow-x:auto"><table><thead><tr><th>Negocio</th><th>Plan</th><th>Estado</th><th>Premio</th></tr></thead><tbody id="pRefs"><tr><td colspan="4" style="color:var(--muted)">Todavía no tienes negocios registrados.</td></tr></tbody></table></div>
-    </div>
-
-    <div class="card" style="margin-top:14px">
-      <h3>Tus datos para cobrar</h3>
-      <form id="fCobro" style="margin-top:12px">
-        <label class="f">Método<select id="cMet"><option value="">Elige…</option><option>Pago móvil</option><option>Transferencia</option><option>Zelle</option><option>Binance</option><option>Efectivo</option><option>Meses gratis (soy cliente)</option></select></label>
-        <label class="f">Datos (banco, cédula, teléfono o correo)<textarea id="cDat" rows="3" maxlength="300"></textarea></label>
-        <button class="btn btn-em" type="submit">Guardar datos de cobro</button>
-        <p class="msg" id="cMsg"></p>
-      </form>
-    </div>
-    <p style="margin-top:16px;display:flex;gap:16px;flex-wrap:wrap;font-size:14px">
-      <a class="wa-link" href="#" data-msg="Hola Daniela, soy afiliado de KubIA y tengo una pregunta." style="color:var(--em2)">💬 Soporte por WhatsApp 0422-1754245</a>
-      <a href="#" id="salir" style="color:var(--muted)">Cerrar sesión</a>
-    </p>
+  <div class="card" id="aviso">
+    <span class="eyebrow">Registro por WhatsApp</span>
+    <h2 style="font-size:28px;margin-top:6px">Estamos mejorando el panel de afiliados</h2>
+    <p style="color:#C4D2CC;margin-top:10px">Mientras tanto te anotamos por WhatsApp. Escríbenos y te explicamos cómo participar y cuánto ganas por cada negocio que contrate.</p>
+    <a class="btn btn-em wa-link" style="width:100%;margin-top:18px" href="https://wa.me/584221754245" target="_blank" rel="noopener" data-msg="Hola Daniela, quiero recomendar KubIA y participar en el programa de afiliados.">Quiero participar</a>
+    <p style="font-size:12px;color:var(--muted);margin-top:12px">Aplican las <a href="/terminos#comparte" style="color:var(--em2)">condiciones del programa</a>.</p>
   </div>
 </div></section>
 </main>
@@ -156,58 +101,4 @@ var q=(new URLSearchParams(location.search).get('ref')||'').trim().toUpperCase()
 if(!REF&&/^[A-Z0-9-]{2,20}$/.test(q)){REF=q;localStorage.setItem('kubia_ref',JSON.stringify({c:q,t:Date.now()}))}}catch(e){}
 document.querySelectorAll('.wa-link').forEach(function(a){var m=a.dataset.msg||'Hola Daniela';if(REF)m+='\n\nMe recomendó: '+REF;
 a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);a.target='_blank';a.rel='noopener'})})();</script>
-<script src="/assets/vendor/supabase-2.45.4.js"></script>
-<script>
-(function(){
-  var C=window.KUBIA_SB||{};if(!C.url||C.url.indexOf('__')===0){document.getElementById('aMsg').textContent='Panel en configuración.';return}
-  var sb=supabase.createClient(C.url,C.key);
-  var $=function(id){return document.getElementById(id)};
-  function msg(t){$('aMsg').textContent=t||''}
-  function money(n){return (Math.round(Number(n||0)*100)/100).toLocaleString('es-VE',{minimumFractionDigits:0,maximumFractionDigits:2})+' $'}
-  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  $('tReg').onclick=function(){$('tReg').classList.add('on');$('tLog').classList.remove('on');$('fReg').classList.remove('hide');$('fLog').classList.add('hide');msg()};
-  $('tLog').onclick=function(){$('tLog').classList.add('on');$('tReg').classList.remove('on');$('fLog').classList.remove('hide');$('fReg').classList.add('hide');msg()};
-  $('fReg').onsubmit=async function(e){e.preventDefault();msg('Creando tu cuenta…');
-    var r=await sb.auth.signUp({email:$('rMail').value.trim(),password:$('rPass').value,options:{data:{nombre:$('rNom').value.trim(),whatsapp:$('rWa').value.trim()},emailRedirectTo:location.origin+'/afiliados'}});
-    if(r.error){msg(r.error.message.indexOf('registered')>=0?'Ese correo ya tiene cuenta. Entra con "Ya tengo cuenta".':'No se pudo crear la cuenta: '+r.error.message);return}
-    if(!r.data.session){msg('¡Listo! Revisa tu correo y confirma tu cuenta para entrar.');return}
-    cargar()};
-  $('fLog').onsubmit=async function(e){e.preventDefault();msg('Entrando…');
-    var r=await sb.auth.signInWithPassword({email:$('lMail').value.trim(),password:$('lPass').value});
-    if(r.error){msg('Correo o contraseña incorrectos.');return}cargar()};
-  $('olvide').onclick=async function(e){e.preventDefault();var m=$('lMail').value.trim();if(!m){msg('Escribe tu correo arriba y vuelve a tocar "Olvidé mi contraseña".');return}
-    await sb.auth.resetPasswordForEmail(m,{redirectTo:location.origin+'/afiliados'});msg('Te enviamos un correo para crear una contraseña nueva.')};
-  $('salir').onclick=async function(e){e.preventDefault();await sb.auth.signOut();location.reload()};
-  $('fCobro').onsubmit=async function(e){e.preventDefault();
-    var r=await sb.rpc('guardar_datos_cobro',{p_metodo:$('cMet').value,p_datos:$('cDat').value});
-    $('cMsg').textContent=r.error?'No se pudo guardar.':'✅ Datos guardados.'};
-
-  async function cargar(){
-    var u=(await sb.auth.getUser()).data.user;if(!u)return;
-    var p=(await sb.from('afiliados').select('*').eq('id',u.id).maybeSingle()).data;
-    if(!p){var md=u.user_metadata||{};var r=await sb.rpc('registrar_afiliado',{p_nombre:md.nombre||u.email.split('@')[0],p_whatsapp:md.whatsapp||'Sin dato'});
-      if(r.error){msg('No pudimos crear tu perfil. Escríbenos por WhatsApp.');return}p=r.data}
-    $('auth').classList.add('hide');$('panel').classList.remove('hide');
-    $('pNom').textContent=p.nombre.split(' ')[0];$('pCod').textContent=p.codigo;$('pTipo').textContent=p.tipo==='cliente'?'Cliente KubIA · ganas meses gratis':'Promotor';
-    var link='https://kubiav.com/?ref='+p.codigo;$('pLink').textContent=link;
-    var texto='¿Conoces un negocio que creció, pero sigue trabajando con cuaderno, Excel o puro WhatsApp? 📒\n\nKubIA lo convierte en un negocio digital y ordenado, desde el teléfono y aunque se vaya el internet.\n\n✅ Sus clientes ven, piden, reservan y pagan solos, a cualquier hora.\n✅ Cada pedido o cita llega completo y ordenado.\n✅ Control de ventas, inventario, ingresos, cobros y entregas.\n✅ Todo se sincroniza en segundos en todos sus equipos.\n✅ Precios en las monedas que use, a la tasa del día.\n\nSirve para comercios, consultorios, educadores, encomiendas, empresas e instituciones.\n\n👉 Mira la demo y escribe aquí: '+link;
-    $('pShare').href='https://wa.me/?text='+encodeURIComponent(texto);
-    $('pCopy').onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(texto).then(function(){$('pCopy').textContent='✅ Copiado'})};
-    if(p.metodo_cobro)$('cMet').value=p.metodo_cobro;if(p.datos_cobro)$('cDat').value=p.datos_cobro;
-    var v=await sb.from('visitas').select('id',{count:'exact',head:true}).eq('ref_code',p.codigo);$('kVis').textContent=v.count||0;
-    var c=await sb.from('contactos').select('id',{count:'exact',head:true}).eq('ref_code',p.codigo);$('kCon').textContent=c.count||0;
-    var refs=(await sb.from('mis_referidos').select('*').eq('afiliado_id',u.id).order('created_at',{ascending:false})).data||[];
-    var compr=refs.filter(function(r){return r.estado==='compro'||r.estado==='pagada'});
-    $('kCom').textContent=compr.length;
-    $('kGan').textContent=p.tipo==='cliente'?compr.reduce(function(s,r){return s+r.meses_gratis},0)+' meses':money(compr.reduce(function(s,r){return s+Number(r.comision)},0));
-    $('kPend').textContent=money(refs.filter(function(r){return r.estado==='compro'}).reduce(function(s,r){return s+Number(r.comision)},0));
-    if(refs.length)$('pRefs').innerHTML=refs.map(function(r){var prem=r.meses_gratis?r.meses_gratis+' meses gratis':(Number(r.comision)?money(r.comision):'Sin dato');
-      var st=r.estado_texto+(r.cobrable_desde&&r.estado==='compro'?' (desde '+new Date(r.cobrable_desde+'T12:00').toLocaleDateString('es-VE')+')':'');
-      return '<tr><td>'+esc(r.negocio)+'</td><td>'+esc(r.plan||'Sin dato')+'</td><td><span class="pill">'+esc(st)+'</span></td><td>'+prem+'</td></tr>'}).join('');
-  }
-  sb.auth.onAuthStateChange(function(ev){if(ev==='PASSWORD_RECOVERY'){setTimeout(async function(){var np=prompt('Escribe tu nueva contraseña (mínimo 8 caracteres)');if(np&&np.length>=8){var r=await sb.auth.updateUser({password:np});alert(r.error?'No se pudo cambiar.':'✅ Contraseña actualizada.')}},300)}if(ev==='SIGNED_IN'||ev==='PASSWORD_RECOVERY')cargar()});
-  cargar();
-})();
-</script>
-
 </body></html>
