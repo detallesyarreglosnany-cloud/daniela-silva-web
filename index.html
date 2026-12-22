@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<script>(function(){var M={soluciones:'/soluciones#soluciones',demo:'/soluciones#demo',calculadora:'/soluciones#calculadora',amazonas:'/soluciones#amazonas',problema:'/soluciones#problema',comerciantes:'/soluciones',preguntas:'/preguntas',comparte:'/preguntas#comparte',equipo:'/equipo',alianzas:'/equipo#alianzas'};var h=location.hash.slice(1);if(Object.prototype.hasOwnProperty.call(M,h)){var p=M[h].split('#');location.replace(p[0]+location.search+(p[1]?'#'+p[1]:''))}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>KubIA Soluciones · Herramientas y sistemas que crecen contigo</title>
 <meta name="description" content="Empiezas con lo que necesitas hoy. Cuando tu negocio crece, sumas gestión, inventario y administración sin empezar de cero. Hecho en Amazonas.">
@@ -346,6 +347,25 @@ footer .copy{width:100%;font-size:13px}
 .fab.show{transform:scale(1);visibility:visible}
 .fab svg{width:26px;height:26px}
 
+/* ==== 9. EJEMPLOS, PARA QUIEN ES Y PAGINAS INTERNAS ==== */
+.ejemplos{display:grid;gap:16px;margin-top:40px}
+.ejem{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;padding:16px;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line)}
+.ejem .marco{padding:5px 5px 0;border-radius:22px 22px 0 0;background:var(--bg-elev-2);border:1px solid var(--line-strong);border-bottom:0;align-self:end;margin-bottom:-16px}
+.ejem .marco img{width:100%;aspect-ratio:390/420;object-fit:cover;object-position:top;border-radius:17px 17px 0 0;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.ejem p{font-size:15px;color:var(--fg-muted);margin:8px 0 14px}
+.ejem .btn{font-size:14px;padding:8px 10px}
+@media(min-width:900px){.ejemplos{grid-template-columns:repeat(3,1fr)}
+.ejem{display:flex;flex-direction:column;text-align:center;padding:28px 24px}
+.ejem .marco{width:220px;align-self:center;margin:0 0 8px}
+.ejem>div:last-child{display:flex;flex-direction:column;align-items:center;flex:1}
+.ejem p{flex:1}}
+.ejem-nota{margin-top:24px;text-align:center;color:var(--fg-muted);font-size:15px}
+.quienes{display:grid;gap:16px;margin-top:32px}
+@media(min-width:700px){.quienes{grid-template-columns:1fr 1fr}}
+.quienes .link{margin-top:12px}
+.pagina>section:first-child{padding-top:calc(116px + env(safe-area-inset-top,0px))}
+.pagina h1{font-size:clamp(34px,5vw,56px);margin:14px 0 18px}
+
 /* ==== 8. MOVIMIENTO ==== */
 .rv{opacity:0;transform:translateY(12px);transition:opacity .25s var(--ease),transform .25s var(--ease)}
 .rv.in{opacity:1;transform:none}
@@ -399,9 +419,9 @@ footer .copy{width:100%;font-size:13px}
   <div class="wrap">
     <a href="#inicio" class="logo" style="flex:none" aria-label="KubIA Soluciones, inicio"><img src="/assets/logo-kubia.webp" alt="KubIA Soluciones" width="640" height="231" style="height:40px;width:auto;max-width:none;flex:none;display:block;object-fit:contain"></a>
     <nav aria-label="Secciones">
-      <a href="#soluciones">Soluciones</a>
+      <a href="/soluciones">Soluciones</a>
       <a href="#casos">Ejemplos</a>
-      <a href="https://app.kubiav.com/aprende">Aprende</a>
+      <a href="https://app.kubiav.com/aprende?origen=landing-menu-aprende">Aprende</a>
       <a href="/nosotros">Nosotros</a>
     </nav>
     <a class="btn btn-em nav-cta" href="https://app.kubiav.com/?origen=landing-menu">Crear mi tienda gratis</a>
@@ -419,7 +439,7 @@ footer .copy{width:100%;font-size:13px}
       <p class="lead">Empiezas con lo que necesitas hoy. Cuando tu negocio crece, sumas gestión, inventario y administración sin empezar de cero.</p>
       <div class="cta-row">
         <a class="btn btn-em" href="#diagnostico">¿Qué necesita tu negocio?</a>
-        <a class="link" href="#soluciones">Ver soluciones</a>
+        <a class="link" href="/soluciones">Ver soluciones</a>
       </div>
       <span class="refchip" id="refchip"></span>
     </div>
@@ -493,294 +513,7 @@ footer .copy{width:100%;font-size:13px}
   </div>
 </section>
 
-<!-- 2 · EL PROBLEMA -->
-<section class="deja" id="comerciantes">
-  <div class="wrap">
-    <div class="deja-box rv">
-      <span class="eyebrow">Para comerciantes y emprendedores</span>
-      <h2>Deja el cuaderno. <span class="em">Tu negocio cabe en tu bolsillo.</span></h2>
-      <p class="lead">Ventas, pedidos, inventario y finanzas en un solo lugar. <b>Desde tu teléfono, vendiendo 24/7.</b></p>
-      <div class="cta-row">
-        <a class="btn btn-em wa-link" href="#" data-msg="Hola Daniela, vi el sitio de KubIA y quiero ordenar mi negocio. ¿Hablamos?"><svg><use href="#i-wa"/></svg>Hablemos por WhatsApp</a>
-        <a class="btn btn-ghost" href="/kubia/"><svg><use href="#i-play"/></svg>Ver una tienda de ejemplo</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- HECHO PARA AMAZONAS -->
-<section id="amazonas">
-  <div class="wrap">
-    <div class="rv">
-      <span class="eyebrow">Hecho para Amazonas</span>
-      <h2>Amazonas <span class="em">también avanza.</span></h2>
-      <p class="lead">Quedarse también es avanzar. Por eso creamos herramientas pensadas para aquí: para la poca señal y para el teléfono que ya tienes.</p>
-    </div>
-    <div class="cap-grid am-grid">
-      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg></span><h3>Abierta aunque se vaya la luz</h3><p>Aunque tu local quede a oscuras, tu tienda en línea sigue recibiendo pedidos.</p></div>
-      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-feather"/></svg></span><h3>Pesa poco</h3><p>Carga rápido con datos móviles, sin gastarte el saldo.</p></div>
-      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg></span><h3>Si usas WhatsApp, sabes usar KubIA</h3><p>Botones grandes, pasos cortos y nada de palabras raras.</p></div>
-      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span><h3>Se aprende viendo</h3><p>Videos cortos y recorridos guiados por voz.</p></div>
-      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></span><h3>Se comparte por enlace</h3><p>Tus clientes no instalan nada: abren el enlace y compran.</p></div>
-      <div class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><h3>Te acompañamos en persona</h3><p>Instalamos, capacitamos a tu equipo y seguimos contigo.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="problem" id="problema">
-  <div class="wrap">
-    <div class="pgrid">
-      <div class="rv">
-        <span class="eyebrow">El problema</span>
-        <h2>¿Te suena esto?</h2>
-        <p class="lead">Mensajes sin responder, pedidos en un cuaderno, cuentas que no cuadran. <b>KubIA lo resuelve.</b></p>
-        <p class="closing">No es falta de ganas. <span>Es que tu negocio creció y tus herramientas no.</span></p>
-      </div>
-      <div class="rv">
-        <div class="reel">
-          <video id="reel" src="/kubia/videos/KubIA-Reel-Mercadito-movil.mp4" muted loop playsinline preload="metadata" poster="/assets/reel-poster.jpg" aria-label="Reel: Mercadito Orinoco"></video>
-          <button class="snd" id="reelSnd" type="button">Activar sonido</button>
-        </div>
-      </div>
-    </div>
-    <div class="five" style="margin-top:48px">
-      <div class="fv rv"><span class="e"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg></span><s>Clientes esperando respuesta</s><p>Ven tus productos y precios solos, a cualquier hora.</p></div>
-      <div class="fv rv"><span class="e"><svg class="ic" aria-hidden="true"><use href="#i-note"/></svg></span><s>Pedidos perdidos en el chat</s><p>Cada pedido llega completo y ordenado.</p></div>
-      <div class="fv rv"><span class="e"><svg class="ic" aria-hidden="true"><use href="#i-box"/></svg></span><s>No saber qué te queda</s><p>El inventario se descuenta solo con cada venta.</p></div>
-      <div class="fv rv"><span class="e"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg></span><s>Cuentas que no cuadran</s><p>Sabes quién pagó y quién debe, en la moneda que uses.</p></div>
-      <div class="fv rv"><span class="e"><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg></span><s>Se fue la luz y se paró todo</s><p>Tu tienda en línea sigue abierta.</p></div>
-    </div>
-    <div class="sync rv">
-      <div><h3>Todo en un mismo lugar</h3><p>Con la gestión activada, los pedidos, despachos, estados y pagos que registras quedan en tu panel.</p></div>
-      <div class="flow" aria-hidden="true">
-        <div class="fl"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg>Pedidos</div>
-        <div class="fl"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg>Despachos</div>
-        <div class="fl"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Estados</div>
-        <div class="fl"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg>Pagos</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CALCULADORA -->
-<section class="calc" id="calculadora">
-  <div class="wrap">
-    <div class="rv">
-      <span class="eyebrow">Haz la cuenta</span>
-      <h2>¿Cuánto dinero <span class="em">se te escapa?</span></h2>
-      <p class="lead">Mueve las barras con los números de tu negocio.</p>
-    </div>
-    <div class="calcbox rv">
-      <div class="sliders">
-        <label>Mensajes al día preguntando precio o disponibilidad<b id="cv1">20</b><input type="range" id="c1" min="1" max="150" value="20"></label>
-        <label>¿Cuántos no alcanzas a responder a tiempo?<b id="cv2">30 %</b><input type="range" id="c2" min="0" max="100" step="5" value="30"></label>
-        <label>De cada 10 que preguntan, ¿cuántos terminan comprando?<b id="cv3">3</b><input type="range" id="c3" min="1" max="10" value="3"></label>
-        <label>Compra promedio de un cliente<b id="cv4">15 $</b><input type="range" id="c4" min="1" max="200" value="15"></label>
-      </div>
-      <div class="cres">
-        <small>Podrías estar dejando de vender</small>
-        <div class="big" id="cmes">0 $</div>
-        <small>al mes · <span id="cano">0 $</span> al año</small>
-        <p>Es un cálculo con tus propios números, no una promesa. Pero muestra lo que cuesta no responder a tiempo.</p>
-        <a class="btn btn-em" id="csend" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quiero dejar de perderlo</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 3 · EL MOMENTO QR -->
-<section class="qr" id="qr">
-  <div class="wrap" style="position:relative">
-    <span class="eyebrow">Así de simple</span>
-    <h2 id="qrTitle"><span>Escanean.</span> <span>Piden.</span> <span>Pagan.</span></h2>
-    <p class="lead" style="margin-inline:auto">Tu cliente escanea un QR en tu mostrador, tu vitrina o tu Instagram, ve todo lo que tienes con su precio, arma su pedido, paga con su banco y te manda el comprobante. A ti te llega listo, ordenado y con su forma de entrega.</p>
-    <div class="steps3">
-      <div class="s3 rv"><span class="n">PASO 1</span><div class="e"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Escanea</h3><p>Desde el mostrador, la vitrina o tu Instagram. Sin descargar nada.</p></div>
-      <div class="s3 rv"><span class="n">PASO 2</span><div class="e"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg></div><h3>Arma su pedido</h3><p>Ve fotos, precios y disponibilidad, y elige delivery o retiro.</p></div>
-      <div class="s3 rv"><span class="n">PASO 3</span><div class="e"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg></div><h3>Paga con su banco</h3><p>Te manda el comprobante y a ti te llega el pedido completo.</p></div>
-    </div>
-    <div class="fx"><span class="chip">Precios en <b>$</b> dólares</span><span class="chip"><b>€</b> euros</span><span class="chip"><b>Bs</b> bolívares</span><span class="chip"><b>COP</b> pesos</span><span class="chip">a la <b>tasa del día</b></span></div>
-  </div>
-</section>
-
-<!-- 4 · SOLUCIONES -->
-<section id="soluciones">
-  <div class="wrap">
-    <div class="rv">
-      <span class="eyebrow">Nuestras soluciones</span>
-      <h2>Una para cada etapa de tu negocio.</h2>
-      <p class="lead">Toca cada una para ver qué incluye.</p>
-    </div>
-    <div class="rubros rv"><span>¿Cuál es tu negocio?</span><a href="/sirve-para-mi" class="on">Ver los 24 tipos de negocio →</a><a href="/para/bodegones">Bodegones y abastos</a><a href="/para/distribuidoras">Distribuidoras</a><a href="/para/carnicerias">Carnicerías y charcuterías</a><a href="/para/restaurantes">Restaurantes y comida</a><a href="/para/tiendas-de-ropa">Tiendas de ropa y accesorios</a><a href="/para/repuestos">Repuestos y ferreterías</a><a href="/para/salud-y-belleza">Salud, belleza y servicios</a></div>
-    <span class="eyebrow grp-t rv">Vender y administrar</span>
-    <div class="cards cuatro">
-      <details class="card rv">
-        <summary>
-          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-store"/></svg></span><span class="estado">Gratis</span>
-          <h3>KubIA Tienda Gratis</h3>
-          <p class="f">Tu catálogo en línea y los pedidos directo a tu WhatsApp.</p>
-          <span class="more">Qué incluye</span>
-        </summary>
-        <div class="body"><ul><li>Fotos y precios de tus productos</li><li>Carga desde Excel o CSV</li><li>Tu logo, tus colores y tu portada</li><li>Cartel QR para tu mostrador</li><li>Sin comisión: tu cliente te paga directo a ti</li></ul><a class="btn btn-ghost btn-ver" href="/demo/coalmar/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver ejemplo</a><a class="wa" href="https://app.kubiav.com/?origen=landing-soluciones">Crear mi tienda gratis →</a></div>
-      </details>
-      <details class="card rv">
-        <summary>
-          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-note"/></svg></span><span class="estado">Por solicitud</span>
-          <h3>KubIA Tienda + Gestión</h3>
-          <p class="f">Tus pedidos en pantalla, con todo tu historial guardado.</p>
-          <span class="more">Qué incluye</span>
-        </summary>
-        <div class="body"><ul><li>Estados de cada pedido</li><li>Datos de tus compradores</li><li>Tus formas de pago a la vista</li><li>Inventario que se descuenta con cada pedido</li><li>Ventas y ganancia del día</li></ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero KubIA Tienda + Gestión para mi negocio.">Hablar con KubIA →</a></div>
-      </details>
-      <details class="card rv">
-        <summary>
-          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></span><span class="estado">Por solicitud</span>
-          <h3>KubIA Administrativo</h3>
-          <p class="f">¿Cuánto tienes, cuánto te costó y cuánto ganaste?</p>
-          <span class="more">Qué incluye</span>
-        </summary>
-        <div class="body"><ul><li>Precio de compra y de venta</li><li>Ganancia por producto</li><li>Compras, entradas, salidas y traslados</li><li>Cierre de caja diario</li><li>Cuentas por cobrar y por pagar</li></ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero solicitar KubIA Administrativo.">Hablar con KubIA →</a></div>
-      </details>
-      <details class="card rv">
-        <summary>
-          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg></span><span class="estado">En desarrollo</span>
-          <h3>KubIA Contable</h3>
-          <p class="f">Lo que le entregas a tu contador.</p>
-          <span class="more">Qué incluye</span>
-        </summary>
-        <div class="body"><ul><li>Libros de compras y ventas</li><li>Retenciones</li><li>Balance y estado de resultados</li><li>Hoy no emite facturas fiscales ni está conectado al SENIAT</li></ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero saber sobre KubIA Contable.">Preguntar →</a></div>
-      </details>
-    </div>
-    <span class="eyebrow grp-t rv">Empresas e instituciones</span>
-    <div class="cards dos">
-      <details class="card rv">
-        <summary>
-          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg></span><span class="estado">Por solicitud</span>
-          <h3>KubIA Software a medida</h3>
-          <p class="f">Herramientas hechas para el trabajo de tu empresa.</p>
-          <span class="more">Qué incluye</span>
-        </summary>
-        <div class="body"><ul><li>Hecho para tu proceso</li><li>Menos horas en tareas repetidas</li><li>Información ordenada en un solo lugar</li></ul><div class="ej"><h4>Ejemplos de lo que se construye</h4>
-          <ul><li>Agenda para reservas en línea</li><li>Asistente que responde consultas</li><li>Distribución con preventa, despachos y cobranzas</li><li>Sistemas corporativos para varias sedes</li></ul></div>
-        <div class="case"><b>Caso real:</b> <a href="https://cleaning.angelss.co" target="_blank" rel="noopener">Cleaning Angels</a>, una agencia de servicios de limpieza en Washington DC que gestionaba sus reservas por WhatsApp.</div><a class="btn btn-ghost btn-ver" href="/demo/obstetra/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver ejemplo de agenda</a><a class="btn btn-ghost btn-ver" href="/demo/coalmar/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver ejemplo de distribución</a><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero un software a la medida para mi empresa.">Contar mi caso →</a></div>
-      </details>
-      <details class="card rv">
-        <summary>
-          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><span class="estado">Por solicitud</span>
-          <h3>KubIA Institucional</h3>
-          <p class="f">Para cámaras, alcaldías, gremios y fundaciones.</p>
-          <span class="more">Qué incluye</span>
-        </summary>
-        <div class="body"><ul><li>Registro de participantes</li><li>Tiendas digitales para cada participante</li><li>Seguimiento del programa</li><li>Acompañamiento grupal</li></ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero hablar de KubIA Institucional para mi organización.">Hablar de mi organización →</a><a class="wa" href="/aliados">Para empresas e instituciones →</a></div>
-      </details>
-    </div>
-    <span class="eyebrow grp-t rv">Acompañamiento y formación</span>
-    <div class="cards">
-      <details class="card rv">
-        <summary>
-          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><span class="estado">Gratis</span>
-          <h3>KubIA Aprende</h3>
-          <p class="f">Clases cortas y gratis de muchos temas, desde tu celular.</p>
-          <span class="more">Qué incluye</span>
-        </summary>
-        <div class="body"><ul><li>Taller de inteligencia artificial</li><li>Sin tecnicismos</li><li>Voluntarios que enseñan lo que saben</li></ul><a class="wa" href="https://app.kubiav.com/aprende">Entrar a KubIA Aprende →</a></div>
-      </details>
-      <details class="card rv">
-        <summary>
-          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-grad"/></svg></span><span class="estado">Para capacitadores</span>
-          <h3>KubIA Capacitaciones</h3>
-          <p class="f">Vende tus cursos grabados y cobra directo a tus alumnos.</p>
-          <span class="more">Qué incluye</span>
-        </summary>
-        <div class="body"><ul><li>Cursos por módulos y lecciones</li><li>Avance de cada alumno a la vista</li><li>Capacitación para equipos y empresas</li></ul><a class="wa" href="https://app.kubiav.com/capacitaciones">Quiero vender mis cursos →</a></div>
-      </details>
-      <details class="card rv">
-        <summary>
-          <span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span><span class="estado">Por solicitud</span>
-          <h3>KubIA Contenido IA</h3>
-          <p class="f">Guiones, fotos, flyers y tarjetas para vender más.</p>
-          <span class="more">Qué incluye</span>
-        </summary>
-        <div class="body"><ul><li>Guion de video corto</li><li>Ideas de fotos</li><li>Flyer o post con tu QR</li><li>Tarjeta de presentación</li></ul><a class="wa wa-link" href="#" data-msg="Hola Daniela, quiero un paquete de contenido con IA para mi negocio.">Quiero mi paquete →</a></div>
-      </details>
-    </div>
-    <div class="soon rv">
-      <span class="eyebrow">En camino</span>
-      <div class="soon-chips"><span>Pagos verificados en línea y al momento</span><span>Herramientas contables</span><span>Herramientas tributarias</span></div>
-      <p>Estamos desarrollando estos módulos para que cada negocio los use completos o por partes.</p>
-    </div>
-  </div>
-</section>
-
-<!-- CASOS REALES -->
-<section id="casos" class="alt">
-  <div class="wrap">
-    <div class="rv center">
-      <h2>Míralo funcionando, <span class="em">no te lo imagines.</span></h2>
-      <p class="lead" style="margin-inline:auto">Tiendas, distribuidoras y consultorios que diseñamos. Ábrelos en tu teléfono y recórrelos como lo haría su cliente.</p>
-    </div>
-    <div class="casos">
-      <a class="caso rv" href="/demo/amazonas-market/" target="_blank" rel="noopener">
-        <div class="shot"><img src="/assets/casos/amazonas-market.webp" alt="Amazonas Market, distribuidora de insumos para bodegas con catálogo y pedidos en línea" loading="lazy" width="400" height="600"><div class="tags"><span>Distribución</span><span>Tienda</span></div></div>
-        <div class="in"><h3>Amazonas Market</h3><p>Distribuidora de insumos para bodegas: catálogo 24/7, pedidos con seguimiento del envío, pago con comprobante, crédito y cobranza conectados al control administrativo.</p><span class="btn btn-ghost btn-ver"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver</span></div>
-      </a>
-      <a class="caso rv" href="/demo/coalmar/" target="_blank" rel="noopener">
-        <div class="shot"><img src="/assets/casos/coalmar.webp" alt="Tienda y panel de gestión para una distribuidora de alimentos" loading="lazy" width="400" height="600"><div class="tags"><span>Distribución</span><span>Gestión</span></div></div>
-        <div class="in"><h3>Inversiones Coalmar</h3><p>Tienda 24/7 y panel del negocio: pedidos que llegan en segundos, créditos, pagos, inventario y comisiones. Con recorrido guiado por voz.</p><span class="btn btn-ghost btn-ver"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver</span></div>
-      </a>
-      <a class="caso rv" href="/demo/obstetra/" target="_blank" rel="noopener">
-        <div class="shot"><img src="/assets/casos/obstetra.webp" alt="Sitio de una ginecóloga obstetra con citas en línea" loading="lazy" width="400" height="600"><div class="tags"><span>Agenda</span><span>Salud</span></div></div>
-        <div class="in"><h3>Consultorio de Ginecología y Obstetricia</h3><p>Sus pacientes reservan solas, reciben recordatorios y tienen su portal. La doctora ve su agenda desde el teléfono.</p><span class="btn btn-ghost btn-ver"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver</span></div>
-      </a>
-      <a class="caso rv" href="https://cleaning.angelss.co" target="_blank" rel="noopener">
-        <div class="shot"><img src="/assets/casos/angels.webp" alt="Sitio de Cleaning Angels, limpieza premium en Washington DC" loading="lazy" width="400" height="600"><div class="tags"><span>Agenda</span><span>Washington DC</span></div></div>
-        <div class="in"><h3>Cleaning Angels</h3><p>Agencia de limpieza en DC, Virginia y Maryland que reservaba por WhatsApp. Hoy sus clientes reservan solos.</p><span class="btn btn-ghost btn-ver"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver</span></div>
-      </a>
-    </div>
-    <p class="casos-note">¿Quieres el tuyo? <a href="#demo">Mira una tienda de ejemplo</a> o <a class="wa-link" href="#" data-msg="Hola Daniela, vi los casos reales en kubiav.com y quiero uno para mi negocio.">escríbenos</a>.</p>
-  </div>
-</section>
-
-<!-- 6 · PRUÉBALA AHORA -->
-<section id="demo">
-  <div class="wrap">
-    <div class="demo-grid">
-      <div class="demo-box rv">
-        <span class="eyebrow">Pruébala ahora</span>
-        <h2>No te lo contamos. <span class="em">Pruébalo.</span></h2>
-        <p class="lead">Haz un pedido como si fueras cliente y mira cómo llega al panel del negocio. Sin registrarte.</p>
-        <div class="cta-row"><a class="btn btn-ghost" href="/kubia/"><svg><use href="#i-play"/></svg>Ver una tienda de ejemplo</a></div>
-        <div class="qrs"><img src="/assets/qr-demo.svg" alt="Código QR de la demo de KubIA"><p>¿Estás en la computadora? <b>Escanea con tu teléfono</b> y pruébala como la vería tu cliente.</p></div>
-      </div>
-      <div class="shots rv" aria-hidden="true">
-        <img src="/assets/app-tienda.jpg" alt="" loading="lazy" width="560" height="1213">
-        <img src="/assets/app-panel.jpg" alt="" loading="lazy" width="560" height="1213">
-        <img src="/assets/app-enviado.jpg" alt="" loading="lazy" width="560" height="1213">
-      </div>
-    </div>
-    <div class="vids one">
-      <div class="vid rv">
-        <video controls playsinline preload="none" poster="/assets/carmen-poster.jpg" src="/kubia/videos/KubIA-Carmen-movil.mp4"></video>
-        <div class="cap"><div><b>La historia de Carmen</b><br><small>Un pedido, de principio a fin</small></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 7 · CÓMO TRABAJAMOS -->
-<section class="how">
-  <div class="wrap">
-    <div class="rv"><span class="eyebrow">Cómo trabajamos</span><h2>De la idea a tu negocio <br>funcionando.</h2></div>
-    <div class="timeline">
-      <div class="tl rv"><h3>Diagnóstico gratis</h3><p>Conversamos 20 minutos sobre tu negocio.</p><span class="free">Sin costo</span></div>
-      <div class="tl rv"><h3>Demo con tu marca y presupuesto</h3><p>Te mostramos tu sistema con tu logo antes de que pagues.</p></div>
-      <div class="tl rv"><h3>Desarrollo y puesta en marcha</h3><p>Lo dejamos funcionando.</p></div>
-      <div class="tl rv"><h3>Acompañamiento</h3><p>Seguimos contigo según tu plan.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 8 · ESCALERA -->
+<!-- 3 · ESCALERA -->
 <section id="planes">
   <div class="wrap">
     <div class="center rv">
@@ -823,15 +556,67 @@ footer .copy{width:100%;font-size:13px}
   </div>
 </section>
 
-<!-- COMPARTE Y GANA -->
+<!-- 4 · MÍRALO FUNCIONANDO. Tiendas de ejemplo de la app: ?tienda=<slug> -->
+<section id="casos" class="alt">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Míralo funcionando</span>
+      <h2>No te lo imagines. <span class="em">Tócalo.</span></h2>
+    </div>
+    <div class="ejemplos">
+      <article class="ejem rv">
+        <div class="marco"><img src="/assets/ejemplos/dulcitos-ema.webp" alt="Tienda de ejemplo Dulcitos Ema vista en un teléfono" loading="lazy" width="488" height="525"></div>
+        <div><h3>Comida y dulces</h3><p>Tortas y postres por encargo, con su catálogo y su carrito.</p><a class="btn btn-ghost" href="https://app.kubiav.com/?tienda=dulcitos-ema&amp;origen=landing-ejemplos" target="_blank" rel="noopener" aria-label="Abrir tienda de ejemplo de comida y dulces">Abrir tienda de ejemplo</a></div>
+      </article>
+      <article class="ejem rv">
+        <div class="marco"><img src="/assets/ejemplos/norte-studio.webp" alt="Tienda de ejemplo Norte Studio vista en un teléfono" loading="lazy" width="488" height="525"></div>
+        <div><h3>Ropa y moda</h3><p>Prendas con foto y precio para elegir sin preguntar.</p><a class="btn btn-ghost" href="https://app.kubiav.com/?tienda=norte-studio&amp;origen=landing-ejemplos" target="_blank" rel="noopener" aria-label="Abrir tienda de ejemplo de ropa y moda">Abrir tienda de ejemplo</a></div>
+      </article>
+      <article class="ejem rv">
+        <div class="marco"><img src="/assets/ejemplos/pulso-servicios.webp" alt="Tienda de ejemplo Pulso Servicios Técnicos vista en un teléfono" loading="lazy" width="488" height="525"></div>
+        <div><h3>Servicios técnicos</h3><p>Servicios con su tarifa para pedir una visita.</p><a class="btn btn-ghost" href="https://app.kubiav.com/?tienda=pulso-servicios&amp;origen=landing-ejemplos" target="_blank" rel="noopener" aria-label="Abrir tienda de ejemplo de servicios técnicos">Abrir tienda de ejemplo</a></div>
+      </article>
+    </div>
+    <p class="ejem-nota rv">Son datos de práctica. Agrega al carrito y mira cómo llega el pedido.</p>
+  </div>
+</section>
 
+<!-- 5 · CÓMO FUNCIONA LA TIENDA GRATIS -->
+<section class="qr" id="qr">
+  <div class="wrap" style="position:relative">
+    <span class="eyebrow">Cómo funciona la Tienda Gratis</span>
+    <h2 id="qrTitle"><span>Escanean.</span> <span>Piden.</span> <span>Pagan.</span></h2>
+    <p class="lead" style="margin-inline:auto">Tu cliente escanea un QR en tu mostrador, tu vitrina o tu Instagram, ve todo lo que tienes con su precio, arma su pedido, paga con su banco y te manda el comprobante. A ti te llega listo, ordenado y con su forma de entrega.</p>
+    <div class="steps3">
+      <div class="s3 rv"><span class="n">PASO 1</span><div class="e"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Escanea</h3><p>Desde el mostrador, la vitrina o tu Instagram. Sin descargar nada.</p></div>
+      <div class="s3 rv"><span class="n">PASO 2</span><div class="e"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg></div><h3>Arma su pedido</h3><p>Ve fotos, precios y disponibilidad, y elige delivery o retiro.</p></div>
+      <div class="s3 rv"><span class="n">PASO 3</span><div class="e"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg></div><h3>Paga con su banco</h3><p>Te manda el comprobante y a ti te llega el pedido completo.</p></div>
+    </div>
+    <div class="fx"><span class="chip">Precios en <b>$</b> dólares</span><span class="chip"><b>€</b> euros</span><span class="chip"><b>Bs</b> bolívares</span><span class="chip"><b>COP</b> pesos</span><span class="chip">a la <b>tasa del día</b></span></div>
+  </div>
+</section>
 
-<!-- 9 · CÓMO NACE KUBIA + SOBRE MÍ -->
-<!-- KubIA CAPACITACION -->
+<!-- 6 · PARA QUIÉN ES -->
+<section class="alt" id="para-quien">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow">Para quién es</span>
+      <h2>Para quien vende hoy y <span class="em">quiere crecer.</span></h2>
+      <p class="lead">Desde quien anota en un cuaderno hasta una institución con procesos propios.</p>
+    </div>
+    <div class="rubros rv"><span>¿Cuál es tu negocio?</span><a href="/sirve-para-mi" class="on">Ver los 24 tipos de negocio →</a><a href="/para/bodegones">Bodegones y abastos</a><a href="/para/distribuidoras">Distribuidoras</a><a href="/para/carnicerias">Carnicerías y charcuterías</a><a href="/para/restaurantes">Restaurantes y comida</a><a href="/para/tiendas-de-ropa">Tiendas de ropa y accesorios</a><a href="/para/repuestos">Repuestos y ferreterías</a><a href="/para/salud-y-belleza">Salud, belleza y servicios</a></div>
+    <div class="quienes">
+      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-store"/></svg></span><h3>Comercios y emprendedores</h3><p>Ventas, pedidos e inventario desde tu teléfono.</p><a class="link" href="/soluciones">Ver soluciones</a></article>
+      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><h3>Empresas e instituciones</h3><p>Sistemas a la medida y programas para muchos participantes.</p><a class="link" href="/aliados">Ver cómo trabajamos juntos</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · APRENDE Y CAPACITACIÓN -->
 <section id="capacitacion">
   <div class="wrap">
     <div class="rv">
-      <span class="eyebrow">KubIA Capacitaciones</span>
+      <span class="eyebrow">Aprende y capacitación</span>
       <h2>La tecnología sirve cuando <span class="em">sabes usarla.</span></h2>
       <p class="lead">Capacitamos a personas, equipos y empresas en su mismo idioma, sin tecnicismos. Si sabes usar WhatsApp, puedes aprender a manejar tu negocio desde el teléfono.</p>
     </div>
@@ -849,10 +634,12 @@ footer .copy{width:100%;font-size:13px}
     <div class="cap-cta rv">
       <a class="btn btn-em wa-link" href="#" data-msg="Hola, quiero información sobre KubIA Capacitaciones para mi equipo.">Quiero capacitar a mi equipo</a>
       <a class="btn btn-ghost wa-link" href="#" data-msg="Hola, represento a una institución y quiero conversar sobre una alianza con KubIA Capacitaciones.">Soy una institución: hablemos</a>
+      <a class="btn btn-ghost" href="https://app.kubiav.com/aprende?origen=landing-aprende">Entrar a KubIA Aprende, es gratis</a>
     </div>
   </div>
 </section>
 
+<!-- 8 · QUIÉN ESTÁ DETRÁS -->
 <section class="ama" id="nosotros">
   <div class="wrap" style="position:relative">
     <div class="rv">
@@ -880,7 +667,7 @@ footer .copy{width:100%;font-size:13px}
         <p class="mep">Encontré personas e instituciones que apostaron por mí con becas, capital semilla y programas de emprendimiento. Vendí en grandes tiendas en línea, estudié marketing digital, inteligencia artificial e inglés, y terminé creando sistemas para empresas, incluso en Estados Unidos.</p>
         <p class="mep">Después de ocho años fuera, volví. La inteligencia artificial y las plataformas digitales ya son una realidad, y la transformación digital ya llegó a Venezuela. Desde KubIA desarrollo soluciones para los negocios de mi región y acompaño a quienes todavía no las conocen, pero las necesitan para no quedarse atrás.</p>
         <blockquote class="destacado">Soy el resultado de muchas puertas abiertas y de oportunidades que llegaron cuando más las necesitaba. Hoy, creyendo en el talento amazonense, quiero abrir esas oportunidades aquí, porque el futuro también se desarrolla en Amazonas.</blockquote>
-        <a class="btn btn-em" href="/nosotros" style="margin-top:22px">Conoce mi historia →</a>
+        <div class="cta-row" style="margin-top:22px"><a class="btn btn-em" href="/nosotros">Conoce mi historia →</a><a class="link" href="/equipo">Conoce al equipo</a></div>
         <div class="stats">
           <div><b>5+</b>años de experiencia</div>
           <div><b><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg></b>Premio AWE 2022 · Embajada de EE. UU.</div>
@@ -895,123 +682,16 @@ footer .copy{width:100%;font-size:13px}
   </div>
 </section>
 
-<section class="tight">
-  <div class="wrap">
-    <div class="vids one" style="margin-top:28px">
-      <div class="vid rv">
-        <video controls playsinline preload="none" poster="/assets/lanzamiento-poster.jpg?v=2" src="/kubia/videos/KubIA-Lanzamiento-movil.mp4?v=2"></video>
-        <div class="cap"><div><b>Así nace KubIA</b><br><small>El lanzamiento de la marca</small></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EQUIPO -->
-<section id="equipo">
-  <div class="wrap">
-    <div class="rv">
-      <span class="eyebrow">Nuestro equipo</span>
-      <h2>Las personas detrás de <span class="em">KubIA</span></h2>
-      <p class="lead">Un equipo pequeño, cercano y comprometido con Amazonas. Cada quien aporta lo suyo para que la tecnología llegue y se quede funcionando.</p>
-    </div>
-    <h3 class="eq-sub rv">Equipo</h3>
-    <div class="eq-grid">
-      <article class="eq-card rv"><div class="eq-ph" aria-hidden="false">DS<img src="/assets/daniela-silva.jpg" alt="Daniela Silva" loading="lazy" width="208" height="208" onerror="this.remove()"></div><div><h4>Daniela Silva</h4><p>Fundadora · Desarrollo y soporte técnico</p></div></article>
-      <article class="eq-card rv"><div class="eq-ph" aria-hidden="false">RC<img src="/assets/equipo/roxett-ceballos.jpg" alt="Roxett Ceballos" loading="lazy" width="208" height="208" onerror="this.remove()"></div><div><h4>Roxett Ceballos</h4><p>Soporte y atención al cliente</p></div></article>
-      <article class="eq-card rv"><div class="eq-ph" aria-hidden="false">MC<img src="/assets/equipo/mariana-cumana.jpg" alt="Mariana Cumana" loading="lazy" width="208" height="208" onerror="this.remove()"></div><div><h4>Mariana Cumana</h4><p>Marketing</p></div></article>
-    </div>
-    <h3 class="eq-sub rv">Asesoras</h3>
-    <div class="eq-grid">
-      <article class="eq-card rv"><div class="eq-ph" aria-hidden="false">AN<img src="/assets/equipo/ana-alicia-nieves.jpg" alt="Ana Alicia Nieves" loading="lazy" width="208" height="208" onerror="this.remove()"></div><div><h4>Ana Alicia Nieves</h4><p>Asesora legal · Abogada</p></div></article>
-      <article class="eq-card rv"><div class="eq-ph" aria-hidden="false">AS<img src="/assets/equipo/alis-silva.jpg" alt="Alis Mayris Silva" loading="lazy" width="208" height="208" onerror="this.remove()"></div><div><h4>Alis Mayris Silva</h4><p>Asesora en educación · Magíster en Educación</p></div></article>
-    </div>
-  </div>
-</section>
-
-<!-- ALIANZAS -->
-<section id="alianzas">
-  <div class="wrap">
-    <div class="rv">
-      <span class="eyebrow">Alianzas</span>
-      <h2>Súmate. El futuro también se desarrolla <span class="em">en Amazonas.</span></h2>
-      <p class="lead">KubIA es el resultado de becas, capacitaciones y oportunidades que alguien abrió. Hoy queremos abrir esas mismas puertas en Amazonas. Invitamos a instituciones, empresas, bancos, ONG y organismos de cooperación a construirlas con nosotros.</p>
-    </div>
-    <div class="cap-grid ali-grid">
-      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-grad"/></svg></span><h3>Financiar formación</h3><p>Becas y talleres para comerciantes, equipos de trabajo y jóvenes de Amazonas.</p></article>
-      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg></span><h3>Pilotos con negocios locales</h3><p>Probar soluciones digitales de ventas, gestión y cobros con comercios reales de la región.</p></article>
-      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><h3>Servicios financieros y pagos</h3><p>Acercar servicios bancarios y de pago digital para que el comercio local cobre y crezca mejor.</p></article>
-      <article class="cap-card rv"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><h3>Encuentros y conocimiento</h3><p>Ponencias, talleres y eventos para conectar especialistas con los empresarios de Amazonas.</p></article>
-    </div>
-    <p class="ali-note rv">Cada alianza se diseña a la medida: aportes, financiamiento, conocimiento o equipos.</p>
-    <div class="cap-cta rv">
-      <a class="btn btn-em wa-link" href="#" data-msg="Hola, represento a una institución y quiero conversar sobre una alianza con KubIA.">Quiero ser aliado</a>
-      <a class="btn btn-ghost" href="https://cumbre.kubiav.com/" target="_blank" rel="noopener">Conocer la Cumbre</a>
-    </div>
-  </div>
-</section>
-
-<!-- 10 · PREGUNTAS FRECUENTES -->
-<section class="faq" id="preguntas">
-  <div class="wrap">
-    <div class="center rv"><span class="eyebrow">Preguntas frecuentes</span><h2>Lo que todos preguntan</h2></div>
-    <div class="qa">
-      <details><summary>¿Y si se va la luz?</summary><p>Tu tienda en línea sigue abierta. Para ver y confirmar tus pedidos necesitas señal.</p></details>
-      <details><summary>¿Cada cuánto se actualiza la información?</summary><p>Cuando hay señal, los pedidos y sus cambios se ven en tu panel.</p></details>
-      <details><summary>¿En qué monedas funciona?</summary><p>En las que uses: dólares, euros, bolívares, pesos y otras, a la tasa del día. Tú eliges cuáles se muestran.</p></details>
-      <details><summary>¿Necesito computadora?</summary><p>No. Todo funciona desde el teléfono.</p></details>
-      <details><summary>¿Mis datos son míos?</summary><p>Sí. Cada negocio ve solo su información.</p></details>
-      <details><summary>¿Mis clientes tienen que descargar algo?</summary><p>No. Escanean el QR o abren tu enlace y listo.</p></details>
-      <details><summary>¿Cuánto tarda en estar listo?</summary><p>Depende del plan. Te lo decimos en el diagnóstico.</p></details>
-      <details><summary>¿Cómo gano por recomendar KubIA?</summary><p>Si eres cliente, ganas 2 meses de mantenimiento mensual gratis por cada negocio que contrate. Si no lo eres, ganas un pago único por cada negocio que contrate. El monto te lo confirmamos al crear tu código.</p></details>
-      <details><summary>¿Puedo cambiar de plan?</summary><p>Sí, cuando tu negocio crezca.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- 11 · CIERRE -->
+<!-- 9 · CIERRE -->
 <section class="final">
   <div class="wrap" style="position:relative">
     <h2 class="rv">Tu negocio, ordenado y <span class="em">vendiendo 24/7.</span></h2>
     <a class="btn btn-em wa-link rv" href="#" data-msg="Hola Daniela, quiero mi diagnóstico gratis de KubIA."><svg><use href="#i-wa"/></svg>Pide tu diagnóstico gratis por WhatsApp</a>
+    <div class="rv"><a class="link" href="https://app.kubiav.com/?origen=landing-cierre" style="margin-top:18px">Crear mi tienda gratis</a></div>
   </div>
 </section>
 
 </main>
-
-<section id="comparte" class="alt">
-  <div class="wrap">
-    <div class="rv">
-      <span class="eyebrow">Comparte y gana</span>
-      <h2>Recomienda KubIA <br><span class="em">y gana tú también.</span></h2>
-      <p class="lead">Si conoces un negocio que todavía anota en cuaderno, nos haces un favor a los dos.</p>
-    </div>
-    <div class="share-grid">
-      <div class="sg rv">
-        <span class="who">¿Ya eres cliente?</span>
-        <div class="big">2 meses</div>
-        <h3>de mantenimiento mensual gratis</h3>
-        <p>Por cada negocio que nos recomiendes y contrate. Y el negocio que llega recibe de regalo el <b>QR imprimible</b> para su mostrador.</p>
-        <span class="sp"></span>
-        <a class="btn btn-ghost" href="/afiliados">Crea tu cuenta y tu código</a>
-      </div>
-      <div class="sg rv">
-        <span class="who">¿No eres cliente? Sé promotor</span>
-        <h3>Gana comisión por cada negocio que traigas</h3>
-        <p>Un solo pago por cada negocio que contrate un plan pagado. El monto te lo confirmamos al crear tu código.</p>
-        <span class="sp"></span>
-        <a class="btn btn-em" href="/afiliados">Quiero ser promotor</a>
-      </div>
-      <div class="sg rv">
-        <span class="who">Premio extra</span>
-        <div class="big">3 clientes</div>
-        <h3>= sesión de estrategia de 30 min con Daniela</h3>
-        <p>Cuando 3 negocios que recomendaste contraten un plan que aplique según las condiciones. Para clientes y promotores.</p>
-        <span class="sp"></span>
-      </div>
-    </div>
-    <p class="terms rv">Aplican <a href="/terminos#comparte">condiciones</a>.</p>
-  </div>
-</section>
 
 <footer>
   <div class="wrap">
@@ -1022,13 +702,15 @@ footer .copy{width:100%;font-size:13px}
     </div>
     <div class="meta" style="text-align:right">
       <a class="wa-link" href="#" data-msg="Hola Daniela, vi el sitio de KubIA.">WhatsApp 0422-1754245</a>
+      <a href="/soluciones">Soluciones</a>
+      <a href="/preguntas">Preguntas frecuentes</a>
       <a href="/kubia/">Ver una tienda de ejemplo</a>
-      <a href="#casos">Míralo funcionando</a>
-      <a href="#capacitacion">Capacitación</a>
-      <a href="#alianzas">Alianzas</a>
-      <a href="#equipo">Equipo</a>
+      <a href="/#casos">Míralo funcionando</a>
+      <a href="/#capacitacion">Capacitación</a>
+      <a href="/equipo#alianzas">Alianzas</a>
+      <a href="/equipo">Equipo</a>
       <a href="/nosotros">Mi historia</a>
-      <a href="#comparte">Comparte y gana</a>
+      <a href="/preguntas#comparte">Comparte y gana</a>
       <a href="https://cumbre.kubiav.com/" target="_blank" rel="noopener">Cumbre Amazonas 2026</a>
       <a href="/sirve-para-mi">¿KubIA sirve para mi negocio?</a>
       <a href="/afiliados">Gana recomendando KubIA</a>
@@ -1071,14 +753,17 @@ footer .copy{width:100%;font-size:13px}
 
   // "Escanean. Piden. Pagan." palabra por palabra
   var words=document.querySelectorAll('#qrTitle span'),qrDone=false;
-  new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!qrDone){qrDone=true;o.disconnect();
+  if(words.length)new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!qrDone){qrDone=true;o.disconnect();
     words.forEach(function(w,i){setTimeout(function(){w.classList.add('on')},250+i*550)})}})},{threshold:.5}).observe(document.getElementById('qrTitle'));
 
+  if(document.getElementById('reel')){
   // Reel: se reproduce solo cuando está a la vista
   var reel=document.getElementById('reel'),snd=document.getElementById('reelSnd');
   new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var p=reel.play();if(p&&p.catch)p.catch(function(){})}else reel.pause()})},{threshold:.4}).observe(reel);
   snd.addEventListener('click',function(){reel.muted=!reel.muted;snd.textContent=reel.muted?'Activar sonido':'Sonido activado';if(!reel.muted){reel.currentTime=0;reel.play()}});
+  }
 
+  if(document.getElementById('c1')){
   // Calculadora
   function money(n){return Math.round(n).toLocaleString('es-VE')+' $'}
   function calc(){var a=+c1.value,b=+c2.value,c=+c3.value,d=+c4.value,m=a*(b/100)*(c/10)*d*30;
@@ -1088,7 +773,9 @@ footer .copy{width:100%;font-size:13px}
       cv1=document.getElementById('cv1'),cv2=document.getElementById('cv2'),cv3=document.getElementById('cv3'),cv4=document.getElementById('cv4'),
       cmes=document.getElementById('cmes'),cano=document.getElementById('cano'),csend=document.getElementById('csend');
   [c1,c2,c3,c4].forEach(function(x){x.addEventListener('input',calc)});calc();
+  }
 
+  if(document.getElementById('quiz')){
   // Selector: 3 preguntas y un escalón recomendado
   var qs=[].slice.call(document.querySelectorAll('.q')),i=0,ans={},txt={},bar=document.getElementById('qbar'),
       back=document.getElementById('qback'),step=document.getElementById('qstep'),send=document.getElementById('qsend');
@@ -1119,6 +806,8 @@ footer .copy{width:100%;font-size:13px}
     setTimeout(function(){if(i===k)show(k+1)},220);
   })})});
   back.addEventListener('click',function(){if(i>0)show(i-1)});
+  }
+
 })();
 </script>
 </body>
