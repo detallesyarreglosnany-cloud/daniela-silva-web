@@ -743,7 +743,7 @@ footer .copy{width:100%;font-size:13px}
     var q=(new URLSearchParams(location.search).get('ref')||'').trim().toUpperCase();
     if(!REF&&/^[A-Z0-9-]{2,20}$/.test(q)){REF=q;localStorage.setItem('kubia_ref',JSON.stringify({c:q,t:Date.now()}))}
   }catch(e){var q2=(new URLSearchParams(location.search).get('ref')||'').trim().toUpperCase();if(/^[A-Z0-9-]{2,20}$/.test(q2))REF=q2}
-  if(REF){var rc=document.getElementById('refchip');rc.textContent='Te recomendó: '+REF;rc.classList.add('on')}
+  if(REF){var rc=document.getElementById('refchip');if(rc){rc.textContent='Te recomendó: '+REF;rc.classList.add('on')}}
   function wa(msg){if(REF)msg+='\n\nMe recomendó: '+REF;return 'https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
   document.querySelectorAll('.wa-link').forEach(function(a){
     a.href=wa(a.dataset.msg||'Hola Daniela');a.target='_blank';a.rel='noopener';
