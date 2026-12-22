@@ -2,7 +2,9 @@
 
 > Desde el 2026-12-21 el estado y la bitácora de la app KubIA viven en el repo privado de la app. Este archivo queda para la web kubiav.com.
 
-**Última actualización:** 2026-12-10
+**Última actualización:** 2026-12-22
+
+- Web: portada de 9 secciones y páginas Soluciones, Preguntas y Equipo publicadas el 2026-12-22.
 
 ## RETOMAR AQUÍ · APP KUBIA (2026-12-10)
 - **Comisiones de Capacitaciones en PAUSA por decisión de Daniela**, en la última parte de la Fase A2: pasar el servidor y las pantallas al modelo nuevo. Fases A1 y A2 hasta el borrado del esquema viejo: hechas y probadas. Lo de la parte final está guardado como WIP sin verificar en la rama `ccr-eb33e5a8-z37asj` de app-kubia, commit de 2026-12-10.
