@@ -134,3 +134,4 @@
 - **2026-12-22** · Video "Mi empresa necesita terapia" (sketch vertical, 72 s) montado con 9 clips, voces KubIA Cifrina A y José Manuel, récipe animado y cierre con datos. Pendiente la revisión de Daniela. Archivos en el contenedor, no en el repo.
 - **2026-12-21** · La bitácora de la app pasa al repo privado de la app. Aquí queda la web.
 - **2026-12-22** · Web: olas comerciales 1 y 2 publicadas. Corregidas las páginas nuevas cuando se llega con código de recomendación.
+- **2026-12-24** · Video "Oración de Navidad" terminado: 92 s, dibujos animados con la muñequita de Daniela, su propia voz, música "Noche de paz" y cierre con su firma. Entregado, pendiente de su revisión.
